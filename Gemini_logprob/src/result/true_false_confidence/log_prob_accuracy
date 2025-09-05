@@ -1,0 +1,21 @@
+Run started at: 2025-09-03 13:40:03
+==================== low_confidence_seed1 ===================== 
+Total compared: 258
+Correct: 88
+Wrong: 170
+Accuracy: 0.3411
+Saved comparison CSV to result/true_false_confidence/low_confidence_accuracy.csv
+Run started at: 2025-09-03 13:40:44
+==================== high_confidence_seed1 ===================== 
+Total compared: 5736
+Correct: 5023
+Wrong: 713
+Accuracy: 0.8757
+Saved comparison CSV to result/true_false_confidence/high_confidence_accuracy.csv
+Run started at: 2025-09-03 13:41:25
+==================== all_confidence_seed1 ===================== 
+Total compared: 5994
+Correct: 5111
+Wrong: 883
+Accuracy: 0.8527
+Saved comparison CSV to result/true_false_confidence/all_confidences_accuracy.csv

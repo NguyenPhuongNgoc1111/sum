@@ -1,0 +1,4134 @@
+[
+  {
+    "image_id": 5500,
+    "seed": 1,
+    "final_label": "Waterthrush",
+    "confidence_score": 0.9888472633732711,
+    "logprobs": [
+      {
+        "token": "Water",
+        "logp": -0.03364506,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -3.409803
+          },
+          {
+            "token": "O",
+            "logp": -10.169717
+          }
+        ]
+      },
+      {
+        "token": "th",
+        "logp": -1.4156103e-06,
+        "alternatives": [
+          {
+            "token": " thr",
+            "logp": -21.856077
+          },
+          {
+            "token": "Th",
+            "logp": -22.086378
+          }
+        ]
+      },
+      {
+        "token": "rush",
+        "logp": 2.9150397e-07,
+        "alternatives": [
+          {
+            "token": "ush",
+            "logp": -16.69181
+          },
+          {
+            "token": " rush",
+            "logp": -17.765852
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5501,
+    "seed": 1,
+    "final_label": "Ovenbird",
+    "confidence_score": 0.9052515036955059,
+    "logprobs": [
+      {
+        "token": "O",
+        "logp": -0.29863518,
+        "alternatives": [
+          {
+            "token": "Water",
+            "logp": -1.3878305
+          },
+          {
+            "token": "W",
+            "logp": -5.1444488
+          }
+        ]
+      },
+      {
+        "token": "ven",
+        "logp": 3.9823353e-06,
+        "alternatives": [
+          {
+            "token": "vent",
+            "logp": -17.519024
+          },
+          {
+            "token": "VEN",
+            "logp": -18.119759
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.7899008e-06,
+        "alternatives": [
+          {
+            "token": "bir",
+            "logp": -17.166378
+          },
+          {
+            "token": "bill",
+            "logp": -18.994965
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5502,
+    "seed": 1,
+    "final_label": "Warbler",
+    "confidence_score": 0.9975970378115743,
+    "logprobs": [
+      {
+        "token": "War",
+        "logp": -0.0048149675,
+        "alternatives": [
+          {
+            "token": "O",
+            "logp": -5.496993
+          },
+          {
+            "token": "Palm",
+            "logp": -7.944846
+          }
+        ]
+      },
+      {
+        "token": "bler",
+        "logp": 3.259629e-06,
+        "alternatives": [
+          {
+            "token": "ble",
+            "logp": -20.951567
+          },
+          {
+            "token": "blers",
+            "logp": -21.379053
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5503,
+    "seed": 1,
+    "final_label": "Waterthrush",
+    "confidence_score": 0.9998055931965187,
+    "logprobs": [
+      {
+        "token": "Water",
+        "logp": -0.0005870946,
+        "alternatives": [
+          {
+            "token": "O",
+            "logp": -7.4724994
+          },
+          {
+            "token": "Pip",
+            "logp": -11.026631
+          }
+        ]
+      },
+      {
+        "token": "th",
+        "logp": 1.9771978e-06,
+        "alternatives": [
+          {
+            "token": "thr",
+            "logp": -22.224356
+          },
+          {
+            "token": " thr",
+            "logp": -22.852285
+          }
+        ]
+      },
+      {
+        "token": "rush",
+        "logp": 1.8402934e-06,
+        "alternatives": [
+          {
+            "token": "ush",
+            "logp": -16.727846
+          },
+          {
+            "token": " rush",
+            "logp": -18.015478
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5504,
+    "seed": 1,
+    "final_label": "Waterthrush",
+    "confidence_score": 0.9034666604924009,
+    "logprobs": [
+      {
+        "token": "Water",
+        "logp": -0.30454695,
+        "alternatives": [
+          {
+            "token": "O",
+            "logp": -1.3373972
+          },
+          {
+            "token": "Pip",
+            "logp": -10.706488
+          }
+        ]
+      },
+      {
+        "token": "th",
+        "logp": -4.2282045e-07,
+        "alternatives": [
+          {
+            "token": " thr",
+            "logp": -20.219786
+          },
+          {
+            "token": "Th",
+            "logp": -20.944054
+          }
+        ]
+      },
+      {
+        "token": "rush",
+        "logp": -8.37259e-07,
+        "alternatives": [
+          {
+            "token": "ush",
+            "logp": -16.430967
+          },
+          {
+            "token": "rus",
+            "logp": -18.025564
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5505,
+    "seed": 1,
+    "final_label": "Waterthrush",
+    "confidence_score": 0.8230514461833526,
+    "logprobs": [
+      {
+        "token": "Water",
+        "logp": -0.58421165,
+        "alternatives": [
+          {
+            "token": "O",
+            "logp": -0.8180488
+          },
+          {
+            "token": "War",
+            "logp": -6.7597146
+          }
+        ]
+      },
+      {
+        "token": "th",
+        "logp": -8.2701445e-07,
+        "alternatives": [
+          {
+            "token": " thr",
+            "logp": -22.976807
+          },
+          {
+            "token": "Th",
+            "logp": -23.38132
+          }
+        ]
+      },
+      {
+        "token": "rush",
+        "logp": 2.7678907e-06,
+        "alternatives": [
+          {
+            "token": "ush",
+            "logp": -16.477024
+          },
+          {
+            "token": "rus",
+            "logp": -17.328527
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5506,
+    "seed": 1,
+    "final_label": "Ovenbird",
+    "confidence_score": 0.8812159316245408,
+    "logprobs": [
+      {
+        "token": "O",
+        "logp": -0.3793567,
+        "alternatives": [
+          {
+            "token": "Water",
+            "logp": -1.158976
+          },
+          {
+            "token": "War",
+            "logp": -6.303064
+          }
+        ]
+      },
+      {
+        "token": "ven",
+        "logp": 8.177012e-07,
+        "alternatives": [
+          {
+            "token": "VEN",
+            "logp": -19.000843
+          },
+          {
+            "token": "sp",
+            "logp": -20.055737
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -1.8719584e-06,
+        "alternatives": [
+          {
+            "token": "bir",
+            "logp": -17.122818
+          },
+          {
+            "token": " Bird",
+            "logp": -18.10024
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5507,
+    "seed": 1,
+    "final_label": "Ovenbird",
+    "confidence_score": 0.9398134674898792,
+    "logprobs": [
+      {
+        "token": "O",
+        "logp": -0.18622635,
+        "alternatives": [
+          {
+            "token": "Water",
+            "logp": -1.7772527
+          },
+          {
+            "token": "War",
+            "logp": -7.1472287
+          }
+        ]
+      },
+      {
+        "token": "ven",
+        "logp": 3.3304095e-06,
+        "alternatives": [
+          {
+            "token": "VEN",
+            "logp": -16.888777
+          },
+          {
+            "token": "vent",
+            "logp": -18.813316
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.4328398e-06,
+        "alternatives": [
+          {
+            "token": "bir",
+            "logp": -17.670752
+          },
+          {
+            "token": " bird",
+            "logp": -18.847954
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5508,
+    "seed": 1,
+    "final_label": "Waterthrush",
+    "confidence_score": 0.9995827019737513,
+    "logprobs": [
+      {
+        "token": "Water",
+        "logp": -0.0012571072,
+        "alternatives": [
+          {
+            "token": "O",
+            "logp": -6.679117
+          },
+          {
+            "token": "War",
+            "logp": -12.849241
+          }
+        ]
+      },
+      {
+        "token": "th",
+        "logp": 1.3755634e-06,
+        "alternatives": [
+          {
+            "token": "Th",
+            "logp": -21.529173
+          },
+          {
+            "token": "thr",
+            "logp": -22.30742
+          }
+        ]
+      },
+      {
+        "token": "rush",
+        "logp": 3.5762787e-06,
+        "alternatives": [
+          {
+            "token": "ush",
+            "logp": -16.501501
+          },
+          {
+            "token": "rus",
+            "logp": -18.095219
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5509,
+    "seed": 1,
+    "final_label": "Waterthrush",
+    "confidence_score": 0.9810507014153067,
+    "logprobs": [
+      {
+        "token": "Water",
+        "logp": -0.057396125,
+        "alternatives": [
+          {
+            "token": "O",
+            "logp": -2.90502
+          },
+          {
+            "token": "War",
+            "logp": -6.876808
+          }
+        ]
+      },
+      {
+        "token": "th",
+        "logp": 2.058223e-06,
+        "alternatives": [
+          {
+            "token": "Th",
+            "logp": -20.636574
+          },
+          {
+            "token": " thr",
+            "logp": -21.376295
+          }
+        ]
+      },
+      {
+        "token": "rush",
+        "logp": 6.5471977e-07,
+        "alternatives": [
+          {
+            "token": "ush",
+            "logp": -15.153481
+          },
+          {
+            "token": "rus",
+            "logp": -16.408102
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5510,
+    "seed": 1,
+    "final_label": "Waterthrush",
+    "confidence_score": 0.9885393335294791,
+    "logprobs": [
+      {
+        "token": "Water",
+        "logp": -0.03458454,
+        "alternatives": [
+          {
+            "token": "O",
+            "logp": -3.4640908
+          },
+          {
+            "token": "War",
+            "logp": -5.925758
+          }
+        ]
+      },
+      {
+        "token": "th",
+        "logp": 1.010485e-06,
+        "alternatives": [
+          {
+            "token": " thr",
+            "logp": -18.640741
+          },
+          {
+            "token": "Th",
+            "logp": -20.690811
+          }
+        ]
+      },
+      {
+        "token": "rush",
+        "logp": 2.991408e-06,
+        "alternatives": [
+          {
+            "token": "ush",
+            "logp": -14.379053
+          },
+          {
+            "token": "rus",
+            "logp": -15.812311
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5511,
+    "seed": 1,
+    "final_label": "Ovenbird",
+    "confidence_score": 0.9978261438118843,
+    "logprobs": [
+      {
+        "token": "O",
+        "logp": -0.006533174,
+        "alternatives": [
+          {
+            "token": "Water",
+            "logp": -5.515105
+          },
+          {
+            "token": "War",
+            "logp": -6.0248322
+          }
+        ]
+      },
+      {
+        "token": "ven",
+        "logp": 2.2873282e-06,
+        "alternatives": [
+          {
+            "token": "vent",
+            "logp": -18.191935
+          },
+          {
+            "token": "VEN",
+            "logp": -18.344187
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.2193417e-06,
+        "alternatives": [
+          {
+            "token": "bir",
+            "logp": -17.889252
+          },
+          {
+            "token": " Bird",
+            "logp": -18.136084
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5512,
+    "seed": 1,
+    "final_label": "Ovenbird",
+    "confidence_score": 0.8615711140323348,
+    "logprobs": [
+      {
+        "token": "O",
+        "logp": -0.4469945,
+        "alternatives": [
+          {
+            "token": "Water",
+            "logp": -1.0206411
+          },
+          {
+            "token": "War",
+            "logp": -9.313557
+          }
+        ]
+      },
+      {
+        "token": "ven",
+        "logp": 1.252396e-06,
+        "alternatives": [
+          {
+            "token": "VEN",
+            "logp": -15.982952
+          },
+          {
+            "token": "vent",
+            "logp": -17.336136
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.0861626e-07,
+        "alternatives": [
+          {
+            "token": "bir",
+            "logp": -17.298864
+          },
+          {
+            "token": " Bird",
+            "logp": -18.930662
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5513,
+    "seed": 1,
+    "final_label": "Waterthrush",
+    "confidence_score": 0.99901336271998,
+    "logprobs": [
+      {
+        "token": "Water",
+        "logp": -0.0029659495,
+        "alternatives": [
+          {
+            "token": "O",
+            "logp": -5.835471
+          },
+          {
+            "token": "War",
+            "logp": -10.187621
+          }
+        ]
+      },
+      {
+        "token": "th",
+        "logp": 1.0207295e-06,
+        "alternatives": [
+          {
+            "token": "Th",
+            "logp": -20.38897
+          },
+          {
+            "token": " thr",
+            "logp": -20.814434
+          }
+        ]
+      },
+      {
+        "token": "rush",
+        "logp": 3.5557896e-06,
+        "alternatives": [
+          {
+            "token": "ush",
+            "logp": -15.906747
+          },
+          {
+            "token": " rush",
+            "logp": -17.794558
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5514,
+    "seed": 1,
+    "final_label": "Wren",
+    "confidence_score": 0.9949293257224766,
+    "logprobs": [
+      {
+        "token": "W",
+        "logp": -0.010163724,
+        "alternatives": [
+          {
+            "token": "O",
+            "logp": -4.6015983
+          },
+          {
+            "token": "Water",
+            "logp": -9.743492
+          }
+        ]
+      },
+      {
+        "token": "ren",
+        "logp": -3.4235418e-06,
+        "alternatives": [
+          {
+            "token": "rent",
+            "logp": -14.592991
+          },
+          {
+            "token": "renn",
+            "logp": -15.754053
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5515,
+    "seed": 1,
+    "final_label": "Waterthrush",
+    "confidence_score": 0.9985604506777942,
+    "logprobs": [
+      {
+        "token": "Water",
+        "logp": -0.004324071,
+        "alternatives": [
+          {
+            "token": "O",
+            "logp": -5.468978
+          },
+          {
+            "token": "War",
+            "logp": -9.288322
+          }
+        ]
+      },
+      {
+        "token": "th",
+        "logp": 1.359731e-06,
+        "alternatives": [
+          {
+            "token": " thr",
+            "logp": -21.708673
+          },
+          {
+            "token": "Th",
+            "logp": -21.890314
+          }
+        ]
+      },
+      {
+        "token": "rush",
+        "logp": 9.518626e-07,
+        "alternatives": [
+          {
+            "token": "ush",
+            "logp": -17.063536
+          },
+          {
+            "token": " rush",
+            "logp": -18.30929
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5516,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000025117801545,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 2.8572977e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.250903
+          },
+          {
+            "token": "**",
+            "logp": -17.044067
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 2.1662563e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.83797
+          },
+          {
+            "token": " wing",
+            "logp": -19.931105
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5517,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000005920885002,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 7.697381e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.4481325
+          },
+          {
+            "token": "**",
+            "logp": -17.480854
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 4.1443855e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.070772
+          },
+          {
+            "token": "wax",
+            "logp": -19.94142
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5518,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000002485237388,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.5874546e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -14.970467
+          },
+          {
+            "token": "**",
+            "logp": -17.65071
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.383014e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.039614
+          },
+          {
+            "token": "wax",
+            "logp": -19.832817
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5519,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000000897795353,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 5.7742e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.321086
+          },
+          {
+            "token": "wax",
+            "logp": -17.051174
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.2181699e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.54735
+          },
+          {
+            "token": " wing",
+            "logp": -19.726318
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5520,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000032346049814,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.4924597e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.081218
+          },
+          {
+            "token": "**",
+            "logp": -16.80634
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 2.9767398e-06,
+        "alternatives": [
+          {
+            "token": "wax",
+            "logp": -19.524773
+          },
+          {
+            "token": "wings",
+            "logp": -19.875175
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5521,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000001325272908,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.3657998e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.193005
+          },
+          {
+            "token": "**",
+            "logp": -17.86329
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -7.1525574e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.397533
+          },
+          {
+            "token": " wing",
+            "logp": -19.69217
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5522,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.999998820247811,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.9534643e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.740657
+          },
+          {
+            "token": "**",
+            "logp": -16.896822
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -2.7548522e-06,
+        "alternatives": [
+          {
+            "token": "wax",
+            "logp": -18.938335
+          },
+          {
+            "token": "wings",
+            "logp": -19.615406
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5523,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000001195818865,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.6489218e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.444464
+          },
+          {
+            "token": "wax",
+            "logp": -19.031115
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -1.2572855e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.446106
+          },
+          {
+            "token": "wax",
+            "logp": -19.765005
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5524,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000002146118753,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 2.6728958e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.776152
+          },
+          {
+            "token": "War",
+            "logp": -17.789562
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.6193371e-06,
+        "alternatives": [
+          {
+            "token": "wax",
+            "logp": -18.727974
+          },
+          {
+            "token": "wings",
+            "logp": -19.078253
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5525,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000002775341734,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -8.7171793e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.095531
+          },
+          {
+            "token": "**",
+            "logp": -17.467518
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.4267862e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.433355
+          },
+          {
+            "token": " wing",
+            "logp": -19.618982
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5526,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000001312234361,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -7.76723e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.565695
+          },
+          {
+            "token": "**",
+            "logp": -16.326946
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 3.40119e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.031822
+          },
+          {
+            "token": " wing",
+            "logp": -19.739672
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5527,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999997718259961,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -6.5378845e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.318385
+          },
+          {
+            "token": "wax",
+            "logp": -17.398748
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.9744039e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.036686
+          },
+          {
+            "token": "wax",
+            "logp": -19.31708
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5528,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000001770911463,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.4514815e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.496841
+          },
+          {
+            "token": "**",
+            "logp": -17.679197
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 9.033829e-08,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.73645
+          },
+          {
+            "token": "wax",
+            "logp": -19.247744
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5529,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000009350483072,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.1175871e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.507359
+          },
+          {
+            "token": "**",
+            "logp": -15.98899
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 7.5250864e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.166182
+          },
+          {
+            "token": "wax",
+            "logp": -19.35332
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5530,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000007613565098,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -3.3248216e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.2039995
+          },
+          {
+            "token": "**",
+            "logp": -15.56851
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.8551946e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.387081
+          },
+          {
+            "token": " wing",
+            "logp": -19.69854
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5531,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000000885455342,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.2260862e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.322578
+          },
+          {
+            "token": " Wax",
+            "logp": -16.383785
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 5.448237e-07,
+        "alternatives": [
+          {
+            "token": "wax",
+            "logp": -19.638018
+          },
+          {
+            "token": " wing",
+            "logp": -19.777374
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5532,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000012794052184,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 4.31668e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.5155945
+          },
+          {
+            "token": "Cedar",
+            "logp": -16.390635
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 2.1271408e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.787764
+          },
+          {
+            "token": " wing",
+            "logp": -19.052885
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5533,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999997145496408,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -2.2109598e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.544315
+          },
+          {
+            "token": "**",
+            "logp": -17.400839
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.640059e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.395647
+          },
+          {
+            "token": "wax",
+            "logp": -19.797876
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5534,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000000929693207,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.5376136e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.555752
+          },
+          {
+            "token": "**",
+            "logp": -17.42563
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 3.2177195e-07,
+        "alternatives": [
+          {
+            "token": "wax",
+            "logp": -18.737213
+          },
+          {
+            "token": "ing",
+            "logp": -19.428493
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5535,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000022314513897,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.3564866e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -16.021698
+          },
+          {
+            "token": "War",
+            "logp": -18.735338
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.1064112e-06,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.066685
+          },
+          {
+            "token": "wings",
+            "logp": -19.375977
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5536,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000000627711587,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -1.0803342e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -14.290451
+          },
+          {
+            "token": "**",
+            "logp": -16.670713
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.3634562e-06,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.721893
+          },
+          {
+            "token": "wings",
+            "logp": -19.745243
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5537,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000007180499628,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 6.1653554e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.411256
+          },
+          {
+            "token": "**",
+            "logp": -16.89808
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 8.1956387e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.439058
+          },
+          {
+            "token": " wing",
+            "logp": -19.594894
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5538,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000016575227038,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 2.361834e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -14.624216
+          },
+          {
+            "token": "**",
+            "logp": -15.1930065
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 9.5320866e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.000002
+          },
+          {
+            "token": " wing",
+            "logp": -19.343092
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5539,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000001222361075,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.2055971e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.726923
+          },
+          {
+            "token": "**",
+            "logp": -17.896303
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -9.611249e-07,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.962141
+          },
+          {
+            "token": "ing",
+            "logp": -20.086218
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5540,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999974090639064,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -3.2708049e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.622125
+          },
+          {
+            "token": " Wax",
+            "logp": -15.682492
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -1.911074e-06,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.183764
+          },
+          {
+            "token": "wings",
+            "logp": -19.62034
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5541,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.00000129616904,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.5962869e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.237677
+          },
+          {
+            "token": "**",
+            "logp": -18.256779
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 9.960495e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.095482
+          },
+          {
+            "token": "wax",
+            "logp": -19.142252
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5542,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000001819805956,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.4901161e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.121954
+          },
+          {
+            "token": "wax",
+            "logp": -18.286182
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 2.1494925e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.931734
+          },
+          {
+            "token": "wax",
+            "logp": -19.313696
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5543,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000000698724984,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.4179538e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.327542
+          },
+          {
+            "token": "**",
+            "logp": -15.808128
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.0556541e-06,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.448833
+          },
+          {
+            "token": "Wing",
+            "logp": -19.464308
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5544,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000011068774826,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.469627e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.687077
+          },
+          {
+            "token": "wax",
+            "logp": -18.502102
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 7.4412674e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.04833
+          },
+          {
+            "token": "wax",
+            "logp": -19.746418
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5545,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999991734515415,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -2.739951e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -16.290121
+          },
+          {
+            "token": "War",
+            "logp": -19.499067
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.0868534e-06,
+        "alternatives": [
+          {
+            "token": "wax",
+            "logp": -19.305904
+          },
+          {
+            "token": "wings",
+            "logp": -20.378563
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5546,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000020428580867,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.33786e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.742666
+          },
+          {
+            "token": "Cedar",
+            "logp": -17.650291
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 7.47852e-07,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -18.415894
+          },
+          {
+            "token": "Wing",
+            "logp": -19.078562
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5547,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000015416892885,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 2.2489112e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -14.625546
+          },
+          {
+            "token": "**",
+            "logp": -17.19813
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 8.34465e-07,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.142431
+          },
+          {
+            "token": "wings",
+            "logp": -19.220335
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5548,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999990842483693,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -2.8330833e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -14.44561
+          },
+          {
+            "token": "Cedar",
+            "logp": -15.072865
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.0015792e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.851347
+          },
+          {
+            "token": " wing",
+            "logp": -19.647348
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5549,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000025017102292,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.002002e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.567904
+          },
+          {
+            "token": "War",
+            "logp": -16.012848
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 2.0014122e-06,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -18.449158
+          },
+          {
+            "token": "wings",
+            "logp": -18.628279
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5550,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999979743754266,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -8.6426735e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.443299
+          },
+          {
+            "token": "War",
+            "logp": -17.43559
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -3.1869859e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.129887
+          },
+          {
+            "token": "wax",
+            "logp": -19.324753
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5551,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000011699746845,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 5.150214e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -14.927205
+          },
+          {
+            "token": "Cedar",
+            "logp": -15.170768
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.8249266e-06,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.539564
+          },
+          {
+            "token": "wings",
+            "logp": -19.850752
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5552,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000016323769823,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.387205e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.555156
+          },
+          {
+            "token": "Cedar",
+            "logp": -15.677135
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.8775463e-06,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.15022
+          },
+          {
+            "token": "wings",
+            "logp": -19.344944
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5553,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000035306501327,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.1478703e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.045201
+          },
+          {
+            "token": "Cedar",
+            "logp": -16.961975
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 3.9134175e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.896297
+          },
+          {
+            "token": "ing",
+            "logp": -19.339903
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5554,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000005558787746,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.592486e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.507662
+          },
+          {
+            "token": "**",
+            "logp": -15.538078
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 7.5250864e-07,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -18.798372
+          },
+          {
+            "token": "ing",
+            "logp": -19.550661
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5555,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000018524023007,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 4.3213367e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.760506
+          },
+          {
+            "token": "Cedar",
+            "logp": -16.498589
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 3.2726675e-06,
+        "alternatives": [
+          {
+            "token": "wax",
+            "logp": -19.288847
+          },
+          {
+            "token": "wings",
+            "logp": -19.319906
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5556,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000000348314705,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 7.1153045e-07,
+        "alternatives": [
+          {
+            "token": "Cedar",
+            "logp": -15.231042
+          },
+          {
+            "token": " Wax",
+            "logp": -15.384382
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -1.4901161e-08,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.570786
+          },
+          {
+            "token": "wax",
+            "logp": -19.333672
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5557,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.999999395106183,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 9.248033e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -16.31921
+          },
+          {
+            "token": "Cedar",
+            "logp": -16.613024
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -2.1345913e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.243704
+          },
+          {
+            "token": " wing",
+            "logp": -19.656181
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5558,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000016726567689,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 2.399087e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.061264
+          },
+          {
+            "token": "**",
+            "logp": -16.528532
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 9.4622374e-07,
+        "alternatives": [
+          {
+            "token": "ing",
+            "logp": -18.834566
+          },
+          {
+            "token": "wings",
+            "logp": -19.068478
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5559,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000002109445723,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -2.682209e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.715869
+          },
+          {
+            "token": "Cedar",
+            "logp": -16.822922
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 6.9011e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.064339
+          },
+          {
+            "token": " wing",
+            "logp": -19.388134
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5560,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999994793908356,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 6.798655e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.4413395
+          },
+          {
+            "token": "Cedar",
+            "logp": -18.60856
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -1.7210841e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.510748
+          },
+          {
+            "token": " wing",
+            "logp": -19.726849
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5561,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999999809078902,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 4.5727938e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.171728
+          },
+          {
+            "token": "Cedar",
+            "logp": -15.385851
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -4.954636e-07,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.115932
+          },
+          {
+            "token": "wings",
+            "logp": -19.302584
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5562,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999994728278889,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 6.816408e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -14.8711195
+          },
+          {
+            "token": "Cedar",
+            "logp": -16.62443
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -1.7359853e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.227987
+          },
+          {
+            "token": " wing",
+            "logp": -19.687418
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5563,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.000001264969665,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.5809353e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.082813
+          },
+          {
+            "token": "**",
+            "logp": -17.565838
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 2.1718442e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.811165
+          },
+          {
+            "token": " wing",
+            "logp": -19.411272
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5564,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000017234138852,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.8645078e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.180159
+          },
+          {
+            "token": "War",
+            "logp": -15.726922
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.582317e-06,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.374756
+          },
+          {
+            "token": "wings",
+            "logp": -19.444979
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5565,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999997038394739,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -1.2423843e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.7818
+          },
+          {
+            "token": "Cedar",
+            "logp": -15.903899
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 6.5006316e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.953192
+          },
+          {
+            "token": " wing",
+            "logp": -19.717005
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5566,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999998756684445,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.21071935e-08,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.277135
+          },
+          {
+            "token": "War",
+            "logp": -17.513905
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -2.6077032e-07,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -19.461674
+          },
+          {
+            "token": "wings",
+            "logp": -19.687279
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5567,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000004488175507,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -2.9578805e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.440927
+          },
+          {
+            "token": "Cedar",
+            "logp": -17.892027
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 3.8555154e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.003183
+          },
+          {
+            "token": "wax",
+            "logp": -19.48561
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5568,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999987632043649,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -3.3564866e-06,
+        "alternatives": [
+          {
+            "token": "Cedar",
+            "logp": -14.745592
+          },
+          {
+            "token": " Wax",
+            "logp": -15.500163
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 8.828938e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.634317
+          },
+          {
+            "token": "wax",
+            "logp": -18.907164
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5569,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000009483196797,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.6735867e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -14.9290285
+          },
+          {
+            "token": "Cedar",
+            "logp": -15.740655
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 2.2305176e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.31945
+          },
+          {
+            "token": "wax",
+            "logp": -18.686346
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5570,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.999999133928625,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": -2.676621e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -14.934159
+          },
+          {
+            "token": "**",
+            "logp": -16.960196
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 9.444775e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.50739
+          },
+          {
+            "token": " wing",
+            "logp": -19.54639
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5571,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000014444823433,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 7.50646e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.501954
+          },
+          {
+            "token": "Cedar",
+            "logp": -16.545158
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 2.1383166e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.480562
+          },
+          {
+            "token": "wax",
+            "logp": -20.087341
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5572,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000023581115804,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 1.8384308e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.349112
+          },
+          {
+            "token": "**",
+            "logp": -17.761896
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 2.8777868e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -18.977287
+          },
+          {
+            "token": "wax",
+            "logp": -19.444374
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5573,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000027334354857,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 3.5371631e-06,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.563656
+          },
+          {
+            "token": "Cedar",
+            "logp": -16.3199
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 1.9297004e-06,
+        "alternatives": [
+          {
+            "token": " wing",
+            "logp": -18.204256
+          },
+          {
+            "token": "Wing",
+            "logp": -18.633135
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5574,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 1.0000020548489612,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 5.576294e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -15.790186
+          },
+          {
+            "token": "Cedar",
+            "logp": -15.881238
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": 3.5520643e-06,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.0283
+          },
+          {
+            "token": "wax",
+            "logp": -19.375834
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5575,
+    "seed": 1,
+    "final_label": "Waxwing",
+    "confidence_score": 0.9999998483108415,
+    "logprobs": [
+      {
+        "token": "Wax",
+        "logp": 4.491303e-07,
+        "alternatives": [
+          {
+            "token": " Wax",
+            "logp": -14.781092
+          },
+          {
+            "token": "Cedar",
+            "logp": -15.839033
+          }
+        ]
+      },
+      {
+        "token": "wing",
+        "logp": -7.5250864e-07,
+        "alternatives": [
+          {
+            "token": "wings",
+            "logp": -19.51172
+          },
+          {
+            "token": " wing",
+            "logp": -19.628529
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5576,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.0000011499536279,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -6.92904e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.924713
+          },
+          {
+            "token": " Wood",
+            "logp": -15.218472
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 9.539144e-07,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -18.203938
+          },
+          {
+            "token": " pe",
+            "logp": -20.181534
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 3.1888485e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.656059
+          },
+          {
+            "token": "ck",
+            "logp": -16.426407
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5577,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.000001368269036,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": 1.2321398e-06,
+        "alternatives": [
+          {
+            "token": "N",
+            "logp": -15.656594
+          },
+          {
+            "token": " Wood",
+            "logp": -15.873442
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 2.223067e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -18.623373
+          },
+          {
+            "token": " pe",
+            "logp": -20.287996
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 6.495975e-07,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.489142
+          },
+          {
+            "token": "ck",
+            "logp": -17.803185
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5578,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.000000240281229,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -3.2987446e-06,
+        "alternatives": [
+          {
+            "token": "wood",
+            "logp": -16.09043
+          },
+          {
+            "token": "F",
+            "logp": -16.652016
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 1.8952414e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -19.453444
+          },
+          {
+            "token": " pe",
+            "logp": -19.964638
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 2.1243468e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -15.271565
+          },
+          {
+            "token": "eper",
+            "logp": -17.887375
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5579,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.9999980836504029,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -3.75323e-06,
+        "alternatives": [
+          {
+            "token": "wood",
+            "logp": -14.724026
+          },
+          {
+            "token": " Wood",
+            "logp": -15.342318
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": -6.817281e-07,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -20.124252
+          },
+          {
+            "token": " woodpe",
+            "logp": -21.449783
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -1.3140962e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.696728
+          },
+          {
+            "token": "ck",
+            "logp": -17.556927
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5580,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.9999950251976211,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -1.2461096e-05,
+        "alternatives": [
+          {
+            "token": "N",
+            "logp": -11.606369
+          },
+          {
+            "token": " Wood",
+            "logp": -14.472243
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": -2.745539e-06,
+        "alternatives": [
+          {
+            "token": " woodpe",
+            "logp": -19.964642
+          },
+          {
+            "token": "Pe",
+            "logp": -19.994587
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 2.8219074e-07,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -15.578564
+          },
+          {
+            "token": " woodpe",
+            "logp": -17.997412
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5581,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.0000026834543672,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": 2.1848828e-06,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -14.225671
+          },
+          {
+            "token": "wood",
+            "logp": -15.958872
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 3.1627715e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -19.903364
+          },
+          {
+            "token": "pre",
+            "logp": -20.538372
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 2.702698e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.572412
+          },
+          {
+            "token": "eper",
+            "logp": -17.707726
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5582,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.0000029575745069,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": 6.305054e-07,
+        "alternatives": [
+          {
+            "token": "wood",
+            "logp": -15.075885
+          },
+          {
+            "token": " Wood",
+            "logp": -15.091392
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 5.207956e-06,
+        "alternatives": [
+          {
+            "token": "pre",
+            "logp": -20.594175
+          },
+          {
+            "token": " pe",
+            "logp": -21.282095
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 3.034249e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.947764
+          },
+          {
+            "token": "ck",
+            "logp": -17.643244
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5583,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.000000372102216,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": 5.8917794e-07,
+        "alternatives": [
+          {
+            "token": " Wood",
+            "logp": -16.218197
+          },
+          {
+            "token": "N",
+            "logp": -16.335077
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 3.6731362e-06,
+        "alternatives": [
+          {
+            "token": " woodpe",
+            "logp": -21.252066
+          },
+          {
+            "token": "pre",
+            "logp": -21.43313
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -3.1460077e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -15.56303
+          },
+          {
+            "token": "ck",
+            "logp": -18.027897
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5584,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.0000015314059525,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": 2.4735928e-06,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -15.114831
+          },
+          {
+            "token": " Wood",
+            "logp": -16.336475
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 2.2510067e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -19.623219
+          },
+          {
+            "token": " pe",
+            "logp": -19.833801
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -1.3038516e-07,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.596736
+          },
+          {
+            "token": "eper",
+            "logp": -16.830942
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5585,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.9999959270241946,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -6.8731606e-06,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -11.936783
+          },
+          {
+            "token": " Wood",
+            "logp": -15.593144
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": -3.296882e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -19.216927
+          },
+          {
+            "token": " woodpe",
+            "logp": -19.366539
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -2.0489097e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -15.099876
+          },
+          {
+            "token": "ck",
+            "logp": -17.742012
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5586,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.9999975916027235,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -3.6414713e-06,
+        "alternatives": [
+          {
+            "token": "wood",
+            "logp": -15.285299
+          },
+          {
+            "token": "**",
+            "logp": -15.347116
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": -3.3471733e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -19.15251
+          },
+          {
+            "token": "pre",
+            "logp": -20.151457
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -2.3655593e-07,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -15.313601
+          },
+          {
+            "token": "eper",
+            "logp": -18.607212
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5587,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.000001501525944,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": 5.8463775e-07,
+        "alternatives": [
+          {
+            "token": "N",
+            "logp": -16.203505
+          },
+          {
+            "token": "F",
+            "logp": -16.460798
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 1.6372651e-06,
+        "alternatives": [
+          {
+            "token": " woodpe",
+            "logp": -19.910301
+          },
+          {
+            "token": " pe",
+            "logp": -20.421722
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 2.2826716e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -15.00192
+          },
+          {
+            "token": "ck",
+            "logp": -16.957317
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5588,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.0000014050563204,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -1.7955899e-06,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -13.18852
+          },
+          {
+            "token": " Wood",
+            "logp": -16.085537
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 3.9078295e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -18.896208
+          },
+          {
+            "token": " pe",
+            "logp": -19.31597
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 2.1029264e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.181374
+          },
+          {
+            "token": "eper",
+            "logp": -17.608166
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5589,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.0000012149207247,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -9.685755e-07,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -12.825046
+          },
+          {
+            "token": "wood",
+            "logp": -16.090733
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 3.7816644e-06,
+        "alternatives": [
+          {
+            "token": " woodpe",
+            "logp": -19.215673
+          },
+          {
+            "token": "Pe",
+            "logp": -19.517002
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 8.3167106e-07,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.877845
+          },
+          {
+            "token": "ck",
+            "logp": -16.498337
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5590,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.9999990910295681,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -9.2200935e-08,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -14.423531
+          },
+          {
+            "token": "wood",
+            "logp": -15.842447
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 6.975606e-07,
+        "alternatives": [
+          {
+            "token": " pe",
+            "logp": -19.964638
+          },
+          {
+            "token": " woodpe",
+            "logp": -20.024523
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -3.3322722e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.960196
+          },
+          {
+            "token": " woodpe",
+            "logp": -18.195704
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5591,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.000001427097635,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": 1.212582e-06,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -14.072053
+          },
+          {
+            "token": "N",
+            "logp": -15.914634
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 9.2200935e-07,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -18.677776
+          },
+          {
+            "token": " pe",
+            "logp": -19.102758
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 2.1466985e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -15.582846
+          },
+          {
+            "token": "ck",
+            "logp": -18.54494
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5592,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.9999993102006379,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -3.207475e-06,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -13.914672
+          },
+          {
+            "token": " Wood",
+            "logp": -15.769624
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 8.735806e-07,
+        "alternatives": [
+          {
+            "token": " woodpe",
+            "logp": -21.858644
+          },
+          {
+            "token": "picker",
+            "logp": -22.415161
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 2.644956e-07,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.602209
+          },
+          {
+            "token": "ck",
+            "logp": -17.06278
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5593,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.9999950633816851,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -2.047047e-05,
+        "alternatives": [
+          {
+            "token": "N",
+            "logp": -10.664485
+          },
+          {
+            "token": " Wood",
+            "logp": -15.499122
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 4.377216e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -19.504623
+          },
+          {
+            "token": " pe",
+            "logp": -20.353241
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 1.2833625e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.181341
+          },
+          {
+            "token": " woodpe",
+            "logp": -17.248041
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5594,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.0000003638367194,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": 3.5334378e-06,
+        "alternatives": [
+          {
+            "token": " Wood",
+            "logp": -15.73989
+          },
+          {
+            "token": "wood",
+            "logp": -16.246323
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": -1.994893e-06,
+        "alternatives": [
+          {
+            "token": " woodpe",
+            "logp": -24.772951
+          },
+          {
+            "token": "picker",
+            "logp": -24.911802
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -4.4703484e-07,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.5638275
+          },
+          {
+            "token": "ck",
+            "logp": -17.806274
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5595,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.9999580634226962,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -0.00012546033,
+        "alternatives": [
+          {
+            "token": "N",
+            "logp": -9.000162
+          },
+          {
+            "token": "Nut",
+            "logp": -13.056105
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 3.5986304e-06,
+        "alternatives": [
+          {
+            "token": "pre",
+            "logp": -19.875568
+          },
+          {
+            "token": "Pe",
+            "logp": -19.875568
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -3.9506704e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.196411
+          },
+          {
+            "token": "ck",
+            "logp": -15.205518
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5596,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.9999990332876106,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -2.2165477e-07,
+        "alternatives": [
+          {
+            "token": " Wood",
+            "logp": -14.275935
+          },
+          {
+            "token": "F",
+            "logp": -14.816663
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 1.3913959e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -18.832218
+          },
+          {
+            "token": " pe",
+            "logp": -19.62637
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -4.0698797e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.204158
+          },
+          {
+            "token": "ck",
+            "logp": -15.758156
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5597,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.000000760890856,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -1.847744e-06,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -13.79895
+          },
+          {
+            "token": " Wood",
+            "logp": -15.825075
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 1.0458753e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -19.419523
+          },
+          {
+            "token": "pre",
+            "logp": -19.66093
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 3.0845404e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.6140175
+          },
+          {
+            "token": "ck",
+            "logp": -17.12908
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5598,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 1.0000001674828407,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -4.5448542e-07,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -14.269576
+          },
+          {
+            "token": " Wood",
+            "logp": -15.412012
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 2.1783635e-06,
+        "alternatives": [
+          {
+            "token": " pe",
+            "logp": -20.319872
+          },
+          {
+            "token": "pre",
+            "logp": -20.40992
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -1.2214296e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -13.531525
+          },
+          {
+            "token": "ck",
+            "logp": -14.912353
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 5599,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.9999973252451771,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -2.156943e-06,
+        "alternatives": [
+          {
+            "token": "N",
+            "logp": -14.92158
+          },
+          {
+            "token": " Wood",
+            "logp": -16.078815
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": -2.7511269e-06,
+        "alternatives": [
+          {
+            "token": "Pe",
+            "logp": -19.205463
+          },
+          {
+            "token": " pe",
+            "logp": -19.949183
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": -3.1162053e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -14.309791
+          },
+          {
+            "token": "ck",
+            "logp": -17.666712
+          }
+        ]
+      }
+    ]
+  }
+]

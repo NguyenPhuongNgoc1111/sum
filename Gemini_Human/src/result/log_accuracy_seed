@@ -1,0 +1,44 @@
+Run started at: 2025-08-15 14:46:24
+=========================== SEED 1 ===================================
+
+Accuracy (with Unknown): 0.8520 (5107/5994)
+Accuracy (without Unknown): 0.8549 (5107/5974)
+Number of completely misclassified labels (Unknown): 20 (0.33%)
+Saved 887 error images to result/error_each_seed/Seed1_error_images.csv
+Saved: result/Visualize/S1_confusion_matrix.png
+Run started at: 2025-08-15 14:49:40
+
+=========================== SEED 2 ===================================
+
+Accuracy (with Unknown): 0.8517 (5105/5994)
+Accuracy (without Unknown): 0.8544 (5105/5975)
+Number of completely misclassified labels (Unknown): 19 (0.32%)
+Saved 889 error images to result/error_each_seed/Seed2_error_images.csv
+Saved: result/Visualize/S2_confusion_matrix.png
+Run started at: 2025-08-15 14:51:54
+
+=========================== SEED 3 ===================================
+
+Accuracy (with Unknown): 0.8502 (5096/5994)
+Accuracy (without Unknown): 0.8530 (5096/5974)
+Number of completely misclassified labels (Unknown): 20 (0.33%)
+Saved 898 error images to result/error_each_seed/Seed3_error_images.csv
+Saved: result/Visualize/S3_confusion_matrix.png
+Run started at: 2025-08-15 14:53:11
+
+=========================== SEED 11 ===================================
+
+Accuracy (with Unknown): 0.8514 (5103/5994)
+Accuracy (without Unknown): 0.8541 (5103/5975)
+Number of completely misclassified labels (Unknown): 19 (0.32%)
+Saved 891 error images to result/error_each_seed/Seed11_error_images.csv
+Saved: result/Visualize/S11_confusion_matrix.png
+Run started at: 2025-08-15 14:54:49
+
+=========================== SEED 42 ===================================
+
+Accuracy (with Unknown): 0.8507 (5099/5994)
+Accuracy (without Unknown): 0.8532 (5099/5976)
+Number of completely misclassified labels (Unknown): 18 (0.30%)
+Saved 895 error images to result/error_each_seed/Seed42_error_images.csv
+Saved: result/Visualize/S42_confusion_matrix.png

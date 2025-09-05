@@ -1,0 +1,3602 @@
+[
+  {
+    "image_id": 3900,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.999993286583685,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.5133992e-05,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -11.828892
+          },
+          {
+            "token": "L",
+            "logp": -12.873983
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.7071143e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.337723
+          },
+          {
+            "token": "arrow",
+            "logp": -22.201477
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3901,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999872307173779,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.504699e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -10.860535
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.830744
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -4.917383e-07,
+        "alternatives": [
+          {
+            "token": "rows",
+            "logp": -22.126276
+          },
+          {
+            "token": "arrow",
+            "logp": -22.421843
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3902,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999484058274501,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.000103954226,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -9.704667
+          },
+          {
+            "token": " Sparrow",
+            "logp": -10.326992
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 7.6321885e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.349764
+          },
+          {
+            "token": "arrow",
+            "logp": -22.367872
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3903,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9953496248407261,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.009322994,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -5.2726574
+          },
+          {
+            "token": "Pip",
+            "logp": -5.6526985
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 5.5041164e-07,
+        "alternatives": [
+          {
+            "token": "ling",
+            "logp": -19.705534
+          },
+          {
+            "token": "ow",
+            "logp": -21.387041
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3904,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9556460500273817,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.09073607,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -2.4453962
+          },
+          {
+            "token": "War",
+            "logp": -10.66442
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 7.1991235e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.643919
+          },
+          {
+            "token": "arrow",
+            "logp": -22.512041
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3905,
+    "seed": 1,
+    "final_label": "Pipit",
+    "confidence_score": 0.999330956867732,
+    "logprobs": [
+      {
+        "token": "Pip",
+        "logp": -0.0013368279,
+        "alternatives": [
+          {
+            "token": "Spar",
+            "logp": -6.633112
+          },
+          {
+            "token": "L",
+            "logp": -10.751712
+          }
+        ]
+      },
+      {
+        "token": "it",
+        "logp": -1.706183e-06,
+        "alternatives": [
+          {
+            "token": "et",
+            "logp": -20.265913
+          },
+          {
+            "token": "IT",
+            "logp": -20.419538
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3906,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.749744084512495,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.5760488,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -0.82614416
+          },
+          {
+            "token": "B",
+            "logp": -9.078824
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.0973384e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.663347
+          },
+          {
+            "token": "arrow",
+            "logp": -21.738018
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3907,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999804489362395,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -3.8649887e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -10.357154
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.544975
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -4.5262277e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.73803
+          },
+          {
+            "token": "arrow",
+            "logp": -22.266127
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3908,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999990940563803,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.4116598e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.923297
+          },
+          {
+            "token": "B",
+            "logp": -14.33779
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 5.9977174e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.078917
+          },
+          {
+            "token": "ling",
+            "logp": -21.387688
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3909,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9832823775364138,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.03372138,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -3.4075427
+          },
+          {
+            "token": " Sparrow",
+            "logp": -10.78127
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.5017729e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.340797
+          },
+          {
+            "token": "ling",
+            "logp": -22.051237
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3910,
+    "seed": 1,
+    "final_label": "Junco",
+    "confidence_score": 1.0000006323682,
+    "logprobs": [
+      {
+        "token": "Jun",
+        "logp": 3.574416e-06,
+        "alternatives": [
+          {
+            "token": " Jun",
+            "logp": -18.818207
+          },
+          {
+            "token": "**",
+            "logp": -19.405891
+          }
+        ]
+      },
+      {
+        "token": "co",
+        "logp": -2.30968e-06,
+        "alternatives": [
+          {
+            "token": "ko",
+            "logp": -14.338861
+          },
+          {
+            "token": "ico",
+            "logp": -17.36134
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3911,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999821627706853,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -3.7100166e-05,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -10.655877
+          },
+          {
+            "token": "B",
+            "logp": -11.612429
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.4253892e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.765287
+          },
+          {
+            "token": "arrow",
+            "logp": -22.786331
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3912,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999084859141845,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.00018352456,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -8.884158
+          },
+          {
+            "token": "Jun",
+            "logp": -10.07672
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 4.8801303e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.889738
+          },
+          {
+            "token": "arrow",
+            "logp": -21.749866
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3913,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999778487374429,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -4.791841e-05,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -10.624942
+          },
+          {
+            "token": "L",
+            "logp": -10.92507
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.6153942e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.893883
+          },
+          {
+            "token": "arrow",
+            "logp": -22.190166
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3914,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9996575445312648,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.0006865598,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -7.4993973
+          },
+          {
+            "token": " Sparrow",
+            "logp": -9.855268
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.53156e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.309898
+          },
+          {
+            "token": "arrow",
+            "logp": -22.159136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3915,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9976624056841804,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.0046826266,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -5.3807793
+          },
+          {
+            "token": "L",
+            "logp": -9.795323
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.9650906e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.053238
+          },
+          {
+            "token": "arrow",
+            "logp": -21.949678
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3916,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9960507815167687,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.00791621,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -4.860245
+          },
+          {
+            "token": "B",
+            "logp": -9.150289
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.1355227e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.41657
+          },
+          {
+            "token": "ling",
+            "logp": -22.111208
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3917,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9808586002381742,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.038654335,
+        "alternatives": [
+          {
+            "token": "Mead",
+            "logp": -3.7291603
+          },
+          {
+            "token": "Pip",
+            "logp": -4.370449
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.9860606e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.918428
+          },
+          {
+            "token": "arrow",
+            "logp": -21.227057
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3918,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999162543267147,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.00016896985,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -9.622611
+          },
+          {
+            "token": "L",
+            "logp": -9.714941
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.4714897e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.309898
+          },
+          {
+            "token": "ling",
+            "logp": -22.639727
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3919,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999943832093242,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.2954697e-05,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -11.435225
+          },
+          {
+            "token": "L",
+            "logp": -14.206237
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.7210841e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.49232
+          },
+          {
+            "token": "arrow",
+            "logp": -22.204088
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3920,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9993198669702947,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.0013624504,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -6.691584
+          },
+          {
+            "token": " Sparrow",
+            "logp": -9.587519
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.7215498e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.263762
+          },
+          {
+            "token": "ling",
+            "logp": -21.958399
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3921,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9771210353539325,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.04629164,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -3.0961497
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.390777
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.1401793e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.293728
+          },
+          {
+            "token": "arrow",
+            "logp": -21.865032
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3922,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999462450399497,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.00010859035,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -9.898814
+          },
+          {
+            "token": "B",
+            "logp": -10.04479
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.0775402e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.645483
+          },
+          {
+            "token": "arrow",
+            "logp": -22.247896
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3923,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999284695324259,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.00014682487,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -9.142524
+          },
+          {
+            "token": "L",
+            "logp": -10.295474
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.758818e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -22.103014
+          },
+          {
+            "token": "rows",
+            "logp": -23.013754
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3924,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999892037014304,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.000574e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -11.311405
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.920136
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -1.5869737e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -22.006968
+          },
+          {
+            "token": "arrow",
+            "logp": -22.301933
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3925,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9956385985961957,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.008742275,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -4.7473345
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.009218
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.9488077e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.07348
+          },
+          {
+            "token": "arrow",
+            "logp": -21.888718
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3926,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999877842072135,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.7933042e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -11.063311
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.377341
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.5013072e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.417871
+          },
+          {
+            "token": "arrow",
+            "logp": -22.423115
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3927,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999963510847573,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -4.766509e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.865105
+          },
+          {
+            "token": "V",
+            "logp": -14.996534
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -2.5313348e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.89654
+          },
+          {
+            "token": "r",
+            "logp": -22.780287
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3928,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 1.0000005210169052,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": 1.2456439e-08,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -13.189323
+          },
+          {
+            "token": "Jun",
+            "logp": -13.422235
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.0295771e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.73146
+          },
+          {
+            "token": "rows",
+            "logp": -21.678797
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3929,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999827669554906,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -3.6371872e-05,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -10.7883415
+          },
+          {
+            "token": "Jun",
+            "logp": -11.06826
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.905486e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.417873
+          },
+          {
+            "token": "arrow",
+            "logp": -21.819237
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3930,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999978672735743,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -5.4091215e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.2975
+          },
+          {
+            "token": "Jun",
+            "logp": -13.763452
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.1436641e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.063982
+          },
+          {
+            "token": "arrow",
+            "logp": -22.578312
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3931,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999921336149051,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.6517937e-05,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -11.453497
+          },
+          {
+            "token": "Jun",
+            "logp": -12.544213
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 7.8510493e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.565014
+          },
+          {
+            "token": "arrow",
+            "logp": -22.05046
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3932,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999970393299328,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -6.1113387e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.263577
+          },
+          {
+            "token": "Jun",
+            "logp": -13.344135
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.899898e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.30971
+          },
+          {
+            "token": "arrow",
+            "logp": -21.971216
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3933,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.999997329436066,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -4.6985224e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.683629
+          },
+          {
+            "token": "Jun",
+            "logp": -14.494931
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -6.426126e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.908022
+          },
+          {
+            "token": "arrow",
+            "logp": -22.170542
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3934,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999967701785659,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -5.364418e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.217244
+          },
+          {
+            "token": "**",
+            "logp": -15.433342
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -1.0952353e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.787983
+          },
+          {
+            "token": "arrow",
+            "logp": -21.664507
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3935,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999976158170921,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.611188e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.9357815
+          },
+          {
+            "token": "sp",
+            "logp": -15.054434
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -3.1571835e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.88112
+          },
+          {
+            "token": "arrow",
+            "logp": -22.310995
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3936,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999874875266567,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.5507994e-05,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -11.06825
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.5765505
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 4.8289075e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.061264
+          },
+          {
+            "token": "arrow",
+            "logp": -22.13961
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3937,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 1.0000009620566628,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -3.091991e-07,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.742923
+          },
+          {
+            "token": "Jun",
+            "logp": -14.858405
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.2333115e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.50936
+          },
+          {
+            "token": "arrow",
+            "logp": -22.341913
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3938,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999937815784344,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.0283664e-05,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -12.178426
+          },
+          {
+            "token": " Sparrow",
+            "logp": -13.068685
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -2.1532178e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.995806
+          },
+          {
+            "token": "arrow",
+            "logp": -22.372217
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3939,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9998772233673677,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.00024671573,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -8.396139
+          },
+          {
+            "token": "B",
+            "logp": -11.14766
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.1473894e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -22.235104
+          },
+          {
+            "token": "arrow",
+            "logp": -22.452377
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3940,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 1.0000000800937483,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": 2.719462e-07,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.813653
+          },
+          {
+            "token": "sp",
+            "logp": -15.200403
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -1.1175871e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -22.181704
+          },
+          {
+            "token": "arrow",
+            "logp": -22.428951
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3941,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999990956862089,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -4.4740736e-06,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -12.509105
+          },
+          {
+            "token": " Sparrow",
+            "logp": -12.538575
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.6654452e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.262922
+          },
+          {
+            "token": "rows",
+            "logp": -22.343405
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3942,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999978300207799,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -4.3585896e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.251225
+          },
+          {
+            "token": "Jun",
+            "logp": -15.461152
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.8626451e-08,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.30971
+          },
+          {
+            "token": "arrow",
+            "logp": -22.09469
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3943,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 1.000000319676501,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.9236468e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.927122
+          },
+          {
+            "token": "Jun",
+            "logp": -14.966869
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.5629997e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.619097
+          },
+          {
+            "token": "arrow",
+            "logp": -21.370365
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3944,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9994414528558148,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.0011188327,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -6.804202
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.766891
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.4263205e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.433292
+          },
+          {
+            "token": "arrow",
+            "logp": -22.004812
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3945,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999975375862318,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -3.878027e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.661678
+          },
+          {
+            "token": "Jun",
+            "logp": -14.663413
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -1.0468066e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.047832
+          },
+          {
+            "token": "arrow",
+            "logp": -22.142153
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3946,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999891538763697,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.0358711e-05,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -11.181424
+          },
+          {
+            "token": " Sparrow",
+            "logp": -12.573741
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -1.3336539e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.726734
+          },
+          {
+            "token": "arrow",
+            "logp": -21.61821
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3947,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9995658802620038,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.0008719591,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -7.055638
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.7933445
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.5311095e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.350601
+          },
+          {
+            "token": "arrow",
+            "logp": -21.934822
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3948,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999986682096869,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -4.166737e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.139697
+          },
+          {
+            "token": "Jun",
+            "logp": -14.13007
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.5031546e-06,
+        "alternatives": [
+          {
+            "token": "arrow",
+            "logp": -21.709515
+          },
+          {
+            "token": "ow",
+            "logp": -22.124826
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3949,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 1.000000414671451,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": 6.938353e-08,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -13.419973
+          },
+          {
+            "token": "sp",
+            "logp": -15.236904
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 7.599592e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.908022
+          },
+          {
+            "token": "arrow",
+            "logp": -21.630066
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3950,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999972411934556,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -6.240327e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.013767
+          },
+          {
+            "token": "sp",
+            "logp": -14.4606695
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 7.227063e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.12579
+          },
+          {
+            "token": "arrow",
+            "logp": -21.75536
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3951,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999968409588398,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -3.6489218e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.758924
+          },
+          {
+            "token": "Jun",
+            "logp": -13.679136
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -2.6691705e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.580936
+          },
+          {
+            "token": "arrow",
+            "logp": -21.826935
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3952,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999982630849085,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.6670674e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.538572
+          },
+          {
+            "token": "Jun",
+            "logp": -15.671735
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -1.8067658e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.045458
+          },
+          {
+            "token": "arrow",
+            "logp": -21.909729
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3953,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999951035837875,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.0637566e-05,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -11.675384
+          },
+          {
+            "token": " Sparrow",
+            "logp": -12.531148
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 8.447096e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.551174
+          },
+          {
+            "token": "arrow",
+            "logp": -22.139433
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3954,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999987543568458,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.0144507e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -13.292447
+          },
+          {
+            "token": "sp",
+            "logp": -15.121958
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -4.7683716e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.355257
+          },
+          {
+            "token": "arrow",
+            "logp": -21.972048
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3955,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 1.0000000186264502,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.0263175e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -13.044883
+          },
+          {
+            "token": "Jun",
+            "logp": -13.133204
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.0635704e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -22.360506
+          },
+          {
+            "token": "arrow",
+            "logp": -22.453527
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3956,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 1.000000464613658,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.3602042e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.609463
+          },
+          {
+            "token": "Jun",
+            "logp": -13.201632
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.2894313e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -22.314196
+          },
+          {
+            "token": "arrow",
+            "logp": -22.453838
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3957,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999931827418226,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.295656e-05,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -11.749527
+          },
+          {
+            "token": " Sparrow",
+            "logp": -12.818585
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -6.7800283e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.49361
+          },
+          {
+            "token": "arrow",
+            "logp": -22.265972
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3958,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9998972170744269,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.00020899437,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -8.659415
+          },
+          {
+            "token": "B",
+            "logp": -10.346508
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.4179538e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.53411
+          },
+          {
+            "token": "arrow",
+            "logp": -22.78633
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3959,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999860572673008,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.93646e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -11.032886
+          },
+          {
+            "token": "Jun",
+            "logp": -11.417261
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.4789402e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.8805
+          },
+          {
+            "token": "arrow",
+            "logp": -23.075811
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3960,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999967757664978,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -3.453344e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.497459
+          },
+          {
+            "token": "B",
+            "logp": -13.247451
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -2.9951334e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.466293
+          },
+          {
+            "token": "arrow",
+            "logp": -21.896542
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3961,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999754571574805,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -5.1949173e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -10.091533
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.86808
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.8628856e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.43329
+          },
+          {
+            "token": "arrow",
+            "logp": -22.051237
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3962,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9997592602127242,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.00048207305,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -7.9196906
+          },
+          {
+            "token": "Jun",
+            "logp": -9.19894
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 5.355105e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.325302
+          },
+          {
+            "token": "arrow",
+            "logp": -22.28303
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3963,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9982372879022594,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.003531471,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -6.181464
+          },
+          {
+            "token": "Jun",
+            "logp": -6.7874556
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.9359944e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.919403
+          },
+          {
+            "token": "arrow",
+            "logp": -22.816013
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3964,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.719484276420928,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.658445,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -0.7300221
+          },
+          {
+            "token": "Tow",
+            "logp": -8.470922
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.7872524e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.678644
+          },
+          {
+            "token": "arrow",
+            "logp": -22.219524
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3965,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9954857859175796,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.009051537,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -4.721219
+          },
+          {
+            "token": "B",
+            "logp": -9.272132
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.6691705e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.950943
+          },
+          {
+            "token": "arrow",
+            "logp": -21.626541
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3966,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999974319395475,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -8.9891255e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.41046
+          },
+          {
+            "token": "B",
+            "logp": -12.760258
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.852998e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.304108
+          },
+          {
+            "token": "arrow",
+            "logp": -21.814081
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3967,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.999988367848654,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.5106594e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -10.696093
+          },
+          {
+            "token": " Sparrow",
+            "logp": -12.755904
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.842156e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.564915
+          },
+          {
+            "token": "rows",
+            "logp": -22.290493
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3968,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9977556330558237,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.0044935104,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -5.4309444
+          },
+          {
+            "token": "B",
+            "logp": -9.393003
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -2.682209e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.705776
+          },
+          {
+            "token": "r",
+            "logp": -23.041166
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3969,
+    "seed": 1,
+    "final_label": "Junco",
+    "confidence_score": 0.8482588302004574,
+    "logprobs": [
+      {
+        "token": "Jun",
+        "logp": -0.32913813,
+        "alternatives": [
+          {
+            "token": "Spar",
+            "logp": -1.2714218
+          },
+          {
+            "token": "B",
+            "logp": -10.620028
+          }
+        ]
+      },
+      {
+        "token": "co",
+        "logp": -8.009374e-07,
+        "alternatives": [
+          {
+            "token": "ko",
+            "logp": -14.199471
+          },
+          {
+            "token": "ico",
+            "logp": -17.370317
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3970,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999946118478661,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -1.3544224e-05,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -11.757815
+          },
+          {
+            "token": "B",
+            "logp": -12.242895
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.7678907e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.196173
+          },
+          {
+            "token": "arrow",
+            "logp": -22.228617
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3971,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9988882635201025,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.0022216998,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -6.124269
+          },
+          {
+            "token": "B",
+            "logp": -11.062884
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -3.0100346e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.509026
+          },
+          {
+            "token": "arrow",
+            "logp": -22.808779
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3972,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9944574753785385,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.011117738,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -4.8677464
+          },
+          {
+            "token": "War",
+            "logp": -6.00107
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.8551946e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.628456
+          },
+          {
+            "token": "arrow",
+            "logp": -22.26354
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3973,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999814645247841,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -3.891345e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -10.432883
+          },
+          {
+            "token": "Jun",
+            "logp": -12.105227
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.842156e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.042831
+          },
+          {
+            "token": "arrow",
+            "logp": -22.429798
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3974,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999842836477532,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -3.5091303e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -10.730699
+          },
+          {
+            "token": "Jun",
+            "logp": -11.490044
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.6583515e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.365839
+          },
+          {
+            "token": "arrow",
+            "logp": -22.13943
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3975,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999908735458464,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -2.0610169e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -11.264381
+          },
+          {
+            "token": "Jun",
+            "logp": -12.261124
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.3571774e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.109234
+          },
+          {
+            "token": "arrow",
+            "logp": -22.436375
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3976,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999451158726889,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.000106967986,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -9.306205
+          },
+          {
+            "token": "B",
+            "logp": -11.514084
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -2.803281e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.109238
+          },
+          {
+            "token": "arrow",
+            "logp": -22.824312
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3977,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.999966267368608,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -6.882846e-05,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -9.737914
+          },
+          {
+            "token": "B",
+            "logp": -11.935383
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.3620593e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -22.436375
+          },
+          {
+            "token": "arrow",
+            "logp": -22.917547
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3978,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9998955576290842,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.00021029636,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -8.652323
+          },
+          {
+            "token": "Jun",
+            "logp": -10.488492
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.4007092e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.728003
+          },
+          {
+            "token": "arrow",
+            "logp": -22.301931
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3979,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9665806548648029,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.06798208,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -2.7232556
+          },
+          {
+            "token": "B",
+            "logp": -10.346466
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 1.013279e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.124548
+          },
+          {
+            "token": "ro",
+            "logp": -22.81124
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3980,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999664356992437,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -6.529316e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -9.838776
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.637941
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -1.8365681e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -22.09519
+          },
+          {
+            "token": "arrow",
+            "logp": -22.928234
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3981,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.8979180969331247,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.21535543,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -1.6417241
+          },
+          {
+            "token": " Sparrow",
+            "logp": -9.638299
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.5881454e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.693737
+          },
+          {
+            "token": "arrow",
+            "logp": -22.45019
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3982,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999408602030567,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.00011749333,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -9.341541
+          },
+          {
+            "token": "Jun",
+            "logp": -10.573942
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -7.8976154e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.509666
+          },
+          {
+            "token": "arrow",
+            "logp": -22.29869
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3983,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.999980603533064,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -4.2352825e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -10.856602
+          },
+          {
+            "token": "Jun",
+            "logp": -11.124319
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.5595149e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.888714
+          },
+          {
+            "token": "arrow",
+            "logp": -22.321436
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3984,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.999973229957324,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -5.088467e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -10.236597
+          },
+          {
+            "token": "Jun",
+            "logp": -11.451684
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -2.656132e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -22.244087
+          },
+          {
+            "token": "arrow",
+            "logp": -22.383352
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3985,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999462626180339,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.0001074553,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -9.295401
+          },
+          {
+            "token": " Sparrow",
+            "logp": -11.433105
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": -2.2351742e-08,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.030596
+          },
+          {
+            "token": "arrow",
+            "logp": -21.630066
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3986,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999972246626012,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -6.5062195e-06,
+        "alternatives": [
+          {
+            "token": " Sparrow",
+            "logp": -12.771037
+          },
+          {
+            "token": "Jun",
+            "logp": -12.884229
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 9.55537e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -21.566626
+          },
+          {
+            "token": "arrow",
+            "logp": -22.356684
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3987,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.9999818715054232,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -3.69912e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -10.250892
+          },
+          {
+            "token": " Sparrow",
+            "logp": -12.749078
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 7.338822e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -20.231262
+          },
+          {
+            "token": "arrow",
+            "logp": -21.8809
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3988,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.0000000665895676,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": 1.2200326e-07,
+        "alternatives": [
+          {
+            "token": "Gr",
+            "logp": -16.236822
+          },
+          {
+            "token": " Star",
+            "logp": -16.948391
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": 1.1175871e-08,
+        "alternatives": [
+          {
+            "token": "link",
+            "logp": -23.116749
+          },
+          {
+            "token": "iling",
+            "logp": -23.24124
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3989,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.000001212582735,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": 1.4714897e-06,
+        "alternatives": [
+          {
+            "token": "Gr",
+            "logp": -16.352308
+          },
+          {
+            "token": " Star",
+            "logp": -17.266853
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": 9.536743e-07,
+        "alternatives": [
+          {
+            "token": " Star",
+            "logp": -21.850319
+          },
+          {
+            "token": "bird",
+            "logp": -22.095627
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3990,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.00000321248596,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": 3.5949051e-06,
+        "alternatives": [
+          {
+            "token": " Star",
+            "logp": -16.466904
+          },
+          {
+            "token": "Gr",
+            "logp": -16.527403
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": 2.8300565e-06,
+        "alternatives": [
+          {
+            "token": "bird",
+            "logp": -23.651402
+          },
+          {
+            "token": " Star",
+            "logp": -23.834768
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3991,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.00000156206204,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": 2.602581e-06,
+        "alternatives": [
+          {
+            "token": "Gr",
+            "logp": -16.412998
+          },
+          {
+            "token": " Star",
+            "logp": -17.022102
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": 5.2154064e-07,
+        "alternatives": [
+          {
+            "token": " Star",
+            "logp": -22.890018
+          },
+          {
+            "token": "bird",
+            "logp": -23.364082
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3992,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.0000020610189988,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": 3.2782555e-07,
+        "alternatives": [
+          {
+            "token": "Gr",
+            "logp": -15.061267
+          },
+          {
+            "token": " Star",
+            "logp": -17.114923
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": 3.7942082e-06,
+        "alternatives": [
+          {
+            "token": "bird",
+            "logp": -23.546144
+          },
+          {
+            "token": "link",
+            "logp": -23.639513
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3993,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 0.999999628402369,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": -1.4360994e-06,
+        "alternatives": [
+          {
+            "token": "Gr",
+            "logp": -13.186041
+          },
+          {
+            "token": " Star",
+            "logp": -17.375095
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": 6.92904e-07,
+        "alternatives": [
+          {
+            "token": "bird",
+            "logp": -22.72304
+          },
+          {
+            "token": " Star",
+            "logp": -22.738533
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3994,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.0000015645067288,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": 3.2854732e-06,
+        "alternatives": [
+          {
+            "token": " Star",
+            "logp": -17.14279
+          },
+          {
+            "token": "Gr",
+            "logp": -17.513975
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": -1.5646219e-07,
+        "alternatives": [
+          {
+            "token": " Star",
+            "logp": -21.758495
+          },
+          {
+            "token": "iling",
+            "logp": -22.32618
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3995,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.000001295470539,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": 3.1199306e-06,
+        "alternatives": [
+          {
+            "token": " Star",
+            "logp": -17.224024
+          },
+          {
+            "token": "Gr",
+            "logp": -17.285664
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": -5.289912e-07,
+        "alternatives": [
+          {
+            "token": "link",
+            "logp": -20.634338
+          },
+          {
+            "token": "LING",
+            "logp": -20.89903
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3996,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.0000002309680267,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": -2.9988587e-06,
+        "alternatives": [
+          {
+            "token": " Star",
+            "logp": -17.22302
+          },
+          {
+            "token": "Gr",
+            "logp": -18.391384
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": 3.4607947e-06,
+        "alternatives": [
+          {
+            "token": "link",
+            "logp": -23.038984
+          },
+          {
+            "token": "iling",
+            "logp": -23.319027
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3997,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.0000001573935124,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": -1.0188669e-06,
+        "alternatives": [
+          {
+            "token": "Gr",
+            "logp": -16.029806
+          },
+          {
+            "token": " Star",
+            "logp": -16.824476
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": 1.3336539e-06,
+        "alternatives": [
+          {
+            "token": "link",
+            "logp": -20.182835
+          },
+          {
+            "token": "LING",
+            "logp": -20.186735
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3998,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.0000013571125708,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": 1.3209647e-06,
+        "alternatives": [
+          {
+            "token": " Star",
+            "logp": -17.204597
+          },
+          {
+            "token": "**",
+            "logp": -18.243292
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": 1.3932586e-06,
+        "alternatives": [
+          {
+            "token": "star",
+            "logp": -23.730986
+          },
+          {
+            "token": " Star",
+            "logp": -23.730986
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 3999,
+    "seed": 1,
+    "final_label": "Starling",
+    "confidence_score": 1.000001223758599,
+    "logprobs": [
+      {
+        "token": "Star",
+        "logp": 3.6470592e-06,
+        "alternatives": [
+          {
+            "token": " Star",
+            "logp": -17.02095
+          },
+          {
+            "token": "Gr",
+            "logp": -18.256777
+          }
+        ]
+      },
+      {
+        "token": "ling",
+        "logp": -1.1995435e-06,
+        "alternatives": [
+          {
+            "token": "bird",
+            "logp": -22.82862
+          },
+          {
+            "token": "link",
+            "logp": -23.01437
+          }
+        ]
+      }
+    ]
+  }
+]

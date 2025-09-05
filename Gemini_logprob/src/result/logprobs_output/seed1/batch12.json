@@ -1,0 +1,3616 @@
+[
+  {
+    "image_id": 1100,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999991221124354,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 9.096693e-07,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -13.421848
+          },
+          {
+            "token": "V",
+            "logp": -14.319335
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.6654452e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.761324
+          },
+          {
+            "token": "C",
+            "logp": -21.455065
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1101,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.99993489242769,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00012818165,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -9.045057
+          },
+          {
+            "token": "Say",
+            "logp": -11.394342
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.0377338e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.813791
+          },
+          {
+            "token": " catcher",
+            "logp": -22.13006
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1102,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999960327483995,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -8.881674e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -11.41724
+          },
+          {
+            "token": " Fly",
+            "logp": -13.9717045
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 9.4715506e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.516678
+          },
+          {
+            "token": " catcher",
+            "logp": -21.414627
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1103,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.999997643756671,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -5.0254166e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -12.748941
+          },
+          {
+            "token": "Say",
+            "logp": -13.0983
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.1292439e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.172085
+          },
+          {
+            "token": " catcher",
+            "logp": -22.421747
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1104,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.0000014342378136,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -5.8300793e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -13.85716
+          },
+          {
+            "token": "P",
+            "logp": -14.036499
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.4514815e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.611269
+          },
+          {
+            "token": "C",
+            "logp": -22.431969
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1105,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999673860823454,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -6.77295e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -9.816572
+          },
+          {
+            "token": "V",
+            "logp": -11.216323
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.500601e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.0233
+          },
+          {
+            "token": " catcher",
+            "logp": -21.825018
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1106,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999878677342465,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -2.1522865e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -11.032878
+          },
+          {
+            "token": "V",
+            "logp": -12.989739
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.7418137e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.49074
+          },
+          {
+            "token": " catcher",
+            "logp": -21.217472
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1107,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999991219960355,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 1.4961697e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -14.563051
+          },
+          {
+            "token": " Fly",
+            "logp": -14.927204
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -3.2521784e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.444578
+          },
+          {
+            "token": " catcher",
+            "logp": -21.951096
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1108,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.99998944351407,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -2.192054e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -10.750435
+          },
+          {
+            "token": "V",
+            "logp": -13.735473
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 8.074567e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.813787
+          },
+          {
+            "token": "C",
+            "logp": -22.268818
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1109,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9996795990732433,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 2.7175993e-06,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -14.6595745
+          },
+          {
+            "token": "Ac",
+            "logp": -15.266093
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.6563724e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -19.786251
+          },
+          {
+            "token": " catcher",
+            "logp": -20.049946
+          }
+        ]
+      },
+      {
+        "token": "\n",
+        "logp": -0.00096773077,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -6.9411874
+          },
+          {
+            "token": ".",
+            "logp": -15.713424
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1110,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999945695018452,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -1.4392601e-05,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -11.362161
+          },
+          {
+            "token": "P",
+            "logp": -12.308968
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.5315752e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.03876
+          },
+          {
+            "token": " catcher",
+            "logp": -21.732712
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1111,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999832773116257,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -3.1348318e-05,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -10.895449
+          },
+          {
+            "token": "King",
+            "logp": -11.115528
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.0973384e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.733871
+          },
+          {
+            "token": " catcher",
+            "logp": -21.769367
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1112,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.0000015098787898,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -6.62636e-07,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -13.865705
+          },
+          {
+            "token": " Fly",
+            "logp": -14.826612
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.6823913e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.351208
+          },
+          {
+            "token": " catcher",
+            "logp": -22.246456
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1113,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.0000020107274414,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 4.8428774e-07,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -13.282478
+          },
+          {
+            "token": " Fly",
+            "logp": -14.143586
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.5371631e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.865595
+          },
+          {
+            "token": " catcher",
+            "logp": -21.683113
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1114,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999991637890746,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 7.8068115e-07,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -13.814351
+          },
+          {
+            "token": " Fly",
+            "logp": -14.562757
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.4531037e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.762089
+          },
+          {
+            "token": "watcher",
+            "logp": -21.190819
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1115,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999900127792226,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -2.3435336e-05,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -10.942363
+          },
+          {
+            "token": "V",
+            "logp": -12.713235
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.4607947e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.359451
+          },
+          {
+            "token": " catcher",
+            "logp": -22.212025
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1116,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9998996331418901,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00020458829,
+        "alternatives": [
+          {
+            "token": "King",
+            "logp": -8.645926
+          },
+          {
+            "token": "Say",
+            "logp": -10.475686
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.8444996e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.008427
+          },
+          {
+            "token": " catcher",
+            "logp": -21.20893
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1117,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999975290878527,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -4.8263464e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -12.560273
+          },
+          {
+            "token": " Fly",
+            "logp": -13.113937
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.15484e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.659243
+          },
+          {
+            "token": " catcher",
+            "logp": -22.161198
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1118,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.00000091659644,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -4.2060856e-07,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -14.200579
+          },
+          {
+            "token": "P",
+            "logp": -14.502504
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.2538006e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.633041
+          },
+          {
+            "token": " catcher",
+            "logp": -21.91007
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1119,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.0000006593766173,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 3.2056123e-06,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -14.564456
+          },
+          {
+            "token": "P",
+            "logp": -15.647988
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.8868595e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.476377
+          },
+          {
+            "token": " catcher",
+            "logp": -22.536526
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1120,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999936027654924,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -1.3712794e-05,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -11.760683
+          },
+          {
+            "token": "P",
+            "logp": -11.814318
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 9.1828406e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.72632
+          },
+          {
+            "token": "C",
+            "logp": -21.49861
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1121,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999964311782432,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -6.582588e-06,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -12.116434
+          },
+          {
+            "token": " Fly",
+            "logp": -14.452307
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -5.5506825e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.67279
+          },
+          {
+            "token": " catcher",
+            "logp": -21.475079
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1122,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999961567883852,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -8.8131055e-06,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -12.089969
+          },
+          {
+            "token": "P",
+            "logp": -12.5813265
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.1266675e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.78433
+          },
+          {
+            "token": " catcher",
+            "logp": -21.311453
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1123,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999954253538337,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -9.633601e-06,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -12.205662
+          },
+          {
+            "token": "P",
+            "logp": -13.518555
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 4.8428774e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.504286
+          },
+          {
+            "token": " catcher",
+            "logp": -21.383047
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1124,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.0000008054779244,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 8.868519e-07,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -13.791896
+          },
+          {
+            "token": "Say",
+            "logp": -14.65388
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 7.241033e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.217987
+          },
+          {
+            "token": "C",
+            "logp": -21.511854
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1125,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999988377101254,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -5.364418e-07,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -13.466952
+          },
+          {
+            "token": "Say",
+            "logp": -14.411723
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.7881393e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.719082
+          },
+          {
+            "token": " catcher",
+            "logp": -21.66573
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1126,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999986626216943,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -6.057322e-06,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -13.678312
+          },
+          {
+            "token": "Say",
+            "logp": -13.73788
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.3825636e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.233461
+          },
+          {
+            "token": " catcher",
+            "logp": -21.434566
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1127,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999981552845515,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -7.438939e-06,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -11.829856
+          },
+          {
+            "token": " Fly",
+            "logp": -13.862775
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.7495047e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.518108
+          },
+          {
+            "token": " catcher",
+            "logp": -21.493696
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1128,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999972563274488,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -5.5767596e-06,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -12.885868
+          },
+          {
+            "token": "P",
+            "logp": -13.238158
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 8.940697e-08,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.416391
+          },
+          {
+            "token": "C",
+            "logp": -21.329016
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1129,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999754254934581,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -4.6646222e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -10.243343
+          },
+          {
+            "token": "Say",
+            "logp": -11.5418215
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.503395e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.40256
+          },
+          {
+            "token": " catcher",
+            "logp": -21.541603
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1130,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999971125549186,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -5.126698e-06,
+        "alternatives": [
+          {
+            "token": "King",
+            "logp": -12.2662735
+          },
+          {
+            "token": " Fly",
+            "logp": -13.828893
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -6.482005e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.124117
+          },
+          {
+            "token": " catcher",
+            "logp": -21.510712
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1131,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.0000004371396305,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 3.145542e-07,
+        "alternatives": [
+          {
+            "token": "King",
+            "logp": -13.161372
+          },
+          {
+            "token": " Fly",
+            "logp": -14.919611
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 5.5972487e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.899563
+          },
+          {
+            "token": " catcher",
+            "logp": -21.978659
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1132,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9998263915158973,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00034807692,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -8.150546
+          },
+          {
+            "token": "King",
+            "logp": -10.399787
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 8.298084e-07,
+        "alternatives": [
+          {
+            "token": " catcher",
+            "logp": -20.80371
+          },
+          {
+            "token": "catch",
+            "logp": -20.850128
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1133,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999983133761724,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -4.45731e-06,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -14.080062
+          },
+          {
+            "token": "Say",
+            "logp": -14.080062
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.0840595e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.756678
+          },
+          {
+            "token": " catcher",
+            "logp": -22.123983
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1134,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999987697236568,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 6.146729e-07,
+        "alternatives": [
+          {
+            "token": "King",
+            "logp": -14.414808
+          },
+          {
+            "token": " Fly",
+            "logp": -14.708374
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -3.0752271e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.842897
+          },
+          {
+            "token": " catcher",
+            "logp": -21.767117
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1135,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999968474780192,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -3.233552e-06,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -13.801993
+          },
+          {
+            "token": "Say",
+            "logp": -16.12324
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -3.0715019e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.538105
+          },
+          {
+            "token": " catcher",
+            "logp": -21.953829
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1136,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999996819534006,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -1.7341226e-06,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -13.555369
+          },
+          {
+            "token": "V",
+            "logp": -15.130674
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.0980293e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.292257
+          },
+          {
+            "token": " catcher",
+            "logp": -21.683115
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1137,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.0000019243471117,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 3.1851232e-07,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -14.057503
+          },
+          {
+            "token": "P",
+            "logp": -15.748676
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.5301782e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.580221
+          },
+          {
+            "token": " catcher",
+            "logp": -21.478256
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1138,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999954672632729,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -5.785376e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -12.049983
+          },
+          {
+            "token": " Fly",
+            "logp": -14.313497
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -3.280118e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.540865
+          },
+          {
+            "token": " catcher",
+            "logp": -21.817593
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1139,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999995175749163,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -3.853813e-06,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -13.835257
+          },
+          {
+            "token": "P",
+            "logp": -15.498841
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.8889626e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.203968
+          },
+          {
+            "token": " catcher",
+            "logp": -21.03929
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1140,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9994294409313648,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0011422615,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -6.7820487
+          },
+          {
+            "token": "P",
+            "logp": -12.139393
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 8.177012e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.710836
+          },
+          {
+            "token": " catcher",
+            "logp": -21.713884
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1141,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.999994742232237,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -1.1424534e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -11.5004
+          },
+          {
+            "token": "Say",
+            "logp": -13.326576
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 9.0897083e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.021862
+          },
+          {
+            "token": " catcher",
+            "logp": -21.86689
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1142,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9222531530382364,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.16187215,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -1.9015591
+          },
+          {
+            "token": "War",
+            "logp": -9.553929
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.1026859e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.02386
+          },
+          {
+            "token": " catcher",
+            "logp": -22.11427
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1143,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999999417923517,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -1.0211952e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -13.651741
+          },
+          {
+            "token": " Fly",
+            "logp": -14.3968
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 9.047799e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.653095
+          },
+          {
+            "token": " catcher",
+            "logp": -21.593416
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1144,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999982295573322,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -3.6824495e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -12.491905
+          },
+          {
+            "token": " Fly",
+            "logp": -14.789627
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.4156103e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.915808
+          },
+          {
+            "token": " catcher",
+            "logp": -22.053144
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1145,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.999998325483402,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -2.0060688e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -13.24283
+          },
+          {
+            "token": "Say",
+            "logp": -14.064083
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.3429672e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.671844
+          },
+          {
+            "token": " catcher",
+            "logp": -22.092157
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1146,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999914789005144,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -1.7034821e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -10.924515
+          },
+          {
+            "token": " Fly",
+            "logp": -14.558367
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -7.4505806e-09,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.828445
+          },
+          {
+            "token": " catcher",
+            "logp": -22.247992
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1147,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999978698347188,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -6.4140186e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -11.902017
+          },
+          {
+            "token": " Fly",
+            "logp": -13.932639
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.1536835e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.205908
+          },
+          {
+            "token": "C",
+            "logp": -21.93844
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1148,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999995315448598,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 7.376075e-07,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -13.6138115
+          },
+          {
+            "token": "P",
+            "logp": -14.9792385
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.674518e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.889256
+          },
+          {
+            "token": " catcher",
+            "logp": -21.951094
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1149,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999316982038239,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00013796892,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -9.385044
+          },
+          {
+            "token": "Say",
+            "logp": -9.8365
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.3606623e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.793756
+          },
+          {
+            "token": "C",
+            "logp": -21.889618
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1150,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9998961757602595,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00021022971,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -9.103544
+          },
+          {
+            "token": "P",
+            "logp": -9.199396
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.5704503e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.871191
+          },
+          {
+            "token": " catcher",
+            "logp": -20.995012
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1151,
+    "seed": 1,
+    "final_label": "Warbler",
+    "confidence_score": 0.9982673382671308,
+    "logprobs": [
+      {
+        "token": "War",
+        "logp": -0.0034689102,
+        "alternatives": [
+          {
+            "token": "Gold",
+            "logp": -6.4252543
+          },
+          {
+            "token": "King",
+            "logp": -6.4252543
+          }
+        ]
+      },
+      {
+        "token": "bler",
+        "logp": 5.811453e-07,
+        "alternatives": [
+          {
+            "token": "ble",
+            "logp": -18.609491
+          },
+          {
+            "token": "blers",
+            "logp": -21.065983
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1152,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999970560937333,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -2.9224902e-06,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -13.741967
+          },
+          {
+            "token": "P",
+            "logp": -14.292929
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.965331e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.772762
+          },
+          {
+            "token": "C",
+            "logp": -21.990349
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1153,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999993024396433,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -1.0114163e-06,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -14.441987
+          },
+          {
+            "token": "V",
+            "logp": -14.593348
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -3.837049e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.54897
+          },
+          {
+            "token": " catcher",
+            "logp": -22.01234
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1154,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.0000015207344763,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": 4.0605664e-07,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -13.368105
+          },
+          {
+            "token": " Fly",
+            "logp": -14.633784
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.63541e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.235157
+          },
+          {
+            "token": "C",
+            "logp": -21.68978
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1155,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9998337187317629,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00032990798,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -8.381489
+          },
+          {
+            "token": "War",
+            "logp": -9.362341
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.682209e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.047647
+          },
+          {
+            "token": " catcher",
+            "logp": -22.913641
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1156,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999986471384651,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -8.374918e-07,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -12.704812
+          },
+          {
+            "token": " Fly",
+            "logp": -15.180264
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.8682331e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.871195
+          },
+          {
+            "token": " catcher",
+            "logp": -21.689783
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1157,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9046419619017358,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.20043334,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -1.7090565
+          },
+          {
+            "token": "P",
+            "logp": -7.4974494
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.2684613e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -19.931929
+          },
+          {
+            "token": " catcher",
+            "logp": -21.556253
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1158,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999996876577388,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -7.7462755e-07,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -13.909723
+          },
+          {
+            "token": " Fly",
+            "logp": -14.150121
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.4994293e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.376904
+          },
+          {
+            "token": " catcher",
+            "logp": -21.445505
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1159,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999431890757017,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00011133216,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -9.146126
+          },
+          {
+            "token": "P",
+            "logp": -12.080499
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.2929162e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.950779
+          },
+          {
+            "token": " catcher",
+            "logp": -22.322262
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1160,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9594843469981837,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.082720816,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -2.8209543
+          },
+          {
+            "token": "P",
+            "logp": -3.9211264
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.2612512e-06,
+        "alternatives": [
+          {
+            "token": " catcher",
+            "logp": -21.270502
+          },
+          {
+            "token": "catch",
+            "logp": -21.28594
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1161,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9978829698123453,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.004238515,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -5.496346
+          },
+          {
+            "token": "War",
+            "logp": -9.097139
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -3.3527613e-08,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.555725
+          },
+          {
+            "token": " catcher",
+            "logp": -21.450047
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1162,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999237164143907,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0001563821,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -8.805752
+          },
+          {
+            "token": " Fly",
+            "logp": -13.28273
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.8091093e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.488138
+          },
+          {
+            "token": "C",
+            "logp": -21.86558
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1163,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.999999077991075,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -3.9506704e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -13.92053
+          },
+          {
+            "token": " Fly",
+            "logp": -14.5416
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.1066517e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.814186
+          },
+          {
+            "token": "C",
+            "logp": -22.572002
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1164,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9998555148126003,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00028911605,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -8.536843
+          },
+          {
+            "token": "Say",
+            "logp": -9.295716
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.2479722e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.442154
+          },
+          {
+            "token": " catcher",
+            "logp": -22.589144
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1165,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9977988817710559,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.004408926,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -5.7511206
+          },
+          {
+            "token": "Say",
+            "logp": -6.713008
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.8374994e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.299198
+          },
+          {
+            "token": "C",
+            "logp": -21.93844
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1166,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9995194506063789,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00096147135,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -7.205641
+          },
+          {
+            "token": "P",
+            "logp": -8.444956
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.4156103e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.762775
+          },
+          {
+            "token": " catcher",
+            "logp": -22.058636
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1167,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.991128481136075,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.017822199,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -4.140394
+          },
+          {
+            "token": "P",
+            "logp": -6.350048
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.1175871e-08,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.892845
+          },
+          {
+            "token": " catcher",
+            "logp": -21.759995
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1168,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999962700601562,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -1.1058524e-05,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -12.215835
+          },
+          {
+            "token": "P",
+            "logp": -12.6610775
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.5986304e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.558798
+          },
+          {
+            "token": " catcher",
+            "logp": -21.794258
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1169,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999999855645001,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -7.590279e-07,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -13.319539
+          },
+          {
+            "token": "V",
+            "logp": -13.88015
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 7.301569e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.45792
+          },
+          {
+            "token": "C",
+            "logp": -22.421747
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1170,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999538495499148,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -9.369105e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -9.575518
+          },
+          {
+            "token": "Say",
+            "logp": -10.696161
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.3880199e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.117218
+          },
+          {
+            "token": "watcher",
+            "logp": -21.30617
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1171,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9992388014286852,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0015254132,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -6.923145
+          },
+          {
+            "token": "P",
+            "logp": -7.5356574
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.4363399e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.139935
+          },
+          {
+            "token": " catcher",
+            "logp": -21.157146
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1172,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999340158783979,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00013450952,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -9.425475
+          },
+          {
+            "token": "P",
+            "logp": -9.829904
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.5369227e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.403677
+          },
+          {
+            "token": " catcher",
+            "logp": -22.223963
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1173,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9913385557706899,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.017402224,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -4.126415
+          },
+          {
+            "token": "P",
+            "logp": -6.82179
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.8789003e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.063158
+          },
+          {
+            "token": " catcher",
+            "logp": -22.022411
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1174,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9934402694253897,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.013163478,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -4.3709764
+          },
+          {
+            "token": "P",
+            "logp": -7.7403135
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 7.976778e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.923454
+          },
+          {
+            "token": "C",
+            "logp": -21.466106
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1175,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.000001440757038,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -9.231735e-07,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -13.066226
+          },
+          {
+            "token": "King",
+            "logp": -13.600388
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.8046855e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.979538
+          },
+          {
+            "token": " catcher",
+            "logp": -22.181366
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1176,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9986936987151863,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0026116767,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -5.981463
+          },
+          {
+            "token": "P",
+            "logp": -9.387028
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.6337802e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.833906
+          },
+          {
+            "token": "C",
+            "logp": -21.726332
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1177,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9993867029157709,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0012276601,
+        "alternatives": [
+          {
+            "token": "King",
+            "logp": -7.402992
+          },
+          {
+            "token": "Say",
+            "logp": -7.402992
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 6.8964437e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.899563
+          },
+          {
+            "token": " catcher",
+            "logp": -21.901869
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1178,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999342673157876,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00013225526,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -8.927026
+          },
+          {
+            "token": " Fly",
+            "logp": -13.740183
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 7.855706e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.008678
+          },
+          {
+            "token": " catcher",
+            "logp": -20.736092
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1179,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999873713456421,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -2.1956861e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -11.002371
+          },
+          {
+            "token": "Say",
+            "logp": -12.646483
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -3.3006072e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.170559
+          },
+          {
+            "token": " catcher",
+            "logp": -21.973438
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1180,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.999953826324837,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -9.413995e-05,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -9.71776
+          },
+          {
+            "token": "P",
+            "logp": -10.250949
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.7904676e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.487022
+          },
+          {
+            "token": "C",
+            "logp": -21.674986
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1181,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999325139845836,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00013792329,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -8.994899
+          },
+          {
+            "token": "Say",
+            "logp": -11.191434
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 2.9467046e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.001328
+          },
+          {
+            "token": "C",
+            "logp": -22.032265
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1182,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9997950662421469,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.00040979031,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -7.936107
+          },
+          {
+            "token": "Say",
+            "logp": -9.883691
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.1920929e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.294596
+          },
+          {
+            "token": " catcher",
+            "logp": -21.771524
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1183,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.999996258884198,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -8.745119e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -12.005614
+          },
+          {
+            "token": "Say",
+            "logp": -13.141664
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.2628734e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.892574
+          },
+          {
+            "token": "C",
+            "logp": -22.374464
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1184,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 1.000001498615573,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -4.535541e-07,
+        "alternatives": [
+          {
+            "token": " Fly",
+            "logp": -14.152723
+          },
+          {
+            "token": "P",
+            "logp": -14.508508
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.450783e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.986586
+          },
+          {
+            "token": " catcher",
+            "logp": -21.631165
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1185,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9964812451170448,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0070515373,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -5.3916645
+          },
+          {
+            "token": "P",
+            "logp": -6.004141
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.616776e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -19.33367
+          },
+          {
+            "token": "watcher",
+            "logp": -22.043364
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1186,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9994035110518077,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0011944626,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -6.7851186
+          },
+          {
+            "token": "V",
+            "logp": -10.012826
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.128763e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.61352
+          },
+          {
+            "token": " catcher",
+            "logp": -22.042944
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1187,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999988325878915,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -2.500601e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -12.872608
+          },
+          {
+            "token": "Say",
+            "logp": -13.814362
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.6577542e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.418013
+          },
+          {
+            "token": " catcher",
+            "logp": -22.41881
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1188,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999954095215363,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -5.979091e-06,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -12.826063
+          },
+          {
+            "token": "Say",
+            "logp": -12.941955
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -3.201887e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.784912
+          },
+          {
+            "token": " catcher",
+            "logp": -21.60243
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1189,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999611804347488,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -7.5927004e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -9.716607
+          },
+          {
+            "token": "Say",
+            "logp": -11.075139
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.7136335e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.939528
+          },
+          {
+            "token": " catcher",
+            "logp": -21.878979
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1190,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999671063447081,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -6.745546e-05,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -10.081606
+          },
+          {
+            "token": "P",
+            "logp": -10.496735
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.6670674e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.37932
+          },
+          {
+            "token": " catcher",
+            "logp": -22.080585
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1191,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9994805849944536,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0010428345,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -7.028709
+          },
+          {
+            "token": "P",
+            "logp": -8.770638
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.7346035e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.172949
+          },
+          {
+            "token": " catcher",
+            "logp": -21.03929
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1192,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999724155370583,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -5.4055825e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -10.388134
+          },
+          {
+            "token": "Say",
+            "logp": -10.736745
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.1138618e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.146952
+          },
+          {
+            "token": " catcher",
+            "logp": -22.009357
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1193,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999783562973783,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -4.0808693e-05,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -10.211215
+          },
+          {
+            "token": "P",
+            "logp": -12.361537
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -2.4791807e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.411047
+          },
+          {
+            "token": " catcher",
+            "logp": -22.619774
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1194,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999933464497349,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -1.4316291e-05,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -11.181418
+          },
+          {
+            "token": "Say",
+            "logp": -13.729997
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 1.0091462e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.105433
+          },
+          {
+            "token": " catcher",
+            "logp": -21.136292
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1195,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9982358290631814,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0035349801,
+        "alternatives": [
+          {
+            "token": "King",
+            "logp": -5.758145
+          },
+          {
+            "token": "Say",
+            "logp": -7.9112754
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.522262e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.846033
+          },
+          {
+            "token": "C",
+            "logp": -22.14391
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1196,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9995960520969321,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0008067887,
+        "alternatives": [
+          {
+            "token": "P",
+            "logp": -7.3737183
+          },
+          {
+            "token": "Say",
+            "logp": -8.630391
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.270324e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.054724
+          },
+          {
+            "token": " catcher",
+            "logp": -21.961376
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1197,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9999759500473048,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -5.183695e-05,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -9.975499
+          },
+          {
+            "token": "King",
+            "logp": -12.120036
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.7364662e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.92496
+          },
+          {
+            "token": " catcher",
+            "logp": -22.119556
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1198,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9765976929292024,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.047361758,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -3.191565
+          },
+          {
+            "token": "P",
+            "logp": -5.2706494
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 7.785857e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.846434
+          },
+          {
+            "token": "C",
+            "logp": -23.247381
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1199,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9972881487158894,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0054316698,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -5.2498965
+          },
+          {
+            "token": "P",
+            "logp": -8.758175
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 5.9977174e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.514692
+          },
+          {
+            "token": "C",
+            "logp": -21.56648
+          }
+        ]
+      }
+    ]
+  }
+]

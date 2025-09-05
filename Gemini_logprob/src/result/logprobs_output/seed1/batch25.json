@@ -1,0 +1,3882 @@
+[
+  {
+    "image_id": 2400,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000012854006262,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.2487872e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.523983
+          },
+          {
+            "token": " King",
+            "logp": -17.753332
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.3220124e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.58711
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.2105
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2401,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.000000996049996,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.1608936e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.181877
+          },
+          {
+            "token": "king",
+            "logp": -16.737352
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 8.312054e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.145634
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.547188
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2402,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999993334061021,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.8417056e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.118437
+          },
+          {
+            "token": " King",
+            "logp": -16.92858
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -1.7173588e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.373547
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.54548
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2403,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999992982486963,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.4437904e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.911614
+          },
+          {
+            "token": "king",
+            "logp": -16.063612
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.0402873e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.959084
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.596928
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2404,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000020034224069,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.7008355e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.158045
+          },
+          {
+            "token": " King",
+            "logp": -17.876932
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.3060053e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.444607
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.453754
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2405,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000001696171643,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.5331974e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.276905
+          },
+          {
+            "token": "king",
+            "logp": -16.845207
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.8724317e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.136555
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.526356
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2406,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.00000030023516,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 4.961621e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.29638
+          },
+          {
+            "token": "king",
+            "logp": -17.603313
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.0430813e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.786299
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.965706
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2407,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.000001596288174,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -4.61936e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.807695
+          },
+          {
+            "token": "king",
+            "logp": -16.40645
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.6545098e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.605984
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.470964
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2408,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000002280940261,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -3.3993274e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.65192
+          },
+          {
+            "token": "king",
+            "logp": -17.228983
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.8555154e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.020216
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.160604
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2409,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999996731058034,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.4735928e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.631161
+          },
+          {
+            "token": "king",
+            "logp": -16.741203
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.8198043e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.023447
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.427294
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2410,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000014074622405,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.2628734e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.375018
+          },
+          {
+            "token": " King",
+            "logp": -16.57413
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.5520491e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.47181
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.993496
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2411,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000025387885227,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.658235e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.871762
+          },
+          {
+            "token": "king",
+            "logp": -17.295433
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.4193356e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.874485
+          },
+          {
+            "token": "Fisher",
+            "logp": -19.355453
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2412,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999987119817215,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.6207417e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.8129835
+          },
+          {
+            "token": "king",
+            "logp": -16.208836
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 4.4703484e-08,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.466377
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.069674
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2413,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000015769632433,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.198387e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -17.208683
+          },
+          {
+            "token": " King",
+            "logp": -18.203827
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 9.55537e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.538862
+          },
+          {
+            "token": "Fisher",
+            "logp": -19.203808
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2414,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000031143475197,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 5.9977174e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.782247
+          },
+          {
+            "token": " King",
+            "logp": -17.15428
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 5.6289136e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.818848
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.705606
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2415,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000018933805024,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -1.2293458e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.698338
+          },
+          {
+            "token": " King",
+            "logp": -17.668467
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.909692e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.431776
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.085638
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2416,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000021355249302,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.7644058e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.92952
+          },
+          {
+            "token": " King",
+            "logp": -17.176767
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 5.066395e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.752169
+          },
+          {
+            "token": "isher",
+            "logp": -19.773117
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2417,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999981615709399,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -1.1175871e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.236557
+          },
+          {
+            "token": "king",
+            "logp": -16.867771
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.5592744e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.974798
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.17579
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2418,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999985098850003,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.2293458e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.952941
+          },
+          {
+            "token": "king",
+            "logp": -16.861704
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -3.1031668e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.251074
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.75002
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2419,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000021290056664,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.6768615e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.437262
+          },
+          {
+            "token": "king",
+            "logp": -17.550398
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 5.811453e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.648722
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.718851
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2420,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000015934941997,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.4403056e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.536547
+          },
+          {
+            "token": " King",
+            "logp": -17.10871
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.5331974e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.870926
+          },
+          {
+            "token": "Fisher",
+            "logp": -19.945906
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2421,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000010384251892,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.5441328e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.61569
+          },
+          {
+            "token": " किंग",
+            "logp": -16.768734
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 5.327165e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.818853
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.262676
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2422,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000004889444696,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.2333115e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -17.169926
+          },
+          {
+            "token": "king",
+            "logp": -17.755188
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -1.2554228e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.505379
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.723951
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2423,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.00000228034595,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 8.782372e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.246264
+          },
+          {
+            "token": "king",
+            "logp": -16.845205
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.6824495e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -18.405237
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.50662
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2424,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000007599595238,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -6.7800283e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.83411
+          },
+          {
+            "token": " King",
+            "logp": -17.808424
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.1979213e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.843084
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.339987
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2425,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.000002876393837,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.222376e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.865664
+          },
+          {
+            "token": "king",
+            "logp": -17.343878
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.5304034e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.602873
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.48782
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2426,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000013125835914,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 5.9767626e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.548637
+          },
+          {
+            "token": "king",
+            "logp": -17.239435
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.0274892e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.392788
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.531923
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2427,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999999646097506,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.5683472e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.053
+          },
+          {
+            "token": " किंग",
+            "logp": -16.915611
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -1.6391277e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.94436
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.03733
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2428,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.000002887569819,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.5036355e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.708084
+          },
+          {
+            "token": "king",
+            "logp": -16.650503
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.2714958e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.096489
+          },
+          {
+            "token": "Fisher",
+            "logp": -19.528843
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2429,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000005280600643,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -5.1781535e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.060509
+          },
+          {
+            "token": "king",
+            "logp": -16.969055
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.5739352e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.194216
+          },
+          {
+            "token": "Fisher",
+            "logp": -19.363731
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2430,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999995669350887,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.5646219e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.276903
+          },
+          {
+            "token": " किंग",
+            "logp": -16.507008
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -1.0225922e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -18.097364
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.112917
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2431,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.999999615363824,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.8533319e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.38225
+          },
+          {
+            "token": " किंग",
+            "logp": -16.443953
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.6226044e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.235636
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.404856
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2432,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000019352902227,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -6.072223e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.677137
+          },
+          {
+            "token": "king",
+            "logp": -15.982778
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 4.477799e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.08938
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.47709
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2433,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000018700974835,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 8.2794577e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.554769
+          },
+          {
+            "token": " किंग",
+            "logp": -15.585336
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.9122457e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.659834
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.814682
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2434,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000023401835132,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 8.7870285e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.094042
+          },
+          {
+            "token": " किंग",
+            "logp": -16.49054
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.8016587e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.162594
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.918406
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2435,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999983692555297,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -5.289912e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.000013
+          },
+          {
+            "token": " किंग",
+            "logp": -16.385633
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.7325004e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.588955
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.585972
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2436,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.999998837244376,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -3.296882e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.83012
+          },
+          {
+            "token": "king",
+            "logp": -17.24819
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 9.713694e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.514847
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.862316
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2437,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.000002891760781,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.0715019e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.704727
+          },
+          {
+            "token": "king",
+            "logp": -16.796673
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.7120113e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -16.700796
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.095655
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2438,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000008447099067,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.849847e-07,
+        "alternatives": [
+          {
+            "token": "Hum",
+            "logp": -15.052547
+          },
+          {
+            "token": "king",
+            "logp": -16.593657
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.4044344e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.695353
+          },
+          {
+            "token": " Fisher",
+            "logp": -17.850592
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2439,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000018605513807,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.0638108e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.660719
+          },
+          {
+            "token": " King",
+            "logp": -16.983934
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.6572885e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.762743
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.144012
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2440,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000004363246953,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.719462e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.718533
+          },
+          {
+            "token": "king",
+            "logp": -16.24369
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.1445954e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.126709
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.69622
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2441,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000005043113271,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -1.2628734e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.94658
+          },
+          {
+            "token": " किंग",
+            "logp": -17.302748
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.2714958e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.30574
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.77016
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2442,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000021392502632,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.8556755e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.821833
+          },
+          {
+            "token": " किंग",
+            "logp": -16.313568
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.8929284e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.756508
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.02139
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2443,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000026988018418,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.6652048e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.036383
+          },
+          {
+            "token": " किंग",
+            "logp": -16.891348
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.7323916e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.368147
+          },
+          {
+            "token": "ﬁ",
+            "logp": -18.958714
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2444,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999992949890485,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -3.1050295e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.348846
+          },
+          {
+            "token": "Ring",
+            "logp": -16.812479
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.6950071e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.004019
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.470213
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2445,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999985925397404,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -5.909242e-07,
+        "alternatives": [
+          {
+            "token": "Ring",
+            "logp": -14.604901
+          },
+          {
+            "token": "king",
+            "logp": -15.804332
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.2239983e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.1918
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.651545
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2446,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000005979091788,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.803281e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.777641
+          },
+          {
+            "token": "king",
+            "logp": -16.85519
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.999099e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -18.35961
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.406061
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2447,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000011055969311,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.5855767e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.797977
+          },
+          {
+            "token": "king",
+            "logp": -17.167288
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 6.2561594e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.780285
+          },
+          {
+            "token": "Fisher",
+            "logp": -19.336958
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2448,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000011869712844,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.099201e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.745716
+          },
+          {
+            "token": "king",
+            "logp": -16.884708
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.7474016e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.473196
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.652498
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2449,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999997369014049,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -5.3364784e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.506895
+          },
+          {
+            "token": "king",
+            "logp": -17.28345
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 7.4505806e-09,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -18.365227
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.551357
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2450,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000024125940103,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.1031668e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.166977
+          },
+          {
+            "token": " किंग",
+            "logp": -15.744965
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.7220154e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.441809
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.923468
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2451,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000033772396029,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.8652648e-06,
+        "alternatives": [
+          {
+            "token": "Ring",
+            "logp": -14.308295
+          },
+          {
+            "token": " किंग",
+            "logp": -16.05621
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.889203e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.33279
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.379627
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2452,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999989029026118,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 4.5448542e-07,
+        "alternatives": [
+          {
+            "token": "Ring",
+            "logp": -14.74403
+          },
+          {
+            "token": "king",
+            "logp": -15.420416
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.6486814e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.003527
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.762894
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2453,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000011157250475,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -5.1781535e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.249622
+          },
+          {
+            "token": " King",
+            "logp": -16.060429
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.7492642e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.670168
+          },
+          {
+            "token": "ris",
+            "logp": -17.78345
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2454,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999997466802896,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -4.1443855e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.3162
+          },
+          {
+            "token": "Ring",
+            "logp": -15.486287
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -9.2200935e-08,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.36402
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.25301
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2455,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999923920548406,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -1.7253682e-05,
+        "alternatives": [
+          {
+            "token": "Ring",
+            "logp": -10.78307
+          },
+          {
+            "token": "king",
+            "logp": -14.936493
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.0377338e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.0538
+          },
+          {
+            "token": " Fisher",
+            "logp": -17.388273
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2456,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000011250382828,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -1.616776e-06,
+        "alternatives": [
+          {
+            "token": "Ring",
+            "logp": -14.347483
+          },
+          {
+            "token": "king",
+            "logp": -14.838731
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.8668513e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.17793
+          },
+          {
+            "token": " Fisher",
+            "logp": -17.534319
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2457,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000029071276257,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.2901222e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -17.372486
+          },
+          {
+            "token": " किंग",
+            "logp": -17.450016
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.5241246e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -18.078575
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.450663
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2458,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999979818260365,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -1.532957e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.120565
+          },
+          {
+            "token": "king",
+            "logp": -16.706448
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.503395e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.139198
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.687326
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2459,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000002421438983,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 4.5262277e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.049698
+          },
+          {
+            "token": " King",
+            "logp": -16.170647
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.1664968e-08,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.220354
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.883356
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2460,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999980200101601,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -1.1511147e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.606365
+          },
+          {
+            "token": " King",
+            "logp": -16.897924
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.8088689e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.330637
+          },
+          {
+            "token": " Fisher",
+            "logp": -17.36384
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2461,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.000002409567203,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.6246922e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.351127
+          },
+          {
+            "token": " King",
+            "logp": -16.440285
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.1944364e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -16.712032
+          },
+          {
+            "token": " Fisher",
+            "logp": -17.642094
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2462,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.000001610490847,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.3965182e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.426866
+          },
+          {
+            "token": " King",
+            "logp": -15.759853
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.8244609e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.282314
+          },
+          {
+            "token": " Fisher",
+            "logp": -17.871555
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2463,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000004060567824,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -1.3038516e-06,
+        "alternatives": [
+          {
+            "token": " King",
+            "logp": -16.276907
+          },
+          {
+            "token": " किंग",
+            "logp": -16.44806
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.115965e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.62133
+          },
+          {
+            "token": "Fisher",
+            "logp": -19.330097
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2464,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000003706664538,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 4.0326267e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.022303
+          },
+          {
+            "token": " King",
+            "logp": -16.437265
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.380701e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.44587
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.476873
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2465,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999995157124173,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.9390136e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.003872
+          },
+          {
+            "token": " किंग",
+            "logp": -16.17299
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.907589e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.99707
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.301125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2466,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000024610229283,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.3317913e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.50962
+          },
+          {
+            "token": " किंग",
+            "logp": -15.661179
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.5902485e-06,
+        "alternatives": [
+          {
+            "token": "ris",
+            "logp": -17.825434
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.856644
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2467,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999984232721281,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -3.7252903e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.646506
+          },
+          {
+            "token": " King",
+            "logp": -16.244974
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.7809292e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -18.061869
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.217997
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2468,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000017393628327,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.7809292e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.522055
+          },
+          {
+            "token": " King",
+            "logp": -16.722672
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 6.9779344e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.230753
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.674608
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2469,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999976726276083,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -3.1199306e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.406057
+          },
+          {
+            "token": " King",
+            "logp": -17.30275
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -1.5348196e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.214067
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.579905
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2470,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000003426685586,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.8572977e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.57248
+          },
+          {
+            "token": "king",
+            "logp": -16.664581
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.5426347e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.843082
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.998524
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2471,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000021392502583,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 8.8848174e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.6468935
+          },
+          {
+            "token": " किंग",
+            "logp": -15.951348
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.3900142e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -18.518564
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.689947
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2472,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000026263330988,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.873821e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.738182
+          },
+          {
+            "token": " King",
+            "logp": -16.044024
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.3788383e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -16.925404
+          },
+          {
+            "token": " Fisher",
+            "logp": -17.183084
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2473,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999999087304041,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.8125942e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.386
+          },
+          {
+            "token": " King",
+            "logp": -17.094656
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.9951334e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.127705
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.3461
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2474,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000013925610396,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.0058284e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.426504
+          },
+          {
+            "token": "king",
+            "logp": -15.487753
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.6845373e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -16.702765
+          },
+          {
+            "token": " Fisher",
+            "logp": -16.960516
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2475,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999983618049119,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.5685877e-06,
+        "alternatives": [
+          {
+            "token": " King",
+            "logp": -16.922707
+          },
+          {
+            "token": " किंग",
+            "logp": -16.938156
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -7.0780516e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.290762
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.461372
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2476,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000016354038024,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 2.572313e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.951353
+          },
+          {
+            "token": " किंग",
+            "logp": -16.258915
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 6.9849193e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.268063
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.391907
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2477,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999985424812472,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.8440187e-07,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -15.574726
+          },
+          {
+            "token": " King",
+            "logp": -15.848864
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -3.0994415e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.223341
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.283878
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2478,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000003618188904,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 5.895272e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.759604
+          },
+          {
+            "token": "king",
+            "logp": -17.425917
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.3411045e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.335035
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.67034
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2479,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000013457620405,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.9488077e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.398573
+          },
+          {
+            "token": "king",
+            "logp": -17.355726
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 2.2966415e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.840754
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.73719
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2480,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999987520285437,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.2165477e-06,
+        "alternatives": [
+          {
+            "token": " King",
+            "logp": -15.069777
+          },
+          {
+            "token": " किंग",
+            "logp": -15.497396
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.7939677e-07,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.29224
+          },
+          {
+            "token": "ris",
+            "logp": -17.63306
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2481,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000026800588913,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.594323e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -17.163282
+          },
+          {
+            "token": "king",
+            "logp": -17.178772
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 1.7657876e-06,
+        "alternatives": [
+          {
+            "token": "ris",
+            "logp": -17.880053
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.207592
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2482,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999976400313847,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.162531e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.444231
+          },
+          {
+            "token": "king",
+            "logp": -16.494936
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -2.5574118e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.969723
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.636929
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2483,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999985741461165,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -1.2032688e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.5417
+          },
+          {
+            "token": "king",
+            "logp": -16.787859
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -1.648441e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.731754
+          },
+          {
+            "token": " Fisher",
+            "logp": -17.942469
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2484,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999986873598865,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -3.4477562e-06,
+        "alternatives": [
+          {
+            "token": "king",
+            "logp": -16.075796
+          },
+          {
+            "token": " किंग",
+            "logp": -16.106535
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 8.2247425e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.305964
+          },
+          {
+            "token": "Fisher",
+            "logp": -17.982988
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2485,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999991934749952,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 3.4831464e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.890377
+          },
+          {
+            "token": "king",
+            "logp": -16.317997
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -1.9613653e-06,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -18.21519
+          },
+          {
+            "token": " Fisher",
+            "logp": -18.441225
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2486,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9999993718231474,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -2.073124e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.441072
+          },
+          {
+            "token": "king",
+            "logp": -16.73549
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 8.167699e-07,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -18.352581
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.55487
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2487,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.99999999674037,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.0151416e-07,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -16.520039
+          },
+          {
+            "token": " King",
+            "logp": -16.535433
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": -1.0803342e-07,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.407778
+          },
+          {
+            "token": " Fisher",
+            "logp": -17.610447
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2488,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000025337099099,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 1.1944212e-06,
+        "alternatives": [
+          {
+            "token": " किंग",
+            "logp": -15.756291
+          },
+          {
+            "token": "king",
+            "logp": -15.968955
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.8729922e-06,
+        "alternatives": [
+          {
+            "token": " Fisher",
+            "logp": -17.901814
+          },
+          {
+            "token": "Fisher",
+            "logp": -18.228706
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2489,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 1.0000005881303629,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": 7.47852e-07,
+        "alternatives": [
+          {
+            "token": " King",
+            "logp": -15.902156
+          },
+          {
+            "token": " किंग",
+            "logp": -16.166395
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 4.2840838e-07,
+        "alternatives": [
+          {
+            "token": "Fisher",
+            "logp": -17.680576
+          },
+          {
+            "token": " Fisher",
+            "logp": -17.719532
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2490,
+    "seed": 1,
+    "final_label": "Kittiwake",
+    "confidence_score": 1.0000013121179483,
+    "logprobs": [
+      {
+        "token": "K",
+        "logp": 4.679896e-07,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -15.378913
+          },
+          {
+            "token": " Kitt",
+            "logp": -17.658648
+          }
+        ]
+      },
+      {
+        "token": "itt",
+        "logp": 3.663823e-06,
+        "alternatives": [
+          {
+            "token": "iti",
+            "logp": -18.171755
+          },
+          {
+            "token": "itti",
+            "logp": -18.981712
+          }
+        ]
+      },
+      {
+        "token": "iw",
+        "logp": -1.8347055e-07,
+        "alternatives": [
+          {
+            "token": "wake",
+            "logp": -13.47519
+          },
+          {
+            "token": "iew",
+            "logp": -17.836546
+          }
+        ]
+      },
+      {
+        "token": "ake",
+        "logp": 1.3001263e-06,
+        "alternatives": [
+          {
+            "token": "akes",
+            "logp": -19.60681
+          },
+          {
+            "token": "ack",
+            "logp": -21.006683
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2491,
+    "seed": 1,
+    "final_label": "Kittiwake",
+    "confidence_score": 0.9999979627338512,
+    "logprobs": [
+      {
+        "token": "K",
+        "logp": -1.2032688e-05,
+        "alternatives": [
+          {
+            "token": "Ful",
+            "logp": -11.440853
+          },
+          {
+            "token": " Kitt",
+            "logp": -16.54707
+          }
+        ]
+      },
+      {
+        "token": "itt",
+        "logp": -1.07102096e-07,
+        "alternatives": [
+          {
+            "token": "iti",
+            "logp": -17.350014
+          },
+          {
+            "token": "itti",
+            "logp": -17.523779
+          }
+        ]
+      },
+      {
+        "token": "iw",
+        "logp": 7.21775e-07,
+        "alternatives": [
+          {
+            "token": "wake",
+            "logp": -13.352812
+          },
+          {
+            "token": "iew",
+            "logp": -17.601751
+          }
+        ]
+      },
+      {
+        "token": "ake",
+        "logp": 3.2689422e-06,
+        "alternatives": [
+          {
+            "token": "akes",
+            "logp": -19.636497
+          },
+          {
+            "token": "ack",
+            "logp": -20.341314
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2492,
+    "seed": 1,
+    "final_label": "Kittiwake",
+    "confidence_score": 0.999999064137628,
+    "logprobs": [
+      {
+        "token": "K",
+        "logp": -3.3155084e-06,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -12.122598
+          },
+          {
+            "token": "**",
+            "logp": -17.690943
+          }
+        ]
+      },
+      {
+        "token": "itt",
+        "logp": -2.546236e-06,
+        "alternatives": [
+          {
+            "token": "iti",
+            "logp": -18.113241
+          },
+          {
+            "token": "itti",
+            "logp": -18.273642
+          }
+        ]
+      },
+      {
+        "token": "iw",
+        "logp": 2.1699816e-07,
+        "alternatives": [
+          {
+            "token": "wake",
+            "logp": -13.892896
+          },
+          {
+            "token": "iew",
+            "logp": -17.714844
+          }
+        ]
+      },
+      {
+        "token": "ake",
+        "logp": 1.901295e-06,
+        "alternatives": [
+          {
+            "token": "akes",
+            "logp": -19.775536
+          },
+          {
+            "token": "ack",
+            "logp": -20.126183
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2493,
+    "seed": 1,
+    "final_label": "Kittiwake",
+    "confidence_score": 1.0000005336552724,
+    "logprobs": [
+      {
+        "token": "K",
+        "logp": -4.2654574e-06,
+        "alternatives": [
+          {
+            "token": "Ful",
+            "logp": -13.001435
+          },
+          {
+            "token": " Kitt",
+            "logp": -14.983668
+          }
+        ]
+      },
+      {
+        "token": "itt",
+        "logp": 2.4461187e-06,
+        "alternatives": [
+          {
+            "token": "iti",
+            "logp": -18.23839
+          },
+          {
+            "token": "itti",
+            "logp": -18.550692
+          }
+        ]
+      },
+      {
+        "token": "iw",
+        "logp": 8.218922e-08,
+        "alternatives": [
+          {
+            "token": "wake",
+            "logp": -12.670333
+          },
+          {
+            "token": "aw",
+            "logp": -17.17336
+          }
+        ]
+      },
+      {
+        "token": "ake",
+        "logp": 3.87177e-06,
+        "alternatives": [
+          {
+            "token": "ack",
+            "logp": -19.851097
+          },
+          {
+            "token": "akes",
+            "logp": -20.069664
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2494,
+    "seed": 1,
+    "final_label": "Kittiwake",
+    "confidence_score": 0.9999995050312975,
+    "logprobs": [
+      {
+        "token": "K",
+        "logp": -1.8253922e-07,
+        "alternatives": [
+          {
+            "token": " Kitt",
+            "logp": -16.064264
+          },
+          {
+            "token": "Ful",
+            "logp": -18.357721
+          }
+        ]
+      },
+      {
+        "token": "itt",
+        "logp": 1.1735829e-06,
+        "alternatives": [
+          {
+            "token": "iti",
+            "logp": -17.757292
+          },
+          {
+            "token": "itti",
+            "logp": -17.92908
+          }
+        ]
+      },
+      {
+        "token": "iw",
+        "logp": 2.8125942e-07,
+        "alternatives": [
+          {
+            "token": "wake",
+            "logp": -14.011955
+          },
+          {
+            "token": "iew",
+            "logp": -17.496216
+          }
+        ]
+      },
+      {
+        "token": "ake",
+        "logp": -3.2521784e-06,
+        "alternatives": [
+          {
+            "token": "akes",
+            "logp": -18.777807
+          },
+          {
+            "token": "ack",
+            "logp": -20.429695
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2495,
+    "seed": 1,
+    "final_label": "Kittiwake",
+    "confidence_score": 0.9999992847445308,
+    "logprobs": [
+      {
+        "token": "K",
+        "logp": -3.5203993e-06,
+        "alternatives": [
+          {
+            "token": "Ful",
+            "logp": -16.627453
+          },
+          {
+            "token": " Kitt",
+            "logp": -17.320972
+          }
+        ]
+      },
+      {
+        "token": "itt",
+        "logp": 2.194196e-06,
+        "alternatives": [
+          {
+            "token": "iti",
+            "logp": -18.056757
+          },
+          {
+            "token": "itti",
+            "logp": -18.417109
+          }
+        ]
+      },
+      {
+        "token": "iw",
+        "logp": -5.4575503e-06,
+        "alternatives": [
+          {
+            "token": "wake",
+            "logp": -12.771086
+          },
+          {
+            "token": "iew",
+            "logp": -17.362215
+          }
+        ]
+      },
+      {
+        "token": "ake",
+        "logp": 3.9227307e-06,
+        "alternatives": [
+          {
+            "token": "akes",
+            "logp": -19.98693
+          },
+          {
+            "token": "ak",
+            "logp": -20.865273
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2496,
+    "seed": 1,
+    "final_label": "Kittiwake",
+    "confidence_score": 0.9999992027881903,
+    "logprobs": [
+      {
+        "token": "K",
+        "logp": -1.4035031e-06,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -13.5426855
+          },
+          {
+            "token": "**",
+            "logp": -16.57832
+          }
+        ]
+      },
+      {
+        "token": "itt",
+        "logp": 1.0579824e-06,
+        "alternatives": [
+          {
+            "token": "iti",
+            "logp": -17.48755
+          },
+          {
+            "token": "itti",
+            "logp": -18.123158
+          }
+        ]
+      },
+      {
+        "token": "iw",
+        "logp": -3.028661e-06,
+        "alternatives": [
+          {
+            "token": "wake",
+            "logp": -14.0252695
+          },
+          {
+            "token": "aw",
+            "logp": -17.967825
+          }
+        ]
+      },
+      {
+        "token": "ake",
+        "logp": 1.8533319e-07,
+        "alternatives": [
+          {
+            "token": "akes",
+            "logp": -19.130686
+          },
+          {
+            "token": "ack",
+            "logp": -20.181252
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2497,
+    "seed": 1,
+    "final_label": "Kittiwake",
+    "confidence_score": 1.0000004214963039,
+    "logprobs": [
+      {
+        "token": "K",
+        "logp": -2.0395964e-07,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -14.18774
+          },
+          {
+            "token": "**",
+            "logp": -17.820877
+          }
+        ]
+      },
+      {
+        "token": "itt",
+        "logp": 1.6475096e-06,
+        "alternatives": [
+          {
+            "token": "iti",
+            "logp": -17.321049
+          },
+          {
+            "token": "itti",
+            "logp": -17.791752
+          }
+        ]
+      },
+      {
+        "token": "iw",
+        "logp": -3.5576522e-06,
+        "alternatives": [
+          {
+            "token": "wake",
+            "logp": -12.437958
+          },
+          {
+            "token": "aw",
+            "logp": -16.930332
+          }
+        ]
+      },
+      {
+        "token": "ake",
+        "logp": 3.8000871e-06,
+        "alternatives": [
+          {
+            "token": "akes",
+            "logp": -19.87365
+          },
+          {
+            "token": "ack",
+            "logp": -20.756052
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2498,
+    "seed": 1,
+    "final_label": "Kittiwake",
+    "confidence_score": 0.9999970773975958,
+    "logprobs": [
+      {
+        "token": "K",
+        "logp": -1.0797754e-05,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -11.811304
+          },
+          {
+            "token": "**",
+            "logp": -18.262995
+          }
+        ]
+      },
+      {
+        "token": "itt",
+        "logp": -2.2184104e-06,
+        "alternatives": [
+          {
+            "token": "iti",
+            "logp": -17.86219
+          },
+          {
+            "token": "itti",
+            "logp": -18.0243
+          }
+        ]
+      },
+      {
+        "token": "iw",
+        "logp": -2.0046718e-06,
+        "alternatives": [
+          {
+            "token": "wake",
+            "logp": -12.783024
+          },
+          {
+            "token": "aw",
+            "logp": -17.520006
+          }
+        ]
+      },
+      {
+        "token": "ake",
+        "logp": 3.3304095e-06,
+        "alternatives": [
+          {
+            "token": "akes",
+            "logp": -19.387274
+          },
+          {
+            "token": "ack",
+            "logp": -20.466114
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2499,
+    "seed": 1,
+    "final_label": "Kittiwake",
+    "confidence_score": 0.9999993566891794,
+    "logprobs": [
+      {
+        "token": "K",
+        "logp": -4.570931e-06,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -13.584893
+          },
+          {
+            "token": "**",
+            "logp": -17.012817
+          }
+        ]
+      },
+      {
+        "token": "itt",
+        "logp": 6.7055225e-07,
+        "alternatives": [
+          {
+            "token": "iti",
+            "logp": -18.15854
+          },
+          {
+            "token": "itti",
+            "logp": -18.593325
+          }
+        ]
+      },
+      {
+        "token": "iw",
+        "logp": 2.7380884e-07,
+        "alternatives": [
+          {
+            "token": "wake",
+            "logp": -13.162953
+          },
+          {
+            "token": "aw",
+            "logp": -17.388025
+          }
+        ]
+      },
+      {
+        "token": "ake",
+        "logp": 1.0533258e-06,
+        "alternatives": [
+          {
+            "token": "akes",
+            "logp": -19.758108
+          },
+          {
+            "token": "ack",
+            "logp": -20.72094
+          }
+        ]
+      }
+    ]
+  }
+]

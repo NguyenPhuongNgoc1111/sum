@@ -1,0 +1,3602 @@
+[
+  {
+    "image_id": 500,
+    "seed": 1,
+    "final_label": "Cardinal",
+    "confidence_score": 1.000001398614678,
+    "logprobs": [
+      {
+        "token": "Cardinal",
+        "logp": 1.3986137e-06,
+        "alternatives": [
+          {
+            "token": " Cardinal",
+            "logp": -18.267317
+          },
+          {
+            "token": "**",
+            "logp": -18.732208
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 501,
+    "seed": 1,
+    "final_label": "Cardinal",
+    "confidence_score": 0.9999991953376237,
+    "logprobs": [
+      {
+        "token": "Cardinal",
+        "logp": -8.046627e-07,
+        "alternatives": [
+          {
+            "token": " Cardinal",
+            "logp": -17.881727
+          },
+          {
+            "token": "**",
+            "logp": -19.280437
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 502,
+    "seed": 1,
+    "final_label": "Cardinal",
+    "confidence_score": 1.0000034458994371,
+    "logprobs": [
+      {
+        "token": "Cardinal",
+        "logp": 3.4458935e-06,
+        "alternatives": [
+          {
+            "token": " Cardinal",
+            "logp": -15.810141
+          },
+          {
+            "token": "card",
+            "logp": -18.14402
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 503,
+    "seed": 1,
+    "final_label": "Cardinal",
+    "confidence_score": 1.0000011585659712,
+    "logprobs": [
+      {
+        "token": "Cardinal",
+        "logp": 1.1585653e-06,
+        "alternatives": [
+          {
+            "token": "Tow",
+            "logp": -15.2973
+          },
+          {
+            "token": "Spar",
+            "logp": -16.067474
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 504,
+    "seed": 1,
+    "final_label": "Cardinal",
+    "confidence_score": 1.0000034682513144,
+    "logprobs": [
+      {
+        "token": "Cardinal",
+        "logp": 3.4682453e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -17.185514
+          },
+          {
+            "token": " Cardinal",
+            "logp": -18.591356
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 505,
+    "seed": 1,
+    "final_label": "Cardinal",
+    "confidence_score": 1.0000017993168189,
+    "logprobs": [
+      {
+        "token": "Cardinal",
+        "logp": 1.7993152e-06,
+        "alternatives": [
+          {
+            "token": " Cardinal",
+            "logp": -18.362148
+          },
+          {
+            "token": "**",
+            "logp": -18.836912
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 506,
+    "seed": 1,
+    "final_label": "Cardinal",
+    "confidence_score": 1.0000023031633523,
+    "logprobs": [
+      {
+        "token": "Cardinal",
+        "logp": 2.3031607e-06,
+        "alternatives": [
+          {
+            "token": " Cardinal",
+            "logp": -17.668621
+          },
+          {
+            "token": "card",
+            "logp": -18.654455
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 507,
+    "seed": 1,
+    "final_label": "Cardinal",
+    "confidence_score": 1.0000004786999146,
+    "logprobs": [
+      {
+        "token": "Cardinal",
+        "logp": 4.786998e-07,
+        "alternatives": [
+          {
+            "token": "Tow",
+            "logp": -16.313017
+          },
+          {
+            "token": " Cardinal",
+            "logp": -17.154558
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 508,
+    "seed": 1,
+    "final_label": "Cardinal",
+    "confidence_score": 1.0000008889477952,
+    "logprobs": [
+      {
+        "token": "Cardinal",
+        "logp": 8.889474e-07,
+        "alternatives": [
+          {
+            "token": " Cardinal",
+            "logp": -17.493624
+          },
+          {
+            "token": "**",
+            "logp": -17.880798
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 509,
+    "seed": 1,
+    "final_label": "Cardinal",
+    "confidence_score": 1.000000984874085,
+    "logprobs": [
+      {
+        "token": "Cardinal",
+        "logp": 9.848736e-07,
+        "alternatives": [
+          {
+            "token": " Cardinal",
+            "logp": -17.957884
+          },
+          {
+            "token": "**",
+            "logp": -18.41662
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 510,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.9965547832131945,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.006895271,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -5.3170815
+          },
+          {
+            "token": "G",
+            "logp": -7.0296535
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -7.059425e-06,
+        "alternatives": [
+          {
+            "token": "red",
+            "logp": -13.071285
+          },
+          {
+            "token": "ber",
+            "logp": -14.029033
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 511,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.9890368496682902,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.022020202,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -4.1158257
+          },
+          {
+            "token": "War",
+            "logp": -5.591587
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -2.7175061e-05,
+        "alternatives": [
+          {
+            "token": "ber",
+            "logp": -11.373643
+          },
+          {
+            "token": "red",
+            "logp": -11.548
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 512,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.6909452039479653,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.69490325,
+        "alternatives": [
+          {
+            "token": "Bar",
+            "logp": -0.8642739
+          },
+          {
+            "token": "Wood",
+            "logp": -2.600196
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -0.044486266,
+        "alternatives": [
+          {
+            "token": "lick",
+            "logp": -3.1348116
+          },
+          {
+            "token": "lin",
+            "logp": -12.356695
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 513,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.7098413611372899,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.6853173,
+        "alternatives": [
+          {
+            "token": "Tan",
+            "logp": -1.7962792
+          },
+          {
+            "token": "F",
+            "logp": -2.2120678
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -0.00011023786,
+        "alternatives": [
+          {
+            "token": "red",
+            "logp": -10.000886
+          },
+          {
+            "token": "bets",
+            "logp": -10.824161
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 514,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.7491809157675948,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.5775489,
+        "alternatives": [
+          {
+            "token": "Tan",
+            "logp": -1.0165577
+          },
+          {
+            "token": "V",
+            "logp": -2.5998764
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -6.631017e-07,
+        "alternatives": [
+          {
+            "token": "lick",
+            "logp": -13.917617
+          },
+          {
+            "token": "lin",
+            "logp": -16.798529
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 515,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9984724382157757,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.003058197,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -5.953458
+          },
+          {
+            "token": "Spar",
+            "logp": -8.657512
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 7.376075e-07,
+        "alternatives": [
+          {
+            "token": "lick",
+            "logp": -16.350113
+          },
+          {
+            "token": "lin",
+            "logp": -17.109045
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 516,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.9182653406590641,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.17051704,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -2.3411808
+          },
+          {
+            "token": "Wood",
+            "logp": -3.639761
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -2.0736028e-05,
+        "alternatives": [
+          {
+            "token": "red",
+            "logp": -11.009665
+          },
+          {
+            "token": "bed",
+            "logp": -12.861666
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 517,
+    "seed": 1,
+    "final_label": "Tanager",
+    "confidence_score": 0.9334201251405493,
+    "logprobs": [
+      {
+        "token": "Tan",
+        "logp": -0.13780087,
+        "alternatives": [
+          {
+            "token": "Bar",
+            "logp": -2.0639675
+          },
+          {
+            "token": "F",
+            "logp": -6.9123654
+          }
+        ]
+      },
+      {
+        "token": "ager",
+        "logp": 1.1008233e-06,
+        "alternatives": [
+          {
+            "token": "agar",
+            "logp": -21.390554
+          },
+          {
+            "token": "AGER",
+            "logp": -21.709425
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 518,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.9999448811940972,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -8.723512e-05,
+        "alternatives": [
+          {
+            "token": "Wood",
+            "logp": -10.4387245
+          },
+          {
+            "token": "F",
+            "logp": -10.4387245
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -2.300553e-05,
+        "alternatives": [
+          {
+            "token": "ber",
+            "logp": -11.92679
+          },
+          {
+            "token": "red",
+            "logp": -12.045011
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 519,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.8752471490684518,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.26649094,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -1.5231724
+          },
+          {
+            "token": "F",
+            "logp": -4.9924164
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -7.012859e-06,
+        "alternatives": [
+          {
+            "token": "red",
+            "logp": -11.83823
+          },
+          {
+            "token": "ber",
+            "logp": -14.369671
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 520,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.7678521683253946,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -0.79247606,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -1.6788687
+          },
+          {
+            "token": "F",
+            "logp": -1.8210329
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 1.4631078e-06,
+        "alternatives": [
+          {
+            "token": "cre",
+            "logp": -16.657967
+          },
+          {
+            "token": "p",
+            "logp": -18.761297
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 4.3632463e-07,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -15.055955
+          },
+          {
+            "token": "eper",
+            "logp": -17.343777
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 521,
+    "seed": 1,
+    "final_label": "Warbler",
+    "confidence_score": 0.8150053660913371,
+    "logprobs": [
+      {
+        "token": "War",
+        "logp": -0.4091224,
+        "alternatives": [
+          {
+            "token": "Hum",
+            "logp": -1.2052307
+          },
+          {
+            "token": "V",
+            "logp": -3.9846592
+          }
+        ]
+      },
+      {
+        "token": "bler",
+        "logp": 1.2367964e-06,
+        "alternatives": [
+          {
+            "token": "ble",
+            "logp": -19.395647
+          },
+          {
+            "token": "blers",
+            "logp": -19.612354
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 522,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.7190932060606432,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.6594332,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -1.1770875
+          },
+          {
+            "token": "Tan",
+            "logp": -2.0391939
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -9.539351e-05,
+        "alternatives": [
+          {
+            "token": "red",
+            "logp": -9.498859
+          },
+          {
+            "token": "ber",
+            "logp": -11.872527
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 523,
+    "seed": 1,
+    "final_label": "Tanager",
+    "confidence_score": 0.6609715556818012,
+    "logprobs": [
+      {
+        "token": "Tan",
+        "logp": -0.8280928,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -1.060734
+          },
+          {
+            "token": "F",
+            "logp": -3.0512087
+          }
+        ]
+      },
+      {
+        "token": "ager",
+        "logp": 3.8553844e-06,
+        "alternatives": [
+          {
+            "token": "agar",
+            "logp": -20.986542
+          },
+          {
+            "token": "ag",
+            "logp": -21.544073
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 524,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.661354739075875,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.82678103,
+        "alternatives": [
+          {
+            "token": "Bar",
+            "logp": -1.0312946
+          },
+          {
+            "token": "Tan",
+            "logp": -1.7895133
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -0.00014879555,
+        "alternatives": [
+          {
+            "token": "lick",
+            "logp": -8.807173
+          },
+          {
+            "token": "lin",
+            "logp": -14.869924
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 525,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.9991268655798852,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.0016979733,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -7.469477
+          },
+          {
+            "token": "F",
+            "logp": -7.729235
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -4.9058348e-05,
+        "alternatives": [
+          {
+            "token": "red",
+            "logp": -10.227654
+          },
+          {
+            "token": "ber",
+            "logp": -11.928004
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 526,
+    "seed": 1,
+    "final_label": "Pewee",
+    "confidence_score": 0.8145747080527292,
+    "logprobs": [
+      {
+        "token": "P",
+        "logp": -0.6152082,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -1.9981809
+          },
+          {
+            "token": "Mock",
+            "logp": -2.2932038
+          }
+        ]
+      },
+      {
+        "token": "ew",
+        "logp": -6.0458668e-05,
+        "alternatives": [
+          {
+            "token": "uffin",
+            "logp": -10.543307
+          },
+          {
+            "token": "itta",
+            "logp": -10.86057
+          }
+        ]
+      },
+      {
+        "token": "ee",
+        "logp": 1.2610108e-06,
+        "alternatives": [
+          {
+            "token": "oe",
+            "logp": -19.650005
+          },
+          {
+            "token": "EE",
+            "logp": -19.860455
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 527,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.998096662951647,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.0037985332,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -6.224307
+          },
+          {
+            "token": "V",
+            "logp": -6.795167
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -1.1768192e-05,
+        "alternatives": [
+          {
+            "token": "red",
+            "logp": -12.176243
+          },
+          {
+            "token": "ber",
+            "logp": -12.5362015
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 528,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.8045529209755508,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.4349255,
+        "alternatives": [
+          {
+            "token": "Wood",
+            "logp": -1.7378259
+          },
+          {
+            "token": "F",
+            "logp": -1.7378259
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -1.1567026e-05,
+        "alternatives": [
+          {
+            "token": "ber",
+            "logp": -11.980186
+          },
+          {
+            "token": "bed",
+            "logp": -13.18853
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 529,
+    "seed": 1,
+    "final_label": "Vireo",
+    "confidence_score": 0.8705095623074213,
+    "logprobs": [
+      {
+        "token": "V",
+        "logp": -0.4160096,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -2.0475442
+          },
+          {
+            "token": "Tan",
+            "logp": -2.7313879
+          }
+        ]
+      },
+      {
+        "token": "ire",
+        "logp": -2.116803e-05,
+        "alternatives": [
+          {
+            "token": "io",
+            "logp": -10.809145
+          },
+          {
+            "token": "iero",
+            "logp": -13.730491
+          }
+        ]
+      },
+      {
+        "token": "o",
+        "logp": 1.1630618e-06,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -16.142412
+          },
+          {
+            "token": "о",
+            "logp": -20.795256
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 530,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.8268807505475414,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.38019228,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -1.9698606
+          },
+          {
+            "token": "Tow",
+            "logp": -2.5792928
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 2.7008355e-06,
+        "alternatives": [
+          {
+            "token": "ling",
+            "logp": -19.32403
+          },
+          {
+            "token": "ow",
+            "logp": -19.807737
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 531,
+    "seed": 1,
+    "final_label": "Ovenbird",
+    "confidence_score": 0.9552137426141433,
+    "logprobs": [
+      {
+        "token": "O",
+        "logp": -0.13745949,
+        "alternatives": [
+          {
+            "token": "Th",
+            "logp": -2.2993782
+          },
+          {
+            "token": "Spar",
+            "logp": -4.093083
+          }
+        ]
+      },
+      {
+        "token": "ven",
+        "logp": 2.3129396e-06,
+        "alternatives": [
+          {
+            "token": "ry",
+            "logp": -18.708023
+          },
+          {
+            "token": "sp",
+            "logp": -18.949146
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -3.2708049e-06,
+        "alternatives": [
+          {
+            "token": "bir",
+            "logp": -17.571772
+          },
+          {
+            "token": " bird",
+            "logp": -18.782154
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 532,
+    "seed": 1,
+    "final_label": "Kingfisher",
+    "confidence_score": 0.9827667931109876,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -0.03477008,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -3.975234
+          },
+          {
+            "token": "Wood",
+            "logp": -4.4705324
+          }
+        ]
+      },
+      {
+        "token": "fisher",
+        "logp": 3.2261014e-06,
+        "alternatives": [
+          {
+            "token": "bird",
+            "logp": -16.012737
+          },
+          {
+            "token": "f",
+            "logp": -16.985481
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 533,
+    "seed": 1,
+    "final_label": "Tanager",
+    "confidence_score": 0.9990337142928449,
+    "logprobs": [
+      {
+        "token": "Tan",
+        "logp": -0.0019311085,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -6.412055
+          },
+          {
+            "token": "Spar",
+            "logp": -8.38309
+          }
+        ]
+      },
+      {
+        "token": "ager",
+        "logp": -2.3972243e-06,
+        "alternatives": [
+          {
+            "token": "agar",
+            "logp": -22.015749
+          },
+          {
+            "token": "AGER",
+            "logp": -22.148031
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 534,
+    "seed": 1,
+    "final_label": "Tanager",
+    "confidence_score": 0.9977702277120092,
+    "logprobs": [
+      {
+        "token": "Tan",
+        "logp": -0.0044669155,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -5.4635086
+          },
+          {
+            "token": "F",
+            "logp": -9.234718
+          }
+        ]
+      },
+      {
+        "token": "ager",
+        "logp": 2.3916364e-06,
+        "alternatives": [
+          {
+            "token": "agar",
+            "logp": -21.53853
+          },
+          {
+            "token": "AGER",
+            "logp": -22.511703
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 535,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.9464073779780996,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.110134155,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -2.2733574
+          },
+          {
+            "token": "War",
+            "logp": -6.962202
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -3.0186027e-05,
+        "alternatives": [
+          {
+            "token": "ber",
+            "logp": -11.620165
+          },
+          {
+            "token": "red",
+            "logp": -11.843666
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 536,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000003241003075,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 9.0152025e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.213577
+          },
+          {
+            "token": " Cat",
+            "logp": -16.419851
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.5331974e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -19.079891
+          },
+          {
+            "token": " Bird",
+            "logp": -19.220194
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 537,
+    "seed": 1,
+    "final_label": "Woodpecker",
+    "confidence_score": 0.6819106435337823,
+    "logprobs": [
+      {
+        "token": "Wood",
+        "logp": -1.1485765,
+        "alternatives": [
+          {
+            "token": "Bar",
+            "logp": -1.7109296
+          },
+          {
+            "token": "King",
+            "logp": -1.9281957
+          }
+        ]
+      },
+      {
+        "token": "pe",
+        "logp": 1.3727695e-06,
+        "alternatives": [
+          {
+            "token": "cre",
+            "logp": -16.661919
+          },
+          {
+            "token": "-",
+            "logp": -16.95733
+          }
+        ]
+      },
+      {
+        "token": "cker",
+        "logp": 5.174428e-06,
+        "alternatives": [
+          {
+            "token": "ckers",
+            "logp": -15.729729
+          },
+          {
+            "token": " woodpe",
+            "logp": -17.802145
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 538,
+    "seed": 1,
+    "final_label": "Barbet",
+    "confidence_score": 0.9602565800503253,
+    "logprobs": [
+      {
+        "token": "Bar",
+        "logp": -0.08088469,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -2.6408784
+          },
+          {
+            "token": "V",
+            "logp": -5.2641463
+          }
+        ]
+      },
+      {
+        "token": "bet",
+        "logp": -0.00022482869,
+        "alternatives": [
+          {
+            "token": "red",
+            "logp": -9.080608
+          },
+          {
+            "token": "bets",
+            "logp": -10.78606
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 539,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.8556577905650096,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.31155944,
+        "alternatives": [
+          {
+            "token": "Bar",
+            "logp": -1.3217466
+          },
+          {
+            "token": "G",
+            "logp": -7.9348927
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -0.0002100803,
+        "alternatives": [
+          {
+            "token": "lick",
+            "logp": -8.473159
+          },
+          {
+            "token": "lin",
+            "logp": -15.469055
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 540,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 0.9999996214174717,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": -2.3692846e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -15.595293
+          },
+          {
+            "token": "Mock",
+            "logp": -16.3209
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.6121194e-06,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -20.43419
+          },
+          {
+            "token": " bird",
+            "logp": -20.711302
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 541,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000017259750396,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 1.2833625e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.656697
+          },
+          {
+            "token": "Chat",
+            "logp": -16.503845
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.1685846e-06,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -20.109186
+          },
+          {
+            "token": " bird",
+            "logp": -20.479296
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 542,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 0.9999996982515206,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 2.8684735e-07,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -14.850997
+          },
+          {
+            "token": "**",
+            "logp": -15.151629
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -8.903444e-07,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -20.031977
+          },
+          {
+            "token": " bird",
+            "logp": -20.40226
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 543,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.000000708736701,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": -1.8179417e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.396135
+          },
+          {
+            "token": "Chat",
+            "logp": -17.548235
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.2354146e-06,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -19.942657
+          },
+          {
+            "token": " bird",
+            "logp": -20.111712
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 544,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000009331856354,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 1.1194497e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -15.604683
+          },
+          {
+            "token": "**",
+            "logp": -15.847373
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 7.469207e-07,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -19.853323
+          },
+          {
+            "token": " bird",
+            "logp": -20.424147
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 545,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000001322478087,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": -1.9166619e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -15.015472
+          },
+          {
+            "token": "**",
+            "logp": -15.836557
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.1811575e-06,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -20.054045
+          },
+          {
+            "token": " bird",
+            "logp": -20.452991
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 546,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000006039628724,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 2.9802322e-07,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -14.863121
+          },
+          {
+            "token": "Mock",
+            "logp": -16.16082
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 9.0990216e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -20.431938
+          },
+          {
+            "token": " Bird",
+            "logp": -20.95739
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 547,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.000000109896056,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": -9.275973e-07,
+        "alternatives": [
+          {
+            "token": "Mock",
+            "logp": -16.108667
+          },
+          {
+            "token": "**",
+            "logp": -16.200285
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.1473894e-06,
+        "alternatives": [
+          {
+            "token": "bir",
+            "logp": -20.02483
+          },
+          {
+            "token": " Bird",
+            "logp": -20.086636
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 548,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000024474023448,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 2.9446092e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -15.479335
+          },
+          {
+            "token": "Mock",
+            "logp": -15.873771
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.9501895e-06,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -20.602177
+          },
+          {
+            "token": " bird",
+            "logp": -20.617561
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 549,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000026614906417,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 8.526258e-07,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -15.895476
+          },
+          {
+            "token": "**",
+            "logp": -16.471958
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 4.4703484e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -20.084972
+          },
+          {
+            "token": " Bird",
+            "logp": -20.162119
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 550,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000014529807055,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 2.225861e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.807733
+          },
+          {
+            "token": "Chat",
+            "logp": -16.851284
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.6833732e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -20.040106
+          },
+          {
+            "token": " Bird",
+            "logp": -20.179268
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 551,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000021974580144,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 1.8207356e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -15.623919
+          },
+          {
+            "token": "**",
+            "logp": -16.471956
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.5741756e-06,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -20.357052
+          },
+          {
+            "token": " bird",
+            "logp": -20.511293
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 552,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 0.9999989643698363,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": -1.4230609e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -16.073164
+          },
+          {
+            "token": "**",
+            "logp": -16.313993
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -6.482005e-07,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -20.99496
+          },
+          {
+            "token": " bird",
+            "logp": -21.178823
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 553,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 0.9999996880069837,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": -1.5087426e-07,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -16.409885
+          },
+          {
+            "token": "Mock",
+            "logp": -17.25577
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -4.7311187e-07,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -18.885313
+          },
+          {
+            "token": " bird",
+            "logp": -19.823336
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 554,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000003585592543,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 2.9802322e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.850997
+          },
+          {
+            "token": "Chat",
+            "logp": -15.87775
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 4.1909516e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -20.762087
+          },
+          {
+            "token": " Bird",
+            "logp": -20.915426
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 555,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 0.9999988556380048,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": -3.3527613e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -15.591185
+          },
+          {
+            "token": "**",
+            "logp": -16.04764
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.064036e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -20.62502
+          },
+          {
+            "token": " Bird",
+            "logp": -20.62502
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 556,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000000963918896,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 1.3504177e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.20665
+          },
+          {
+            "token": "Chat",
+            "logp": -15.416301
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 5.7742e-08,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -20.988031
+          },
+          {
+            "token": " Bird",
+            "logp": -21.018732
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 557,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000011292292625,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 1.44355e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -14.765024
+          },
+          {
+            "token": "**",
+            "logp": -16.317646
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 8.1490725e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -19.295935
+          },
+          {
+            "token": " Bird",
+            "logp": -19.528845
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 558,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 0.9999978495784622,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": -2.8777868e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.296383
+          },
+          {
+            "token": "Chat",
+            "logp": -16.32695
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -1.4230609e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -19.773516
+          },
+          {
+            "token": " Bird",
+            "logp": -19.989616
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 559,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000018142180056,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 1.8253922e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.558752
+          },
+          {
+            "token": "Chat",
+            "logp": -16.016449
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.4458935e-06,
+        "alternatives": [
+          {
+            "token": "birds",
+            "logp": -20.462019
+          },
+          {
+            "token": " Bird",
+            "logp": -20.508371
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 560,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000011976815673,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 5.234033e-07,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -16.35127
+          },
+          {
+            "token": "**",
+            "logp": -16.50327
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.8719584e-06,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -21.157146
+          },
+          {
+            "token": " bird",
+            "logp": -21.55545
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 561,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 0.9999997010454947,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 1.7806888e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -15.995474
+          },
+          {
+            "token": "Mock",
+            "logp": -17.005564
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.3785979e-06,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -20.388178
+          },
+          {
+            "token": " bird",
+            "logp": -20.633247
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 562,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000006158372396,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 3.437046e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -16.05218
+          },
+          {
+            "token": "**",
+            "logp": -16.113167
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.2053719e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -20.007795
+          },
+          {
+            "token": " Bird",
+            "logp": -20.239233
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 563,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 0.9999998640269092,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 1.9036233e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.874506
+          },
+          {
+            "token": "Chat",
+            "logp": -16.471956
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.1755695e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -19.989616
+          },
+          {
+            "token": " Bird",
+            "logp": -20.312939
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 564,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000032531150413,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 2.7157366e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -16.086853
+          },
+          {
+            "token": "Mock",
+            "logp": -17.005564
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.7904829e-06,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -19.561272
+          },
+          {
+            "token": " bird",
+            "logp": -19.607563
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 565,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000002225861198,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 2.0861626e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.793585
+          },
+          {
+            "token": "Chat",
+            "logp": -16.885765
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.3655593e-07,
+        "alternatives": [
+          {
+            "token": " Bird",
+            "logp": -20.528172
+          },
+          {
+            "token": " bird",
+            "logp": -20.55888
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 566,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 0.9999988814822255,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": -3.574416e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.874512
+          },
+          {
+            "token": "Chat",
+            "logp": -16.228796
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.3373792e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -20.220352
+          },
+          {
+            "token": "birds",
+            "logp": -20.390583
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 567,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000017667204606,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 2.6412308e-06,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -14.587176
+          },
+          {
+            "token": " Cat",
+            "logp": -17.11151
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 8.92207e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -20.031628
+          },
+          {
+            "token": " Bird",
+            "logp": -20.201794
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 568,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000004256145105,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 1.359731e-07,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -15.531609
+          },
+          {
+            "token": "**",
+            "logp": -16.326534
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 7.1525574e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -19.563316
+          },
+          {
+            "token": " Bird",
+            "logp": -20.693655
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 569,
+    "seed": 1,
+    "final_label": "Catbird",
+    "confidence_score": 1.0000000753207028,
+    "logprobs": [
+      {
+        "token": "Cat",
+        "logp": 5.380716e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.478097
+          },
+          {
+            "token": "Mock",
+            "logp": -16.56482
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -3.874302e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -20.313229
+          },
+          {
+            "token": " Bird",
+            "logp": -20.529734
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 570,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9975841942448967,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.0048384964,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -5.661447
+          },
+          {
+            "token": "Chat",
+            "logp": -6.9662185
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 1.039356e-06,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -14.991784
+          },
+          {
+            "token": "threat",
+            "logp": -16.272598
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 571,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9998822644730712,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.00023905747,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -8.333009
+          },
+          {
+            "token": "V",
+            "logp": -14.644436
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 3.5725534e-06,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -14.891287
+          },
+          {
+            "token": " War",
+            "logp": -18.003044
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 572,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9921367108107191,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.015789207,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -4.156782
+          },
+          {
+            "token": "V",
+            "logp": -11.935905
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 4.7124922e-07,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -15.8660345
+          },
+          {
+            "token": "threat",
+            "logp": -16.98584
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 573,
+    "seed": 1,
+    "final_label": "Vireo",
+    "confidence_score": 0.8016697862821591,
+    "logprobs": [
+      {
+        "token": "V",
+        "logp": -0.6631786,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -0.83799475
+          },
+          {
+            "token": "Yellow",
+            "logp": -3.0944836
+          }
+        ]
+      },
+      {
+        "token": "ire",
+        "logp": 1.0308577e-06,
+        "alternatives": [
+          {
+            "token": "io",
+            "logp": -15.036959
+          },
+          {
+            "token": "iero",
+            "logp": -16.822102
+          }
+        ]
+      },
+      {
+        "token": "o",
+        "logp": 2.0880252e-06,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -17.455946
+          },
+          {
+            "token": "\n",
+            "logp": -22.524227
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 574,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9980372831709132,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0039295983,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -5.9154935
+          },
+          {
+            "token": "V",
+            "logp": -6.7170205
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": 3.0733645e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.080946
+          },
+          {
+            "token": " catcher",
+            "logp": -22.050373
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 575,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9999651216470139,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -7.129833e-05,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -9.5761385
+          },
+          {
+            "token": "Chat",
+            "logp": -12.562562
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 1.5404075e-06,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -15.850916
+          },
+          {
+            "token": "threat",
+            "logp": -18.337572
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 576,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9998774761900552,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.00024649687,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -8.834692
+          },
+          {
+            "token": "War",
+            "logp": -9.172916
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 1.4342368e-06,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -14.760826
+          },
+          {
+            "token": "-",
+            "logp": -17.47825
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 577,
+    "seed": 1,
+    "final_label": "Warbler",
+    "confidence_score": 0.9468210494360146,
+    "logprobs": [
+      {
+        "token": "War",
+        "logp": -0.109287746,
+        "alternatives": [
+          {
+            "token": "Fly",
+            "logp": -2.408177
+          },
+          {
+            "token": "V",
+            "logp": -4.3029675
+          }
+        ]
+      },
+      {
+        "token": "bler",
+        "logp": -2.592802e-06,
+        "alternatives": [
+          {
+            "token": "ble",
+            "logp": -19.512932
+          },
+          {
+            "token": "blers",
+            "logp": -20.876978
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 578,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9959729732592547,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.008069895,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -4.8382397
+          },
+          {
+            "token": "War",
+            "logp": -9.387039
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -4.1909516e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.180521
+          },
+          {
+            "token": " catcher",
+            "logp": -22.460165
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 579,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9999638420561142,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -7.427111e-05,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -9.530593
+          },
+          {
+            "token": "Common",
+            "logp": -13.731984
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 1.9539148e-06,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -16.288115
+          },
+          {
+            "token": "threat",
+            "logp": -16.92539
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 580,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9999053255304955,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.0001886799,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -8.572243
+          },
+          {
+            "token": "Common",
+            "logp": -14.883436
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": -6.7800283e-07,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -15.323754
+          },
+          {
+            "token": "threat",
+            "logp": -17.556444
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 581,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9984390914116905,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0031242487,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -5.860157
+          },
+          {
+            "token": "V",
+            "logp": -8.802123
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -7.4505806e-09,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.496769
+          },
+          {
+            "token": " catcher",
+            "logp": -22.773584
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 582,
+    "seed": 1,
+    "final_label": "Warbler",
+    "confidence_score": 0.9637087786821227,
+    "logprobs": [
+      {
+        "token": "War",
+        "logp": -0.07393412,
+        "alternatives": [
+          {
+            "token": "Fly",
+            "logp": -3.2675757
+          },
+          {
+            "token": "V",
+            "logp": -3.4262748
+          }
+        ]
+      },
+      {
+        "token": "bler",
+        "logp": 1.8663704e-06,
+        "alternatives": [
+          {
+            "token": "ble",
+            "logp": -19.60874
+          },
+          {
+            "token": "blers",
+            "logp": -21.725023
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 583,
+    "seed": 1,
+    "final_label": "Vireo",
+    "confidence_score": 0.95032289139441,
+    "logprobs": [
+      {
+        "token": "V",
+        "logp": -0.15286034,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -1.9900053
+          },
+          {
+            "token": "Fly",
+            "logp": -5.3145576
+          }
+        ]
+      },
+      {
+        "token": "ire",
+        "logp": 8.700881e-07,
+        "alternatives": [
+          {
+            "token": "io",
+            "logp": -16.782625
+          },
+          {
+            "token": "iero",
+            "logp": -17.594603
+          }
+        ]
+      },
+      {
+        "token": "o",
+        "logp": -9.2945993e-07,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -17.228401
+          },
+          {
+            "token": "о",
+            "logp": -21.659353
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 584,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9997861418490152,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.00042745657,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -7.770281
+          },
+          {
+            "token": "V",
+            "logp": -12.020609
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": -3.054738e-07,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -14.399117
+          },
+          {
+            "token": "threat",
+            "logp": -16.635714
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 585,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9944461218520303,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.011141192,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -4.5121617
+          },
+          {
+            "token": "V",
+            "logp": -9.166473
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 2.4754554e-06,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -13.741766
+          },
+          {
+            "token": " War",
+            "logp": -15.572388
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 586,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9996622584357774,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.00067612994,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -7.3307886
+          },
+          {
+            "token": "V",
+            "logp": -10.818381
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 5.327165e-07,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -14.383295
+          },
+          {
+            "token": "threat",
+            "logp": -18.399351
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 587,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9999721314921841,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -5.939789e-05,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -9.851013
+          },
+          {
+            "token": "Chat",
+            "logp": -11.79063
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 3.6600977e-06,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -15.080874
+          },
+          {
+            "token": "threat",
+            "logp": -17.468597
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 588,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9999580898507898,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -8.458085e-05,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -9.405396
+          },
+          {
+            "token": "Chat",
+            "logp": -13.281808
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 7.5879507e-07,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -14.97682
+          },
+          {
+            "token": "threat",
+            "logp": -17.129436
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 589,
+    "seed": 1,
+    "final_label": "Vireo",
+    "confidence_score": 0.981816922671695,
+    "logprobs": [
+      {
+        "token": "V",
+        "logp": -0.055054042,
+        "alternatives": [
+          {
+            "token": "Fly",
+            "logp": -2.9782202
+          },
+          {
+            "token": "War",
+            "logp": -6.161925
+          }
+        ]
+      },
+      {
+        "token": "ire",
+        "logp": 1.1995435e-06,
+        "alternatives": [
+          {
+            "token": "io",
+            "logp": -15.826325
+          },
+          {
+            "token": "iero",
+            "logp": -17.152376
+          }
+        ]
+      },
+      {
+        "token": "o",
+        "logp": 1.5790574e-06,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -18.098143
+          },
+          {
+            "token": "о",
+            "logp": -21.436258
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 590,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9990584751294984,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.0018847976,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -6.279512
+          },
+          {
+            "token": "V",
+            "logp": -12.248648
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 8.608331e-07,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -15.301675
+          },
+          {
+            "token": "threat",
+            "logp": -16.498907
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 591,
+    "seed": 1,
+    "final_label": "Vireo",
+    "confidence_score": 0.9680266067141039,
+    "logprobs": [
+      {
+        "token": "V",
+        "logp": -0.097491205,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -2.9639025
+          },
+          {
+            "token": "Chat",
+            "logp": -3.3162947
+          }
+        ]
+      },
+      {
+        "token": "ire",
+        "logp": 2.5946647e-06,
+        "alternatives": [
+          {
+            "token": "io",
+            "logp": -16.111237
+          },
+          {
+            "token": "iero",
+            "logp": -17.316784
+          }
+        ]
+      },
+      {
+        "token": "o",
+        "logp": 1.4929101e-06,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -19.237375
+          },
+          {
+            "token": "os",
+            "logp": -22.149618
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 592,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9215864537462656,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.16331482,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -1.9843769
+          },
+          {
+            "token": "V",
+            "logp": -4.327183
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": -2.5555491e-06,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -14.659746
+          },
+          {
+            "token": " War",
+            "logp": -16.402733
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 593,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.997738774153552,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.0045282934,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -5.4062333
+          },
+          {
+            "token": "V",
+            "logp": -10.7635765
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 7.208437e-07,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -14.945953
+          },
+          {
+            "token": "-",
+            "logp": -17.785633
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 594,
+    "seed": 1,
+    "final_label": "Warbler",
+    "confidence_score": 0.9305162681540399,
+    "logprobs": [
+      {
+        "token": "War",
+        "logp": -0.14402997,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -2.0113397
+          },
+          {
+            "token": "Yellow",
+            "logp": -8.020717
+          }
+        ]
+      },
+      {
+        "token": "bler",
+        "logp": -1.469627e-06,
+        "alternatives": [
+          {
+            "token": "ble",
+            "logp": -20.79754
+          },
+          {
+            "token": "blers",
+            "logp": -21.909294
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 595,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9997383507538461,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.00052382145,
+        "alternatives": [
+          {
+            "token": "Chat",
+            "logp": -7.5667443
+          },
+          {
+            "token": "V",
+            "logp": -12.279965
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 4.5448542e-07,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -13.327037
+          },
+          {
+            "token": "-",
+            "logp": -15.345563
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 596,
+    "seed": 1,
+    "final_label": "Vireo",
+    "confidence_score": 0.8658518900916374,
+    "logprobs": [
+      {
+        "token": "V",
+        "logp": -0.43212876,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -1.1172465
+          },
+          {
+            "token": "Fly",
+            "logp": -3.9062784
+          }
+        ]
+      },
+      {
+        "token": "ire",
+        "logp": 3.3080578e-06,
+        "alternatives": [
+          {
+            "token": "io",
+            "logp": -14.556237
+          },
+          {
+            "token": "iro",
+            "logp": -16.888708
+          }
+        ]
+      },
+      {
+        "token": "o",
+        "logp": 1.213979e-06,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -18.674623
+          },
+          {
+            "token": "ol",
+            "logp": -20.81251
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 597,
+    "seed": 1,
+    "final_label": "Warbler",
+    "confidence_score": 0.706850488833911,
+    "logprobs": [
+      {
+        "token": "War",
+        "logp": -0.6938691,
+        "alternatives": [
+          {
+            "token": "Fly",
+            "logp": -0.6938691
+          },
+          {
+            "token": "Yellow",
+            "logp": -7.7113595
+          }
+        ]
+      },
+      {
+        "token": "bler",
+        "logp": -3.1162053e-06,
+        "alternatives": [
+          {
+            "token": "ble",
+            "logp": -19.501242
+          },
+          {
+            "token": "blers",
+            "logp": -20.707253
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 598,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9997214541407283,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.00055804197,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -7.491733
+          },
+          {
+            "token": "Common",
+            "logp": -13.875334
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": 8.7264925e-07,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -16.37529
+          },
+          {
+            "token": "threat",
+            "logp": -17.62997
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 599,
+    "seed": 1,
+    "final_label": "Yellowthroat",
+    "confidence_score": 0.9996450940642667,
+    "logprobs": [
+      {
+        "token": "Yellow",
+        "logp": -0.0007088538,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -7.2526727
+          },
+          {
+            "token": "V",
+            "logp": -13.692104
+          }
+        ]
+      },
+      {
+        "token": "throat",
+        "logp": -1.0840595e-06,
+        "alternatives": [
+          {
+            "token": "thro",
+            "logp": -14.580334
+          },
+          {
+            "token": "threat",
+            "logp": -17.649612
+          }
+        ]
+      }
+    ]
+  }
+]

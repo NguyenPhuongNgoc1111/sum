@@ -1,0 +1,3602 @@
+[
+  {
+    "image_id": 1500,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000032642909777,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.1087548e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.837559
+          },
+          {
+            "token": "L",
+            "logp": -16.200289
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.4198165e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.421991
+          },
+          {
+            "token": "бе",
+            "logp": -18.499117
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1501,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000002104791265,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.123656e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -16.0734
+          },
+          {
+            "token": " Gre",
+            "logp": -16.855255
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.0859221e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.8485
+          },
+          {
+            "token": "бе",
+            "logp": -18.681652
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1502,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000002689663217,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.1925738e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -15.328081
+          },
+          {
+            "token": " Gre",
+            "logp": -16.514471
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.1867454e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.518517
+          },
+          {
+            "token": "бе",
+            "logp": -19.167175
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1503,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000013797553668,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 6.1187893e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -15.915544
+          },
+          {
+            "token": "**",
+            "logp": -16.312944
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.1476299e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.005302
+          },
+          {
+            "token": "Be",
+            "logp": -19.464918
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1504,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000021348264938,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 7.9954043e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.20473
+          },
+          {
+            "token": "L",
+            "logp": -16.894266
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.470108e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.790506
+          },
+          {
+            "token": "Be",
+            "logp": -19.34429
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1505,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000017890722654,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.0528754e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.917371
+          },
+          {
+            "token": "<ctrl100>",
+            "logp": -16.61215
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 5.2526593e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.217314
+          },
+          {
+            "token": "бе",
+            "logp": -18.79135
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1506,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000002536110966,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.2724195e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.111427
+          },
+          {
+            "token": "**",
+            "logp": -16.13098
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.799796e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.828724
+          },
+          {
+            "token": "Be",
+            "logp": -19.272638
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1507,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000018939626936,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.7364586e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -15.627503
+          },
+          {
+            "token": "**",
+            "logp": -16.321978
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.0514632e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.482397
+          },
+          {
+            "token": "бе",
+            "logp": -18.544434
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1508,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000017872096472,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.6263297e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.466785
+          },
+          {
+            "token": " Gre",
+            "logp": -16.17299
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 9.480864e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.685354
+          },
+          {
+            "token": "бе",
+            "logp": -18.747328
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1509,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000005587936862,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 5.2247196e-07,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -17.22898
+          },
+          {
+            "token": "**",
+            "logp": -17.244406
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 5.951151e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.62187
+          },
+          {
+            "token": "Be",
+            "logp": -19.042604
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1510,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999999832362001,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -3.3508986e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.260164
+          },
+          {
+            "token": "<ctrl100>",
+            "logp": -16.76831
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.317371e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.771328
+          },
+          {
+            "token": "бе",
+            "logp": -19.405048
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1511,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000021508917631,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.3609027e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.747826
+          },
+          {
+            "token": " Gre",
+            "logp": -16.510569
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.9408762e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -17.9314
+          },
+          {
+            "token": "Be",
+            "logp": -18.3809
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1512,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000001318287969,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.5636906e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -15.4092245
+          },
+          {
+            "token": "**",
+            "logp": -16.017138
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.0728836e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.158085
+          },
+          {
+            "token": "Be",
+            "logp": -18.576313
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1513,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000003287569041,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -2.6021153e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.913012
+          },
+          {
+            "token": " Gre",
+            "logp": -16.684042
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.259629e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -19.132896
+          },
+          {
+            "token": "бе",
+            "logp": -19.505018
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1514,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999998887069662,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.7625432e-07,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.514324
+          },
+          {
+            "token": "**",
+            "logp": -16.560577
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -5.988404e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.461193
+          },
+          {
+            "token": "Be",
+            "logp": -19.535082
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1515,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000036032935418,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.2242388e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.668919
+          },
+          {
+            "token": " Gre",
+            "logp": -16.766014
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.9823353e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.771927
+          },
+          {
+            "token": "Be",
+            "logp": -19.013086
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1516,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000006055926984,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 4.9639493e-07,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -17.07649
+          },
+          {
+            "token": " Gre",
+            "logp": -17.122787
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 7.147901e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.370956
+          },
+          {
+            "token": "бе",
+            "logp": -19.009571
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1517,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000004530885576,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -1.7695129e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -15.646894
+          },
+          {
+            "token": "**",
+            "logp": -16.379246
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.0831282e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.72454
+          },
+          {
+            "token": "бе",
+            "logp": -19.213907
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1518,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000007208439499,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.5390258e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.421041
+          },
+          {
+            "token": " Gre",
+            "logp": -16.54394
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.0877848e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.684103
+          },
+          {
+            "token": "Be",
+            "logp": -19.127163
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1519,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000011052476607,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 5.48549e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.507913
+          },
+          {
+            "token": "Ge",
+            "logp": -16.712982
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.6619451e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.950672
+          },
+          {
+            "token": "бе",
+            "logp": -19.182652
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1520,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000019827877158,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.5203993e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.854553
+          },
+          {
+            "token": " Gre",
+            "logp": -16.865664
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 4.451722e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.233538
+          },
+          {
+            "token": "Be",
+            "logp": -18.264404
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1521,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000020782485295,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 6.8638474e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.803402
+          },
+          {
+            "token": " Gre",
+            "logp": -16.86463
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.470108e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.677584
+          },
+          {
+            "token": "Be",
+            "logp": -19.370808
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1522,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000002689663217,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.0880252e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -17.178614
+          },
+          {
+            "token": "Ge",
+            "logp": -18.339705
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.291294e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.159494
+          },
+          {
+            "token": "Be",
+            "logp": -19.27271
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1523,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999978048751093,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -1.8328428e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -17.215418
+          },
+          {
+            "token": "**",
+            "logp": -17.323555
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -2.5574118e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -19.13099
+          },
+          {
+            "token": "бе",
+            "logp": -19.13099
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1524,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999986747288132,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -3.354624e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -16.411114
+          },
+          {
+            "token": "**",
+            "logp": -16.624264
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 7.0407987e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.818918
+          },
+          {
+            "token": "бе",
+            "logp": -19.126535
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1525,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000023716157123,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.2433156e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.249393
+          },
+          {
+            "token": " Gre",
+            "logp": -17.568104
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.4999102e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.502102
+          },
+          {
+            "token": "бе",
+            "logp": -18.774242
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1526,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000020962928973,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.5078189e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.928665
+          },
+          {
+            "token": "**",
+            "logp": -17.297976
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.6847625e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.211977
+          },
+          {
+            "token": "Be",
+            "logp": -19.054115
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1527,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999996293336687,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -2.2407621e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.378382
+          },
+          {
+            "token": "Ge",
+            "logp": -16.777767
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.4994293e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.709736
+          },
+          {
+            "token": "бе",
+            "logp": -18.81859
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1528,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000001322478587,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.2037497e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.714409
+          },
+          {
+            "token": "L",
+            "logp": -16.380693
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -2.939254e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.980549
+          },
+          {
+            "token": "бе",
+            "logp": -18.364452
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1529,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000025276126443,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.5520643e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -16.16957
+          },
+          {
+            "token": " Gre",
+            "logp": -18.030497
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.5031546e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.288939
+          },
+          {
+            "token": "Be",
+            "logp": -18.654455
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1530,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000009303916828,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -1.9464642e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.954433
+          },
+          {
+            "token": " Gre",
+            "logp": -16.653646
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.8072467e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.363596
+          },
+          {
+            "token": "Be",
+            "logp": -19.566267
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1531,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000005112962806,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.026558e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.212595
+          },
+          {
+            "token": "**",
+            "logp": -17.717781
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.0039657e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.14132
+          },
+          {
+            "token": "Be",
+            "logp": -19.414202
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1532,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000014565895907,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.994893e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -17.256487
+          },
+          {
+            "token": "**",
+            "logp": -17.596804
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 9.1828406e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.525505
+          },
+          {
+            "token": "бе",
+            "logp": -18.63443
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1533,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000028703402695,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.682209e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -15.672347
+          },
+          {
+            "token": "**",
+            "logp": -16.554543
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.0584633e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.816189
+          },
+          {
+            "token": "<ctrl100>",
+            "logp": -18.97337
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1534,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999991352673738,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -3.0770898e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.368881
+          },
+          {
+            "token": "Ge",
+            "logp": -17.246311
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.3476238e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.282791
+          },
+          {
+            "token": "бе",
+            "logp": -18.949604
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1535,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000013753315609,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.1243468e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.777899
+          },
+          {
+            "token": "**",
+            "logp": -18.313993
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 6.2631443e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.902306
+          },
+          {
+            "token": "Be",
+            "logp": -19.206354
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1536,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000014584522336,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.2593886e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.759703
+          },
+          {
+            "token": "Ge",
+            "logp": -17.39052
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 6.5751374e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.562204
+          },
+          {
+            "token": "бе",
+            "logp": -18.748196
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1537,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.999999815598167,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 9.108335e-07,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.52837
+          },
+          {
+            "token": "**",
+            "logp": -16.83401
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.2796372e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.650297
+          },
+          {
+            "token": "бе",
+            "logp": -18.856758
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1538,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000006122283573,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 5.410984e-07,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -17.71195
+          },
+          {
+            "token": "Ge",
+            "logp": -18.32978
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 6.8335794e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.895805
+          },
+          {
+            "token": "Be",
+            "logp": -19.262114
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1539,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000019944292888,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.1334196e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -15.930322
+          },
+          {
+            "token": "**",
+            "logp": -16.9558
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.855435e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -17.946878
+          },
+          {
+            "token": "Be",
+            "logp": -18.644966
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1540,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000003825553732,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.1031807e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -17.22952
+          },
+          {
+            "token": "**",
+            "logp": -17.601051
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -3.380701e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.232899
+          },
+          {
+            "token": "бе",
+            "logp": -18.310637
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1541,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000015180569322,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.9634684e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.844107
+          },
+          {
+            "token": "**",
+            "logp": -17.645992
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 7.264316e-08,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.406576
+          },
+          {
+            "token": " be",
+            "logp": -19.505022
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1542,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000002485586589,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.6521662e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -15.99123
+          },
+          {
+            "token": "Ge",
+            "logp": -18.43996
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.3190008e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.871132
+          },
+          {
+            "token": "бе",
+            "logp": -18.917887
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1543,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000002495249113,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.406778e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.412674
+          },
+          {
+            "token": " Gre",
+            "logp": -16.412674
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.583714e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.251842
+          },
+          {
+            "token": "бе",
+            "logp": -18.344707
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1544,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000014638073214,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.530163e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.261347
+          },
+          {
+            "token": "**",
+            "logp": -17.619797
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.3974495e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.005478
+          },
+          {
+            "token": "бе",
+            "logp": -18.37628
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1545,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000014983827425,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.8219074e-07,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.54121
+          },
+          {
+            "token": "**",
+            "logp": -16.694551
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.7145725e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.356226
+          },
+          {
+            "token": "бе",
+            "logp": -18.362316
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1546,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000006626362246,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.3867393e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.860611
+          },
+          {
+            "token": "**",
+            "logp": -17.323551
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -6.146729e-08,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.794334
+          },
+          {
+            "token": "Be",
+            "logp": -19.098013
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1547,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.999999014195521,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -2.3581088e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -17.02419
+          },
+          {
+            "token": "Ge",
+            "logp": -18.725286
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.8649887e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.552402
+          },
+          {
+            "token": "бе",
+            "logp": -18.95777
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1548,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000007902275123,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 6.975606e-07,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.435558
+          },
+          {
+            "token": "**",
+            "logp": -17.575773
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 8.828938e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.878126
+          },
+          {
+            "token": "бе",
+            "logp": -18.51428
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1549,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999997657723775,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.4500692e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.529491
+          },
+          {
+            "token": " Gre",
+            "logp": -16.835615
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.9185245e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -19.431334
+          },
+          {
+            "token": "бе",
+            "logp": -19.462519
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1550,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000008372593006,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.164634e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.988381
+          },
+          {
+            "token": " Gre",
+            "logp": -16.869425
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.4901161e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -19.938013
+          },
+          {
+            "token": " be",
+            "logp": -20.055027
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1551,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000008940700498,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.632158e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -17.081818
+          },
+          {
+            "token": "**",
+            "logp": -17.20451
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.8440187e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.31431
+          },
+          {
+            "token": "бе",
+            "logp": -18.934397
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1552,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000011511153626,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.5520643e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.295834
+          },
+          {
+            "token": "**",
+            "logp": -17.730883
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.2498349e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.410185
+          },
+          {
+            "token": "ge",
+            "logp": -18.432947
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1553,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999993201347411,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -1.8309802e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -17.24742
+          },
+          {
+            "token": "Ge",
+            "logp": -19.004574
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 4.7124922e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.624796
+          },
+          {
+            "token": "Be",
+            "logp": -18.823755
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1554,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000021550827722,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.3543835e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.239353
+          },
+          {
+            "token": "**",
+            "logp": -17.792147
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.9557774e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -19.119637
+          },
+          {
+            "token": "ge",
+            "logp": -19.981356
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1555,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000000391155508,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.3897737e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.891348
+          },
+          {
+            "token": "Ge",
+            "logp": -17.629824
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -2.3115426e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.911388
+          },
+          {
+            "token": "бе",
+            "logp": -19.090607
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1556,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999995278195615,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.0302832e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.869427
+          },
+          {
+            "token": "**",
+            "logp": -17.758518
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -2.9746443e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.940538
+          },
+          {
+            "token": "Be",
+            "logp": -19.04176
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1557,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000018752197581,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.8980354e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.806036
+          },
+          {
+            "token": "**",
+            "logp": -17.48635
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.8524006e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.263783
+          },
+          {
+            "token": "бе",
+            "logp": -19.49184
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1558,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000003904570662,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.1487864e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.053
+          },
+          {
+            "token": " Gre",
+            "logp": -16.314335
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -3.6787242e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.684322
+          },
+          {
+            "token": "бе",
+            "logp": -19.28785
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1559,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000013257385587,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 7.2456896e-07,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.443361
+          },
+          {
+            "token": "**",
+            "logp": -16.747314
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.9269064e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -17.969694
+          },
+          {
+            "token": "Be",
+            "logp": -18.031565
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1560,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000012973331915,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.086403e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.0734
+          },
+          {
+            "token": " Gre",
+            "logp": -16.195618
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -4.917383e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.248219
+          },
+          {
+            "token": "Be",
+            "logp": -19.849377
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1561,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000002450312702,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.4901161e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.653643
+          },
+          {
+            "token": " Gre",
+            "logp": -16.684164
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.4105033e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.856558
+          },
+          {
+            "token": "Be",
+            "logp": -18.981157
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1562,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000015350535782,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 7.962808e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.995475
+          },
+          {
+            "token": " Gre",
+            "logp": -16.575724
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.273824e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -19.455252
+          },
+          {
+            "token": "бе",
+            "logp": -19.650005
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1563,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000001111766938,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.4482066e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.234321
+          },
+          {
+            "token": " Gre",
+            "logp": -15.446846
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 7.7532604e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.728168
+          },
+          {
+            "token": "Be",
+            "logp": -19.12578
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1564,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000013541439168,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.7452985e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.414909
+          },
+          {
+            "token": " Gre",
+            "logp": -17.021935
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 9.629875e-07,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.176117
+          },
+          {
+            "token": "бе",
+            "logp": -18.867594
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1565,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000016698627643,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -9.313226e-08,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -16.032072
+          },
+          {
+            "token": " Gre",
+            "logp": -16.460941
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.432855e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.927874
+          },
+          {
+            "token": "Be",
+            "logp": -19.482105
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1566,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000016230637272,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -1.7229468e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.746521
+          },
+          {
+            "token": "**",
+            "logp": -16.504646
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.4184195e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.86664
+          },
+          {
+            "token": "бе",
+            "logp": -18.561993
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1567,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000013910476175,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.4165416e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.203999
+          },
+          {
+            "token": "Ge",
+            "logp": -15.69033
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.3655517e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.623133
+          },
+          {
+            "token": " be",
+            "logp": -19.65942
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1568,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000030231408197,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.2187772e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.554767
+          },
+          {
+            "token": "<ctrl100>",
+            "logp": -15.92225
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.8274953e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.901585
+          },
+          {
+            "token": "Be",
+            "logp": -19.127775
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1569,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000025553195648,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.6000122e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.060244
+          },
+          {
+            "token": "**",
+            "logp": -16.609863
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.5106204e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.478199
+          },
+          {
+            "token": "Be",
+            "logp": -19.924416
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1570,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999982854366198,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -3.46452e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -12.721664
+          },
+          {
+            "token": " Gre",
+            "logp": -16.83401
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -3.0826777e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.375742
+          },
+          {
+            "token": "бе",
+            "logp": -19.148394
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1571,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000020326135908,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.2503158e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -16.506155
+          },
+          {
+            "token": "Ge",
+            "logp": -17.355791
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 8.1490725e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.269846
+          },
+          {
+            "token": "Be",
+            "logp": -19.800608
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1572,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000008714854698,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.3578683e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.860906
+          },
+          {
+            "token": " Gre",
+            "logp": -16.475794
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.8510188e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.340391
+          },
+          {
+            "token": "Be",
+            "logp": -19.527727
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1573,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000021462352031,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.745539e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.64737
+          },
+          {
+            "token": "L",
+            "logp": -16.96401
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.5469268e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.9949
+          },
+          {
+            "token": "бе",
+            "logp": -19.46196
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1574,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999986095363637,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -2.7064234e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.895243
+          },
+          {
+            "token": " Gre",
+            "logp": -16.659718
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -7.4505806e-08,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.519726
+          },
+          {
+            "token": "Be",
+            "logp": -18.737883
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1575,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000001735986772,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -2.9988587e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -15.440319
+          },
+          {
+            "token": "**",
+            "logp": -16.23447
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.7718564e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -18.19385
+          },
+          {
+            "token": "бе",
+            "logp": -18.502247
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1576,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000002426095593,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -1.8905848e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -14.224538
+          },
+          {
+            "token": "**",
+            "logp": -16.843395
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 6.7427754e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.655771
+          },
+          {
+            "token": "Be",
+            "logp": -19.053228
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1577,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000000904401924,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.4365803e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.428743
+          },
+          {
+            "token": " Gre",
+            "logp": -15.489452
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.465145e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.969894
+          },
+          {
+            "token": "Be",
+            "logp": -19.437597
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1578,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.000000248663181,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -3.1851232e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -15.74497
+          },
+          {
+            "token": "**",
+            "logp": -16.757032
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.6824495e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.094555
+          },
+          {
+            "token": "Be",
+            "logp": -19.812199
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1579,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000021276086883,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 5.2619725e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.568066
+          },
+          {
+            "token": " Gre",
+            "logp": -16.41302
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.7290156e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -17.94164
+          },
+          {
+            "token": "Be",
+            "logp": -18.26641
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1580,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000024447829385,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.4365803e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.723589
+          },
+          {
+            "token": " Gre",
+            "logp": -16.1526
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.4529796e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -19.016848
+          },
+          {
+            "token": "бе",
+            "logp": -19.118032
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1581,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999992977830465,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -2.6077032e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -14.03456
+          },
+          {
+            "token": " Gre",
+            "logp": -16.834011
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.2032688e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -17.66428
+          },
+          {
+            "token": "бе",
+            "logp": -19.15264
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1582,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999999413266517,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -3.7699938e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.447123
+          },
+          {
+            "token": "<ctrl100>",
+            "logp": -15.631162
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.6526471e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.878786
+          },
+          {
+            "token": "Be",
+            "logp": -19.308172
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1583,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000028535764713,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 3.0640513e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -15.768554
+          },
+          {
+            "token": " Gre",
+            "logp": -16.593922
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.6430935e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.015274
+          },
+          {
+            "token": "Be",
+            "logp": -19.517008
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1584,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000013080434056,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 1.8905848e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.5878315
+          },
+          {
+            "token": " Gre",
+            "logp": -16.684038
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 7.255003e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.730923
+          },
+          {
+            "token": "Be",
+            "logp": -19.273928
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1585,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000014882546076,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 7.003546e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.816227
+          },
+          {
+            "token": " Gre",
+            "logp": -15.904185
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.2761524e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.157904
+          },
+          {
+            "token": "Be",
+            "logp": -19.542612
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1586,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000016791760098,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": 2.2798777e-06,
+        "alternatives": [
+          {
+            "token": " Gre",
+            "logp": -15.999371
+          },
+          {
+            "token": "**",
+            "logp": -16.151623
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.0784715e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.934755
+          },
+          {
+            "token": "Be",
+            "logp": -19.301102
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1587,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999989895155106,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -3.0696392e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.307999
+          },
+          {
+            "token": " Gre",
+            "logp": -15.965037
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.0486692e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.688932
+          },
+          {
+            "token": "Be",
+            "logp": -19.36702
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1588,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 0.9999981317686552,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -3.3080578e-06,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -16.029835
+          },
+          {
+            "token": "**",
+            "logp": -16.029835
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -4.2840838e-07,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -19.552166
+          },
+          {
+            "token": "Be",
+            "logp": -20.40171
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1589,
+    "seed": 1,
+    "final_label": "Grebe",
+    "confidence_score": 1.0000016752178882,
+    "logprobs": [
+      {
+        "token": "Gre",
+        "logp": -1.4761463e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.332249
+          },
+          {
+            "token": " Gre",
+            "logp": -16.14368
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.4980476e-06,
+        "alternatives": [
+          {
+            "token": "бе",
+            "logp": -18.86085
+          },
+          {
+            "token": "Be",
+            "logp": -19.141314
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1590,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.978025478994603,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.04444141,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -3.1438944
+          },
+          {
+            "token": "F",
+            "logp": -9.000721
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 2.2957101e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.208864
+          },
+          {
+            "token": "UNT",
+            "logp": -19.13655
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1591,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9952354206744193,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.009553183,
+        "alternatives": [
+          {
+            "token": "Indigo",
+            "logp": -5.2215967
+          },
+          {
+            "token": "G",
+            "logp": -5.831252
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 1.2507662e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -15.598414
+          },
+          {
+            "token": "UNT",
+            "logp": -18.247248
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1592,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9999824242346056,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -3.6310405e-05,
+        "alternatives": [
+          {
+            "token": "Indigo",
+            "logp": -10.988433
+          },
+          {
+            "token": "Tan",
+            "logp": -11.549968
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 1.1585653e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.445034
+          },
+          {
+            "token": "UNT",
+            "logp": -18.126091
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1593,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9999553652082119,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -9.0123154e-05,
+        "alternatives": [
+          {
+            "token": "Indigo",
+            "logp": -9.333093
+          },
+          {
+            "token": "**",
+            "logp": -13.794215
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 8.515781e-07,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -15.474235
+          },
+          {
+            "token": "UNT",
+            "logp": -18.244164
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1594,
+    "seed": 1,
+    "final_label": "Tanager",
+    "confidence_score": 0.8991442722388968,
+    "logprobs": [
+      {
+        "token": "Tan",
+        "logp": -0.21262422,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -1.7278486
+          },
+          {
+            "token": "G",
+            "logp": -4.30001
+          }
+        ]
+      },
+      {
+        "token": "ager",
+        "logp": 6.6682696e-07,
+        "alternatives": [
+          {
+            "token": "agar",
+            "logp": -20.989845
+          },
+          {
+            "token": "AGER",
+            "logp": -21.886972
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1595,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9995704550134745,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.0008625174,
+        "alternatives": [
+          {
+            "token": "Bob",
+            "logp": -7.4712806
+          },
+          {
+            "token": "G",
+            "logp": -8.330241
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 3.2428652e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -15.741462
+          },
+          {
+            "token": "UNT",
+            "logp": -17.70853
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1596,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9995580775462056,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.00088507496,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -7.0556507
+          },
+          {
+            "token": "Indigo",
+            "logp": -11.570429
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 1.0346994e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.358332
+          },
+          {
+            "token": " bunting",
+            "logp": -19.811558
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1597,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9999890589985032,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -2.2259774e-05,
+        "alternatives": [
+          {
+            "token": "Tan",
+            "logp": -10.68228
+          },
+          {
+            "token": "G",
+            "logp": -14.000812
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 3.776513e-07,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -15.702432
+          },
+          {
+            "token": "UNT",
+            "logp": -19.784786
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1598,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9999948544561383,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -1.1488795e-05,
+        "alternatives": [
+          {
+            "token": "Indigo",
+            "logp": -11.546919
+          },
+          {
+            "token": "Tan",
+            "logp": -13.027167
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 1.1976808e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -15.999372
+          },
+          {
+            "token": " bunting",
+            "logp": -19.964172
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1599,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9998977506656695,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.00020557642,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -8.611916
+          },
+          {
+            "token": "Indigo",
+            "logp": -11.198413
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 1.0672957e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.055449
+          },
+          {
+            "token": "UNT",
+            "logp": -19.069088
+          }
+        ]
+      }
+    ]
+  }
+]

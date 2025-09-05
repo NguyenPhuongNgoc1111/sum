@@ -1,0 +1,3686 @@
+[
+  {
+    "image_id": 900,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999992413216178,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.2966415e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -17.827978
+          },
+          {
+            "token": "Yellow",
+            "logp": -18.116428
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 7.7928416e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.425745
+          },
+          {
+            "token": "UC",
+            "logp": -17.606445
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 901,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9995552852691729,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.0008887742,
+        "alternatives": [
+          {
+            "token": "Say",
+            "logp": -7.5268135
+          },
+          {
+            "token": "King",
+            "logp": -8.455118
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -8.530915e-07,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -21.249214
+          },
+          {
+            "token": "C",
+            "logp": -21.58602
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 902,
+    "seed": 1,
+    "final_label": "Swallow",
+    "confidence_score": 0.9999998801649872,
+    "logprobs": [
+      {
+        "token": "Sw",
+        "logp": 6.2957406e-07,
+        "alternatives": [
+          {
+            "token": " Swallow",
+            "logp": -18.039457
+          },
+          {
+            "token": "sw",
+            "logp": -18.752865
+          }
+        ]
+      },
+      {
+        "token": "allow",
+        "logp": -8.692441e-07,
+        "alternatives": [
+          {
+            "token": "sw",
+            "logp": -13.831834
+          },
+          {
+            "token": "arrow",
+            "logp": -15.113641
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 903,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000011137460003,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 9.0838876e-07,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -17.237328
+          },
+          {
+            "token": " C",
+            "logp": -17.462536
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.319102e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -18.704668
+          },
+          {
+            "token": "UC",
+            "logp": -19.721647
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 904,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000002513177108,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.8524006e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -15.32143
+          },
+          {
+            "token": "V",
+            "logp": -16.244335
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.1739473e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.960255
+          },
+          {
+            "token": "UC",
+            "logp": -17.167559
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 905,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.00000240421209,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.4086406e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -17.941683
+          },
+          {
+            "token": " C",
+            "logp": -18.17231
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.3997778e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.598932
+          },
+          {
+            "token": "UC",
+            "logp": -18.128656
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 906,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000012698591563,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.9874424e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -15.105829
+          },
+          {
+            "token": "Yellow",
+            "logp": -16.517822
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 5.522743e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.272093
+          },
+          {
+            "token": "UC",
+            "logp": -17.315641
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 907,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000003054738467,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 2.9951334e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -16.607672
+          },
+          {
+            "token": " C",
+            "logp": -17.330816
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -2.3841858e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.499794
+          },
+          {
+            "token": "UC",
+            "logp": -17.09571
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 908,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000000549480015,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -3.4235418e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -17.598925
+          },
+          {
+            "token": " C",
+            "logp": -17.713373
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.5334378e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.133606
+          },
+          {
+            "token": "UC",
+            "logp": -17.495008
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 909,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.999999119202088,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.7809292e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -18.764055
+          },
+          {
+            "token": " C",
+            "logp": -18.996393
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.0193326e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.81559
+          },
+          {
+            "token": "UC",
+            "logp": -18.07515
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 910,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000021113105289,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 2.3432076e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -15.430193
+          },
+          {
+            "token": " C",
+            "logp": -18.446316
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.879409e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.60436
+          },
+          {
+            "token": "UC",
+            "logp": -17.64698
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 911,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000001324341592,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 7.0687383e-07,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -17.420334
+          },
+          {
+            "token": "Yellow",
+            "logp": -17.592337
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.9418076e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.073559
+          },
+          {
+            "token": "uc",
+            "logp": -17.797245
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 912,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000007045457633,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.1026859e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -16.676334
+          },
+          {
+            "token": " C",
+            "logp": -18.072323
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.0640513e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.061
+          },
+          {
+            "token": "UC",
+            "logp": -17.419353
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 913,
+    "seed": 1,
+    "final_label": "Kingbird",
+    "confidence_score": 0.9562979974488753,
+    "logprobs": [
+      {
+        "token": "King",
+        "logp": -0.08937229,
+        "alternatives": [
+          {
+            "token": "C",
+            "logp": -2.7290838
+          },
+          {
+            "token": "Fly",
+            "logp": -3.9012964
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 8.866191e-07,
+        "alternatives": [
+          {
+            "token": "fisher",
+            "logp": -13.595704
+          },
+          {
+            "token": "ird",
+            "logp": -16.348206
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 914,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000026337837185,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.5893172e-06,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -18.016815
+          },
+          {
+            "token": "**",
+            "logp": -18.590548
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.6782433e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.626019
+          },
+          {
+            "token": "UC",
+            "logp": -17.80688
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 915,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000001956070363,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.1861557e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -17.710161
+          },
+          {
+            "token": "Ge",
+            "logp": -18.230665
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.7259812e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.737082
+          },
+          {
+            "token": "UC",
+            "logp": -18.026352
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 916,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000015017005275,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.1696247e-06,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -18.764149
+          },
+          {
+            "token": "**",
+            "logp": -19.23852
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.8337741e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.725163
+          },
+          {
+            "token": "UC",
+            "logp": -18.811928
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 917,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999597080721615,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -8.033961e-05,
+        "alternatives": [
+          {
+            "token": "Th",
+            "logp": -9.402519
+          },
+          {
+            "token": "V",
+            "logp": -14.36267
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -2.4586916e-07,
+        "alternatives": [
+          {
+            "token": "ree",
+            "logp": -14.169154
+          },
+          {
+            "token": "uck",
+            "logp": -17.574545
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 918,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000004810282277,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 8.8475645e-07,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -16.985561
+          },
+          {
+            "token": " C",
+            "logp": -17.15157
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 7.7299774e-08,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.65617
+          },
+          {
+            "token": "UC",
+            "logp": -17.686335
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 919,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000026719680697,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.6074628e-06,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -17.195084
+          },
+          {
+            "token": "Yellow",
+            "logp": -17.584951
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.7364662e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.07696
+          },
+          {
+            "token": "UC",
+            "logp": -18.626059
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 920,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000034058523999,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.7625432e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.693623
+          },
+          {
+            "token": " C",
+            "logp": -17.768097
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.04915e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.806892
+          },
+          {
+            "token": "UC",
+            "logp": -17.585062
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 921,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999952018375612,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -1.0162592e-05,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -12.233209
+          },
+          {
+            "token": "Th",
+            "logp": -12.844212
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 5.662441e-07,
+        "alternatives": [
+          {
+            "token": "ree",
+            "logp": -16.365297
+          },
+          {
+            "token": "uck",
+            "logp": -16.902344
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 922,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9696347497870248,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -0.061669372,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -2.8168058
+          },
+          {
+            "token": "Yellow",
+            "logp": -12.249471
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -2.278015e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -15.09329
+          },
+          {
+            "token": "UC",
+            "logp": -16.397383
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 923,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999899012545427,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -1.8402003e-05,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -10.870122
+          },
+          {
+            "token": "Yellow",
+            "logp": -14.957347
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -1.7955899e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -15.328229
+          },
+          {
+            "token": "UC",
+            "logp": -16.704578
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 924,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999992055821656,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.6950071e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -16.718166
+          },
+          {
+            "token": "**",
+            "logp": -17.952099
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -3.2838434e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.301903
+          },
+          {
+            "token": "UC",
+            "logp": -17.551077
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 925,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000011776580935,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.501773e-07,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -17.555086
+          },
+          {
+            "token": "Yellow",
+            "logp": -18.394611
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.0051375e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.322567
+          },
+          {
+            "token": "uc",
+            "logp": -17.604073
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 926,
+    "seed": 1,
+    "final_label": "Vireo",
+    "confidence_score": 0.951155595497543,
+    "logprobs": [
+      {
+        "token": "V",
+        "logp": -0.15023041,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -2.4020138
+          },
+          {
+            "token": "Cat",
+            "logp": -3.6093445
+          }
+        ]
+      },
+      {
+        "token": "ire",
+        "logp": 6.9476664e-07,
+        "alternatives": [
+          {
+            "token": "io",
+            "logp": -15.019164
+          },
+          {
+            "token": "iero",
+            "logp": -15.547664
+          }
+        ]
+      },
+      {
+        "token": "o",
+        "logp": -3.1366944e-06,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -18.380981
+          },
+          {
+            "token": "O",
+            "logp": -21.430845
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 927,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999859729831295,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.953969e-05,
+        "alternatives": [
+          {
+            "token": "Th",
+            "logp": -10.534319
+          },
+          {
+            "token": "V",
+            "logp": -12.741733
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.4854595e-06,
+        "alternatives": [
+          {
+            "token": "ree",
+            "logp": -14.594443
+          },
+          {
+            "token": "uc",
+            "logp": -16.024275
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 928,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000008228238386,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.213063e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.356802
+          },
+          {
+            "token": "Yellow",
+            "logp": -17.193312
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.3243407e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.545282
+          },
+          {
+            "token": "UC",
+            "logp": -17.947882
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 929,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000000395230009,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -3.2410026e-06,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -17.637486
+          },
+          {
+            "token": "Yellow",
+            "logp": -18.323355
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.3200486e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.265581
+          },
+          {
+            "token": "UC",
+            "logp": -17.78054
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 930,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999857150106164,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.7834438e-05,
+        "alternatives": [
+          {
+            "token": "N",
+            "logp": -10.456323
+          },
+          {
+            "token": "Sh",
+            "logp": -16.638632
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -7.3574483e-07,
+        "alternatives": [
+          {
+            "token": "ree",
+            "logp": -13.030612
+          },
+          {
+            "token": "uck",
+            "logp": -15.6711645
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 931,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9995304943505382,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -0.0009420742,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -6.9673996
+          },
+          {
+            "token": "Sh",
+            "logp": -16.080212
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.8423965e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -15.607711
+          },
+          {
+            "token": "uc",
+            "logp": -17.16832
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 932,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.8850683896658427,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -0.24417748,
+        "alternatives": [
+          {
+            "token": "Fly",
+            "logp": -1.5359942
+          },
+          {
+            "token": "V",
+            "logp": -6.571074
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -3.2410026e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -14.84907
+          },
+          {
+            "token": "ree",
+            "logp": -14.84907
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 933,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000001648441086,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -5.3830445e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -18.579283
+          },
+          {
+            "token": "Ge",
+            "logp": -18.579283
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 8.6799264e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.815245
+          },
+          {
+            "token": "UC",
+            "logp": -17.613155
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 934,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000001004431882,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 2.7008355e-08,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -16.39215
+          },
+          {
+            "token": "V",
+            "logp": -17.976177
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.9818544e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.063606
+          },
+          {
+            "token": "UC",
+            "logp": -17.544579
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 935,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999844600724459,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.7839094e-05,
+        "alternatives": [
+          {
+            "token": "Cat",
+            "logp": -11.043554
+          },
+          {
+            "token": "Mock",
+            "logp": -11.988181
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -3.2410026e-06,
+        "alternatives": [
+          {
+            "token": "ree",
+            "logp": -14.956921
+          },
+          {
+            "token": "uck",
+            "logp": -15.702293
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 936,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999993760140446,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.6726553e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -15.794512
+          },
+          {
+            "token": "Sh",
+            "logp": -17.2256
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -2.9206276e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -15.930285
+          },
+          {
+            "token": "uc",
+            "logp": -16.13568
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 937,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999705333879492,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -5.7581812e-05,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -9.726013
+          },
+          {
+            "token": "Th",
+            "logp": -16.401794
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -1.3522804e-06,
+        "alternatives": [
+          {
+            "token": "UC",
+            "logp": -14.915992
+          },
+          {
+            "token": "uck",
+            "logp": -15.424293
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 938,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000021792971747,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.2447278e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -16.509893
+          },
+          {
+            "token": " C",
+            "logp": -18.787333
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.1138618e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.084286
+          },
+          {
+            "token": "UC",
+            "logp": -17.311378
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 939,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000025741789131,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 2.4698675e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -15.428282
+          },
+          {
+            "token": "Ge",
+            "logp": -17.412596
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.6784837e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -15.850343
+          },
+          {
+            "token": "ree",
+            "logp": -16.315594
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 940,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999990053479947,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.8274953e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -15.792524
+          },
+          {
+            "token": "Yellow",
+            "logp": -17.139256
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 8.381903e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -15.997447
+          },
+          {
+            "token": "UC",
+            "logp": -17.021515
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 941,
+    "seed": 1,
+    "final_label": "Flycatcher",
+    "confidence_score": 0.9042786866726248,
+    "logprobs": [
+      {
+        "token": "Fly",
+        "logp": -0.20123424,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -1.715875
+          },
+          {
+            "token": "C",
+            "logp": -6.0122867
+          }
+        ]
+      },
+      {
+        "token": "catcher",
+        "logp": -1.128763e-06,
+        "alternatives": [
+          {
+            "token": "catch",
+            "logp": -20.761389
+          },
+          {
+            "token": "C",
+            "logp": -21.469187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 942,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000000268220931,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 2.3469329e-07,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -17.991186
+          },
+          {
+            "token": " C",
+            "logp": -18.390541
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.017485e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.812582
+          },
+          {
+            "token": "UC",
+            "logp": -17.823364
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 943,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.999998207205627,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.6468188e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.137728
+          },
+          {
+            "token": "Ani",
+            "logp": -17.884205
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -9.3877316e-07,
+        "alternatives": [
+          {
+            "token": "uc",
+            "logp": -15.720974
+          },
+          {
+            "token": "uck",
+            "logp": -15.985513
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 944,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000028793042453,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 2.6200432e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -16.647097
+          },
+          {
+            "token": "Sh",
+            "logp": -17.790518
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.138557e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.040743
+          },
+          {
+            "token": "uc",
+            "logp": -17.13142
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 945,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999948535246431,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -6.876886e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -11.980575
+          },
+          {
+            "token": "Ani",
+            "logp": -17.76399
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -3.4160912e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -15.364405
+          },
+          {
+            "token": "uc",
+            "logp": -16.171597
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 946,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999994998799251,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -1.3094395e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -18.483805
+          },
+          {
+            "token": " C",
+            "logp": -19.668026
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.091991e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.0824
+          },
+          {
+            "token": "UC",
+            "logp": -17.16887
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 947,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999999646097506,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.9262155e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -16.137825
+          },
+          {
+            "token": "**",
+            "logp": -18.831638
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.855435e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.310034
+          },
+          {
+            "token": "UC",
+            "logp": -17.728676
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 948,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000013487888295,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.2549724e-07,
+        "alternatives": [
+          {
+            "token": "Fly",
+            "logp": -16.753052
+          },
+          {
+            "token": "Ge",
+            "logp": -17.38767
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.3720786e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -15.501941
+          },
+          {
+            "token": "UC",
+            "logp": -16.350075
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 949,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000002355783225,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.8091093e-06,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -19.118164
+          },
+          {
+            "token": "Yellow",
+            "logp": -19.607986
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 9.024516e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.806896
+          },
+          {
+            "token": "UC",
+            "logp": -18.068062
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 950,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999989583162625,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 8.0186874e-07,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -17.16961
+          },
+          {
+            "token": " C",
+            "logp": -17.95986
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -2.8852373e-06,
+        "alternatives": [
+          {
+            "token": "UC",
+            "logp": -17.265293
+          },
+          {
+            "token": "uck",
+            "logp": -17.50612
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 951,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000009316722691,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -7.2736293e-07,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -15.716977
+          },
+          {
+            "token": "Yellow",
+            "logp": -17.595598
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.5907066e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.51911
+          },
+          {
+            "token": "UC",
+            "logp": -17.232918
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 952,
+    "seed": 1,
+    "final_label": "Thrasher",
+    "confidence_score": 0.9941002731098638,
+    "logprobs": [
+      {
+        "token": "Th",
+        "logp": -0.017755287,
+        "alternatives": [
+          {
+            "token": "Mock",
+            "logp": -4.2189293
+          },
+          {
+            "token": "Cat",
+            "logp": -6.518217
+          }
+        ]
+      },
+      {
+        "token": "ras",
+        "logp": 3.0100346e-06,
+        "alternatives": [
+          {
+            "token": "rus",
+            "logp": -15.447116
+          },
+          {
+            "token": "rush",
+            "logp": -16.154148
+          }
+        ]
+      },
+      {
+        "token": "her",
+        "logp": 6.798655e-07,
+        "alternatives": [
+          {
+            "token": "er",
+            "logp": -17.291233
+          },
+          {
+            "token": "HER",
+            "logp": -19.530823
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 953,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000012037351744,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.46452e-07,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -19.212778
+          },
+          {
+            "token": "**",
+            "logp": -19.773388
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.0610169e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.492449
+          },
+          {
+            "token": "UC",
+            "logp": -18.092113
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 954,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9021206397322259,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -0.20601404,
+        "alternatives": [
+          {
+            "token": "Sh",
+            "logp": -1.8247808
+          },
+          {
+            "token": "V",
+            "logp": -3.7005534
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -1.8626451e-09,
+        "alternatives": [
+          {
+            "token": "ree",
+            "logp": -13.887079
+          },
+          {
+            "token": "uck",
+            "logp": -13.995675
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 955,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000005874318725,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 9.49949e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -19.56704
+          },
+          {
+            "token": "Ge",
+            "logp": -19.840023
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.249144e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.55122
+          },
+          {
+            "token": "uc",
+            "logp": -17.494293
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 956,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000000956003057,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 2.477318e-07,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -18.524382
+          },
+          {
+            "token": "**",
+            "logp": -18.813208
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.6642734e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.809462
+          },
+          {
+            "token": "UC",
+            "logp": -17.671787
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 957,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999984747276133,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -1.8887222e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -12.813238
+          },
+          {
+            "token": "N",
+            "logp": -13.815292
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -1.1618249e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -13.933675
+          },
+          {
+            "token": "ree",
+            "logp": -14.808175
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 958,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000000479398425,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.0817312e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -17.329802
+          },
+          {
+            "token": " C",
+            "logp": -17.6655
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -1.2293458e-07,
+        "alternatives": [
+          {
+            "token": "UC",
+            "logp": -18.165087
+          },
+          {
+            "token": "uck",
+            "logp": -18.748438
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 959,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000000834232523,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.410488e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -17.105173
+          },
+          {
+            "token": "**",
+            "logp": -17.971624
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.5797635e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -15.939045
+          },
+          {
+            "token": "UC",
+            "logp": -17.061003
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 960,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000003669411524,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.8440187e-07,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -16.860527
+          },
+          {
+            "token": " C",
+            "logp": -18.058601
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 5.494803e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.015512
+          },
+          {
+            "token": "UC",
+            "logp": -17.585066
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 961,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999984800826951,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.8740615e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -17.769451
+          },
+          {
+            "token": " C",
+            "logp": -17.884613
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -1.6577542e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.445398
+          },
+          {
+            "token": "UC",
+            "logp": -17.897577
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 962,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999985671612515,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.2817403e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -17.537928
+          },
+          {
+            "token": "Yellow",
+            "logp": -17.825327
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -5.8393925e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.209219
+          },
+          {
+            "token": "UC",
+            "logp": -18.232706
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 963,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000000248663161,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 7.6554716e-07,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -18.632061
+          },
+          {
+            "token": "Ge",
+            "logp": -18.661167
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -2.682209e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -18.401814
+          },
+          {
+            "token": "UC",
+            "logp": -18.523476
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 964,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000005625190083,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.5629997e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -16.946442
+          },
+          {
+            "token": " C",
+            "logp": -17.676025
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.6880374e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -18.042667
+          },
+          {
+            "token": "UC",
+            "logp": -18.134462
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 965,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000010071094572,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 8.828938e-07,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -17.508568
+          },
+          {
+            "token": "**",
+            "logp": -18.072325
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.1313241e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.137905
+          },
+          {
+            "token": "ree",
+            "logp": -18.334557
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 966,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000002481512079,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.5520643e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -16.065783
+          },
+          {
+            "token": " C",
+            "logp": -17.506586
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.4109537e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.09908
+          },
+          {
+            "token": "UC",
+            "logp": -18.280874
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 967,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9998526863274249,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -0.0002898546,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -8.642521
+          },
+          {
+            "token": "V",
+            "logp": -9.548389
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -4.7944486e-06,
+        "alternatives": [
+          {
+            "token": "ree",
+            "logp": -11.946285
+          },
+          {
+            "token": "uck",
+            "logp": -16.34225
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 968,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000000228174076,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.5874546e-06,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -18.058598
+          },
+          {
+            "token": "**",
+            "logp": -18.727997
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -3.1311065e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -18.827524
+          },
+          {
+            "token": "UC",
+            "logp": -19.0121
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 969,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000023441416974,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.8966537e-06,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -17.256645
+          },
+          {
+            "token": "Yellow",
+            "logp": -18.636976
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 7.916242e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -18.587648
+          },
+          {
+            "token": "UC",
+            "logp": -19.230434
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 970,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000033984018746,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 2.8740615e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -18.290354
+          },
+          {
+            "token": " C",
+            "logp": -18.64015
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.9227307e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.70718
+          },
+          {
+            "token": "UC",
+            "logp": -18.832
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 971,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000010309746314,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.1045486e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -15.456927
+          },
+          {
+            "token": "Ge",
+            "logp": -17.147184
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 9.573996e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.368008
+          },
+          {
+            "token": "UC",
+            "logp": -17.046213
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 972,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000016961726386,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 9.783544e-07,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -17.48284
+          },
+          {
+            "token": "Yellow",
+            "logp": -17.596712
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.413988e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.434715
+          },
+          {
+            "token": "UC",
+            "logp": -18.158962
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 973,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000023036290533,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.2093376e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -16.853848
+          },
+          {
+            "token": " C",
+            "logp": -17.47199
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.3979152e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.421206
+          },
+          {
+            "token": "UC",
+            "logp": -17.374666
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 974,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.99999723956371,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -2.1141022e-06,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -17.78181
+          },
+          {
+            "token": "Ge",
+            "logp": -17.838512
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -3.406778e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.615776
+          },
+          {
+            "token": "UC",
+            "logp": -17.539238
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 975,
+    "seed": 1,
+    "final_label": "Warbler",
+    "confidence_score": 0.763306796870996,
+    "logprobs": [
+      {
+        "token": "War",
+        "logp": -0.5401884,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -0.9749742
+          },
+          {
+            "token": "Fly",
+            "logp": -3.8624883
+          }
+        ]
+      },
+      {
+        "token": "bler",
+        "logp": -2.0712614e-06,
+        "alternatives": [
+          {
+            "token": "ble",
+            "logp": -16.453592
+          },
+          {
+            "token": "bling",
+            "logp": -16.473122
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 976,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9989227498630205,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -0.0021527633,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -6.1450496
+          },
+          {
+            "token": "Th",
+            "logp": -13.507388
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -2.8982759e-06,
+        "alternatives": [
+          {
+            "token": "ree",
+            "logp": -14.603016
+          },
+          {
+            "token": "uck",
+            "logp": -16.25955
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 977,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000022607881056,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.6512349e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -18.172543
+          },
+          {
+            "token": "Yellow",
+            "logp": -18.172543
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 2.8703362e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.736668
+          },
+          {
+            "token": "UC",
+            "logp": -18.833054
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 978,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 0.9999998011335448,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -1.3448298e-06,
+        "alternatives": [
+          {
+            "token": "Ge",
+            "logp": -15.7263365
+          },
+          {
+            "token": "Yellow",
+            "logp": -16.86857
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 9.4709685e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.774992
+          },
+          {
+            "token": "UC",
+            "logp": -17.311316
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 979,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000000915374099,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 8.6589716e-07,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -15.777905
+          },
+          {
+            "token": "V",
+            "logp": -15.8317175
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 9.648502e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.05285
+          },
+          {
+            "token": "UC",
+            "logp": -17.124533
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 980,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.00000001490115,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 1.905486e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -17.532427
+          },
+          {
+            "token": "V",
+            "logp": -17.646013
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": -1.8756837e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.720894
+          },
+          {
+            "token": "UC",
+            "logp": -18.001827
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 981,
+    "seed": 1,
+    "final_label": "Vireo",
+    "confidence_score": 0.8870115888471302,
+    "logprobs": [
+      {
+        "token": "V",
+        "logp": -0.35968834,
+        "alternatives": [
+          {
+            "token": "War",
+            "logp": -1.8993611
+          },
+          {
+            "token": "Th",
+            "logp": -2.139851
+          }
+        ]
+      },
+      {
+        "token": "ire",
+        "logp": -9.629875e-07,
+        "alternatives": [
+          {
+            "token": "io",
+            "logp": -14.6094055
+          },
+          {
+            "token": "iero",
+            "logp": -14.961381
+          }
+        ]
+      },
+      {
+        "token": "o",
+        "logp": -2.3916364e-06,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -19.526564
+          },
+          {
+            "token": "on",
+            "logp": -22.764511
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 982,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000013359831423,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 2.2556633e-06,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -17.540812
+          },
+          {
+            "token": "**",
+            "logp": -18.114544
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 4.163012e-07,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.390524
+          },
+          {
+            "token": "UC",
+            "logp": -17.647003
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 983,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000013047838012,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 6.137416e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -18.03633
+          },
+          {
+            "token": "Yellow",
+            "logp": -18.208332
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.9958243e-06,
+        "alternatives": [
+          {
+            "token": "UC",
+            "logp": -16.806725
+          },
+          {
+            "token": "uck",
+            "logp": -17.496181
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 984,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000016102580265,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": -4.2654574e-07,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -17.802473
+          },
+          {
+            "token": "Ge",
+            "logp": -19.100151
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.6470592e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.135225
+          },
+          {
+            "token": "UC",
+            "logp": -17.40296
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 985,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.000000861240936,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 2.1979213e-07,
+        "alternatives": [
+          {
+            "token": "Th",
+            "logp": -17.492146
+          },
+          {
+            "token": "V",
+            "logp": -17.819096
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.502689e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -16.136803
+          },
+          {
+            "token": "ree",
+            "logp": -16.891445
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 986,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000035002074257,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 3.4980476e-06,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -17.125126
+          },
+          {
+            "token": "**",
+            "logp": -18.14498
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.502355e-06,
+        "alternatives": [
+          {
+            "token": "UC",
+            "logp": -19.308033
+          },
+          {
+            "token": "uck",
+            "logp": -19.369688
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 987,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000028910622791,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 4.04194e-06,
+        "alternatives": [
+          {
+            "token": " C",
+            "logp": -18.522566
+          },
+          {
+            "token": "**",
+            "logp": -19.344633
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 1.7401762e-06,
+        "alternatives": [
+          {
+            "token": "UC",
+            "logp": -16.586193
+          },
+          {
+            "token": "uck",
+            "logp": -16.793499
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 988,
+    "seed": 1,
+    "final_label": "Wagtail",
+    "confidence_score": 0.7765182996114678,
+    "logprobs": [
+      {
+        "token": "W",
+        "logp": -0.2644685,
+        "alternatives": [
+          {
+            "token": "Fly",
+            "logp": -2.222542
+          },
+          {
+            "token": "Mock",
+            "logp": -2.8605425
+          }
+        ]
+      },
+      {
+        "token": "ag",
+        "logp": -0.4943082,
+        "alternatives": [
+          {
+            "token": "ren",
+            "logp": -0.94180846
+          },
+          {
+            "token": "ry",
+            "logp": -10.544082
+          }
+        ]
+      },
+      {
+        "token": "tail",
+        "logp": -2.8509647e-05,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -11.634269
+          },
+          {
+            "token": "tai",
+            "logp": -11.634269
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 989,
+    "seed": 1,
+    "final_label": "Cuckoo",
+    "confidence_score": 1.0000021792389746,
+    "logprobs": [
+      {
+        "token": "C",
+        "logp": 8.000061e-07,
+        "alternatives": [
+          {
+            "token": "Yellow",
+            "logp": -16.580257
+          },
+          {
+            "token": " C",
+            "logp": -17.478813
+          }
+        ]
+      },
+      {
+        "token": "uckoo",
+        "logp": 3.5584671e-06,
+        "alternatives": [
+          {
+            "token": "uck",
+            "logp": -17.556467
+          },
+          {
+            "token": "UC",
+            "logp": -18.191925
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 990,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9999305848836907,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.00014183391,
+        "alternatives": [
+          {
+            "token": "Spar",
+            "logp": -9.008192
+          },
+          {
+            "token": "Jun",
+            "logp": -10.890065
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 2.9988587e-06,
+        "alternatives": [
+          {
+            "token": "lin",
+            "logp": -16.083754
+          },
+          {
+            "token": " Finch",
+            "logp": -17.87225
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 991,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9999896316396418,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -2.0323321e-05,
+        "alternatives": [
+          {
+            "token": "Nut",
+            "logp": -11.183493
+          },
+          {
+            "token": "Jun",
+            "logp": -12.822902
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -4.1350722e-07,
+        "alternatives": [
+          {
+            "token": "lin",
+            "logp": -17.839983
+          },
+          {
+            "token": " Finch",
+            "logp": -18.782022
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 992,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9999665199794034,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -6.7463145e-05,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -9.6394415
+          },
+          {
+            "token": "B",
+            "logp": -12.679348
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 5.0198287e-07,
+        "alternatives": [
+          {
+            "token": "lin",
+            "logp": -18.004618
+          },
+          {
+            "token": " Finch",
+            "logp": -18.449015
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 993,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9971851083641156,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.011280496,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -4.4903474
+          },
+          {
+            "token": "B",
+            "logp": -14.420374
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 3.542751e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.201687
+          },
+          {
+            "token": "osh",
+            "logp": -17.4769
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 6.239861e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.77573
+          },
+          {
+            "token": "break",
+            "logp": -21.285942
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 8.8568777e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.094929
+          },
+          {
+            "token": "ack",
+            "logp": -21.515066
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 994,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.7378799522935201,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.6079468,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -0.7869038
+          },
+          {
+            "token": "Spar",
+            "logp": -8.191274
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -1.4677644e-06,
+        "alternatives": [
+          {
+            "token": "lin",
+            "logp": -15.780607
+          },
+          {
+            "token": " Finch",
+            "logp": -17.079176
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 995,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9950831097965476,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.00985888,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -4.739994
+          },
+          {
+            "token": "B",
+            "logp": -7.047615
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 8.442439e-07,
+        "alternatives": [
+          {
+            "token": "lin",
+            "logp": -16.774614
+          },
+          {
+            "token": " Finch",
+            "logp": -18.844797
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 996,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 1.000000944477976,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": 6.8428926e-07,
+        "alternatives": [
+          {
+            "token": "Spar",
+            "logp": -12.999932
+          },
+          {
+            "token": " Finch",
+            "logp": -15.324398
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 1.2046658e-06,
+        "alternatives": [
+          {
+            "token": "lin",
+            "logp": -17.299728
+          },
+          {
+            "token": " Finch",
+            "logp": -18.081848
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 997,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.999998398126533,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -4.917383e-06,
+        "alternatives": [
+          {
+            "token": "Jun",
+            "logp": -12.419481
+          },
+          {
+            "token": "Spar",
+            "logp": -12.652103
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 1.7136335e-06,
+        "alternatives": [
+          {
+            "token": "lin",
+            "logp": -17.12956
+          },
+          {
+            "token": " Finch",
+            "logp": -18.53165
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 998,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 1.000000596512328,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -8.046627e-07,
+        "alternatives": [
+          {
+            "token": "Spar",
+            "logp": -15.896537
+          },
+          {
+            "token": "Jun",
+            "logp": -16.911411
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 1.997687e-06,
+        "alternatives": [
+          {
+            "token": " Finch",
+            "logp": -15.6282625
+          },
+          {
+            "token": "ich",
+            "logp": -16.1939
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 999,
+    "seed": 1,
+    "final_label": "Junco",
+    "confidence_score": 0.9797516867703023,
+    "logprobs": [
+      {
+        "token": "Jun",
+        "logp": -0.040914282,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -3.2314374
+          },
+          {
+            "token": "Spar",
+            "logp": -7.4617124
+          }
+        ]
+      },
+      {
+        "token": "co",
+        "logp": 2.041459e-06,
+        "alternatives": [
+          {
+            "token": "ko",
+            "logp": -13.335197
+          },
+          {
+            "token": "ico",
+            "logp": -16.569592
+          }
+        ]
+      }
+    ]
+  }
+]

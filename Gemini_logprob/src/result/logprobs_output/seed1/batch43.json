@@ -1,0 +1,3602 @@
+[
+  {
+    "image_id": 4200,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000021541514201,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 5.438924e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.822088
+          },
+          {
+            "token": "G",
+            "logp": -16.734205
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.7644058e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.336761
+          },
+          {
+            "token": " Tern",
+            "logp": -19.17419
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4201,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.000002145769502,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 3.0938536e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.394649
+          },
+          {
+            "token": "G",
+            "logp": -17.245684
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.1976808e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.307
+          },
+          {
+            "token": " Tern",
+            "logp": -19.293251
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4202,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999984055770261,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.0696392e-06,
+        "alternatives": [
+          {
+            "token": "Arctic",
+            "logp": -14.971959
+          },
+          {
+            "token": "TERN",
+            "logp": -15.656493
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -1.1920929e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.76067
+          },
+          {
+            "token": " Tern",
+            "logp": -19.482052
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4203,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000011343515285,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.1478703e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.402208
+          },
+          {
+            "token": "G",
+            "logp": -18.089598
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.5834888e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -19.217459
+          },
+          {
+            "token": " Tern",
+            "logp": -20.01037
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4204,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999984891631093,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -9.5460564e-08,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.429346
+          },
+          {
+            "token": "Sw",
+            "logp": -15.1161
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -2.9262155e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.902775
+          },
+          {
+            "token": "orn",
+            "logp": -19.501347
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4205,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000025434451845,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.3001263e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.104063
+          },
+          {
+            "token": "Arctic",
+            "logp": -17.406271
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.7867576e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -19.09036
+          },
+          {
+            "token": " Tern",
+            "logp": -19.700712
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4206,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000025937366637,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 3.395602e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.220575
+          },
+          {
+            "token": "**",
+            "logp": -18.079025
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.7918646e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.460655
+          },
+          {
+            "token": " Tern",
+            "logp": -19.681154
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4207,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000025518271058,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.5646219e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.865087
+          },
+          {
+            "token": "G",
+            "logp": -17.841091
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.5390258e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.759892
+          },
+          {
+            "token": " Tern",
+            "logp": -19.332882
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4208,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000026496162602,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.6652048e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.823944
+          },
+          {
+            "token": "G",
+            "logp": -17.703892
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.6340207e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.398258
+          },
+          {
+            "token": " Tern",
+            "logp": -19.858904
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4209,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000015087437382,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.9297004e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.726334
+          },
+          {
+            "token": "**",
+            "logp": -18.454185
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.0877848e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -19.435385
+          },
+          {
+            "token": "tern",
+            "logp": -19.909819
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4210,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.00000240421214,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 8.242205e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.521814
+          },
+          {
+            "token": "G",
+            "logp": -18.12272
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.984198e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.195805
+          },
+          {
+            "token": " Tern",
+            "logp": -19.631348
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4211,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000000670552522,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.0877848e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.533188
+          },
+          {
+            "token": "G",
+            "logp": -17.237728
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -9.536743e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.941864
+          },
+          {
+            "token": " Tern",
+            "logp": -19.398277
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4212,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999990873042965,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -1.4938414e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.05543
+          },
+          {
+            "token": "Arctic",
+            "logp": -17.584713
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -3.3155084e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.186184
+          },
+          {
+            "token": " Tern",
+            "logp": -19.253414
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4213,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000018095613872,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.0675361e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.259542
+          },
+          {
+            "token": "G",
+            "logp": -17.672663
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.5515834e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.070612
+          },
+          {
+            "token": " Tern",
+            "logp": -19.843378
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4214,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.000000579981308,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.2884848e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -17.227648
+          },
+          {
+            "token": "G",
+            "logp": -17.348196
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -1.2852252e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.702806
+          },
+          {
+            "token": " Tern",
+            "logp": -19.795008
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4215,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000016847640192,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.577901e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -18.183804
+          },
+          {
+            "token": "G",
+            "logp": -18.515621
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 7.916242e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.648973
+          },
+          {
+            "token": " Tern",
+            "logp": -19.569702
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4216,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000002374872883,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 7.6927245e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.856
+          },
+          {
+            "token": "Arctic",
+            "logp": -18.633472
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -2.9429793e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.790892
+          },
+          {
+            "token": "tern",
+            "logp": -19.997692
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4217,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999996358529413,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -1.9185245e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.230078
+          },
+          {
+            "token": "G",
+            "logp": -18.037155
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -5.364418e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -19.040918
+          },
+          {
+            "token": "tern",
+            "logp": -19.452051
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4218,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000007749771003,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 9.352807e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.7925205
+          },
+          {
+            "token": "Sw",
+            "logp": -16.0824
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 6.146729e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.711432
+          },
+          {
+            "token": " Tern",
+            "logp": -20.066679
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4219,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000007096680743,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.359731e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.101738
+          },
+          {
+            "token": "G",
+            "logp": -17.303274
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 5.9604645e-08,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.227558
+          },
+          {
+            "token": " Tern",
+            "logp": -19.38977
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4220,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999996833504001,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.5238842e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.662244
+          },
+          {
+            "token": "tern",
+            "logp": -18.659391
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -3.1571835e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.647524
+          },
+          {
+            "token": " Tern",
+            "logp": -20.172485
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4221,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000016507706475,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -7.543713e-08,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.624132
+          },
+          {
+            "token": "G",
+            "logp": -16.936256
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.3769757e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.681568
+          },
+          {
+            "token": "orn",
+            "logp": -20.251492
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4222,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000003166497502,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -1.8831342e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.614423
+          },
+          {
+            "token": "G",
+            "logp": -17.908998
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.5164336e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.626265
+          },
+          {
+            "token": " Tern",
+            "logp": -19.280561
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4223,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000019348245217,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.0551885e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.906424
+          },
+          {
+            "token": "G",
+            "logp": -18.687346
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.8144568e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.708612
+          },
+          {
+            "token": "orn",
+            "logp": -19.706543
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4224,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000016707940957,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 3.9450824e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.424288
+          },
+          {
+            "token": "G",
+            "logp": -17.277826
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -6.03497e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.421328
+          },
+          {
+            "token": " Tern",
+            "logp": -19.463497
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4225,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000029653354967,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.9802322e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.346376
+          },
+          {
+            "token": "G",
+            "logp": -16.93303
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.95043e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.234234
+          },
+          {
+            "token": " Tern",
+            "logp": -19.190117
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4226,
+    "seed": 1,
+    "final_label": "Swallow",
+    "confidence_score": 0.9999987853232377,
+    "logprobs": [
+      {
+        "token": "Sw",
+        "logp": -6.593764e-07,
+        "alternatives": [
+          {
+            "token": "Nut",
+            "logp": -14.217999
+          },
+          {
+            "token": "Spar",
+            "logp": -15.949834
+          }
+        ]
+      },
+      {
+        "token": "allow",
+        "logp": -1.7699786e-06,
+        "alternatives": [
+          {
+            "token": "sw",
+            "logp": -13.065556
+          },
+          {
+            "token": "arrow",
+            "logp": -15.065838
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4227,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000019562449884,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 6.798655e-08,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.355932
+          },
+          {
+            "token": "Sw",
+            "logp": -15.880531
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.8444996e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.273203
+          },
+          {
+            "token": " Tern",
+            "logp": -18.577303
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4228,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000010905793446,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 4.582107e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -12.750374
+          },
+          {
+            "token": "**",
+            "logp": -15.899004
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.7229468e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -17.06711
+          },
+          {
+            "token": "erns",
+            "logp": -18.914177
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4229,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999988740316339,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.3900142e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.435751
+          },
+          {
+            "token": "Sw",
+            "logp": -15.24594
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.1380762e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.192675
+          },
+          {
+            "token": "erns",
+            "logp": -18.356419
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4230,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.000000521540786,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -1.1390075e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.927461
+          },
+          {
+            "token": "Sw",
+            "logp": -14.326815
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.1820888e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.643265
+          },
+          {
+            "token": "erns",
+            "logp": -18.994555
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4231,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000009648506654,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.091991e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.202084
+          },
+          {
+            "token": "**",
+            "logp": -15.619431
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.2388995e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -16.909378
+          },
+          {
+            "token": "erns",
+            "logp": -17.932568
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4232,
+    "seed": 1,
+    "final_label": "Crow",
+    "confidence_score": 0.8874031645071672,
+    "logprobs": [
+      {
+        "token": "Crow",
+        "logp": -0.119455874,
+        "alternatives": [
+          {
+            "token": "Black",
+            "logp": -2.2659116
+          },
+          {
+            "token": "Tow",
+            "logp": -5.9697976
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4233,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.000002241928763,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.5429763e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.676424
+          },
+          {
+            "token": "**",
+            "logp": -17.414915
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.9408762e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.1925
+          },
+          {
+            "token": "erns",
+            "logp": -18.984407
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4234,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000025813966817,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.7839484e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.938793
+          },
+          {
+            "token": "Sw",
+            "logp": -15.38807
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.3788383e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -17.408182
+          },
+          {
+            "token": "erns",
+            "logp": -17.782513
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4235,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000013066464137,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -4.6938658e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.917976
+          },
+          {
+            "token": "G",
+            "logp": -16.161524
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.0826777e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.299974
+          },
+          {
+            "token": "erns",
+            "logp": -18.787752
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4236,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999793490665585,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -4.113093e-05,
+        "alternatives": [
+          {
+            "token": "Raven",
+            "logp": -10.139565
+          },
+          {
+            "token": "Crow",
+            "logp": -13.146892
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -1.7136335e-07,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -17.224567
+          },
+          {
+            "token": "orn",
+            "logp": -20.071808
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4237,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999985336336751,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -1.4277175e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.010241
+          },
+          {
+            "token": "Sw",
+            "logp": -14.58867
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -1.5050173e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -17.205633
+          },
+          {
+            "token": "erns",
+            "logp": -18.507505
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4238,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.000000397674819,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 4.246831e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.717968
+          },
+          {
+            "token": "N",
+            "logp": -13.945746
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.7066638e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.53319
+          },
+          {
+            "token": " Tern",
+            "logp": -18.914871
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4239,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000003387686558,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.7252903e-08,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.355932
+          },
+          {
+            "token": "G",
+            "logp": -14.63977
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 7.147901e-07,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.792828
+          },
+          {
+            "token": "erns",
+            "logp": -19.578852
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4240,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999989261856266,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.9134175e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.25506
+          },
+          {
+            "token": "Sw",
+            "logp": -15.906181
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.7657876e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -16.868061
+          },
+          {
+            "token": "erns",
+            "logp": -19.506725
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4241,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.999998788350134,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.857538e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.179837
+          },
+          {
+            "token": "Sw",
+            "logp": -16.40479
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.4342368e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.112604
+          },
+          {
+            "token": "tern",
+            "logp": -18.417198
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4242,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000020535684087,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.2870878e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.337449
+          },
+          {
+            "token": "G",
+            "logp": -16.776596
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.8200448e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -17.310911
+          },
+          {
+            "token": "erns",
+            "logp": -18.305414
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4243,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9321161944818513,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -0.14059283,
+        "alternatives": [
+          {
+            "token": "Mall",
+            "logp": -2.0322764
+          },
+          {
+            "token": "Duck",
+            "logp": -10.021481
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -2.7697533e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.82602
+          },
+          {
+            "token": "orn",
+            "logp": -19.909803
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4244,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999991412627687,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -2.9951334e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.092815
+          },
+          {
+            "token": "**",
+            "logp": -16.216888
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.2776582e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.112839
+          },
+          {
+            "token": " Tern",
+            "logp": -18.455996
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4245,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.000001047738429,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 9.2666596e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.745931
+          },
+          {
+            "token": "G",
+            "logp": -16.886013
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.1688098e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.713537
+          },
+          {
+            "token": " Tern",
+            "logp": -19.002357
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4246,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999923045111604,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -1.23064965e-05,
+        "alternatives": [
+          {
+            "token": "Sw",
+            "logp": -11.454684
+          },
+          {
+            "token": "TERN",
+            "logp": -13.16857
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -3.0845404e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.273325
+          },
+          {
+            "token": "erns",
+            "logp": -19.239023
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4247,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999972693659782,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -6.5118074e-06,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -12.998054
+          },
+          {
+            "token": "Sw",
+            "logp": -15.10274
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.0505319e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.1293
+          },
+          {
+            "token": "orn",
+            "logp": -19.841421
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4248,
+    "seed": 1,
+    "final_label": "Guillemot",
+    "confidence_score": 0.9743410557102573,
+    "logprobs": [
+      {
+        "token": "Gu",
+        "logp": -0.07797979,
+        "alternatives": [
+          {
+            "token": "Pet",
+            "logp": -3.3994167
+          },
+          {
+            "token": "Storm",
+            "logp": -3.5464942
+          }
+        ]
+      },
+      {
+        "token": "ille",
+        "logp": -3.2670796e-06,
+        "alternatives": [
+          {
+            "token": "ill",
+            "logp": -15.4599085
+          },
+          {
+            "token": "ppy",
+            "logp": -17.19091
+          }
+        ]
+      },
+      {
+        "token": "mot",
+        "logp": 1.4267862e-06,
+        "alternatives": [
+          {
+            "token": "мот",
+            "logp": -15.318444
+          },
+          {
+            "token": "Mot",
+            "logp": -17.0901
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4249,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.000000310130448,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -2.2817403e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -12.414558
+          },
+          {
+            "token": "**",
+            "logp": -15.538054
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.9020011e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.240551
+          },
+          {
+            "token": " Tern",
+            "logp": -19.4383
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4250,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999972842669926,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -5.349517e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -12.262741
+          },
+          {
+            "token": "Sw",
+            "logp": -15.854208
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -8.195639e-08,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.200472
+          },
+          {
+            "token": " Tern",
+            "logp": -18.340822
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4251,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.000002254268821,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 8.3167106e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.06719
+          },
+          {
+            "token": "**",
+            "logp": -18.889414
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.6768615e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.884617
+          },
+          {
+            "token": " Tern",
+            "logp": -18.333347
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4252,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000014696281299,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -6.854534e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.957762
+          },
+          {
+            "token": "G",
+            "logp": -15.76625
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.6247075e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.60213
+          },
+          {
+            "token": "orn",
+            "logp": -19.787472
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4253,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999989438807727,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -1.9073486e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.2568035
+          },
+          {
+            "token": "Sw",
+            "logp": -13.365221
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -2.0489097e-07,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.13213
+          },
+          {
+            "token": "erns",
+            "logp": -18.26296
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4254,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999985471378404,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.5203993e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.53685
+          },
+          {
+            "token": "**",
+            "logp": -18.161556
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -2.5536865e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.135105
+          },
+          {
+            "token": " Tern",
+            "logp": -18.470066
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4255,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.999998663552993,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 4.582107e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.1046295
+          },
+          {
+            "token": "Sw",
+            "logp": -15.660345
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -3.1311065e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.637007
+          },
+          {
+            "token": " Tern",
+            "logp": -18.854048
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4256,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000017923318862,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.7718564e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.582854
+          },
+          {
+            "token": "G",
+            "logp": -16.971716
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.9618462e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.67656
+          },
+          {
+            "token": " Tern",
+            "logp": -19.967257
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4257,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999996554107093,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -2.0712614e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.28178
+          },
+          {
+            "token": "G",
+            "logp": -17.096743
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.3820827e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.629501
+          },
+          {
+            "token": " Tern",
+            "logp": -19.350487
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4258,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000011805684819,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -6.402843e-08,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.857332
+          },
+          {
+            "token": "G",
+            "logp": -17.34124
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.425164e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.919933
+          },
+          {
+            "token": " Tern",
+            "logp": -19.871387
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4259,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999980777520475,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -1.1902303e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.55127
+          },
+          {
+            "token": "G",
+            "logp": -16.766796
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -2.6542693e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.570915
+          },
+          {
+            "token": " Tern",
+            "logp": -19.80115
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4260,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000009520449733,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 8.1025064e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.935079
+          },
+          {
+            "token": "G",
+            "logp": -16.785837
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.0938384e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.434294
+          },
+          {
+            "token": "arn",
+            "logp": -20.338213
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4261,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.999999602325329,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.0712614e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.392411
+          },
+          {
+            "token": "tern",
+            "logp": -16.635817
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -2.8666109e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.441448
+          },
+          {
+            "token": "arn",
+            "logp": -20.280426
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4262,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999994551764484,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.7825514e-06,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -13.392411
+          },
+          {
+            "token": "TERN",
+            "logp": -15.586824
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -2.8721988e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.718578
+          },
+          {
+            "token": " Tern",
+            "logp": -18.882397
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4263,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000015413400378,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.9390136e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.4808855
+          },
+          {
+            "token": "G",
+            "logp": -16.204615
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.1436641e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.762184
+          },
+          {
+            "token": " Tern",
+            "logp": -18.820755
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4264,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.00000178322239,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.8788851e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.450743
+          },
+          {
+            "token": "**",
+            "logp": -15.968962
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.6875565e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -19.069136
+          },
+          {
+            "token": " Tern",
+            "logp": -19.32939
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4265,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000025704536035,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 3.7644058e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.657965
+          },
+          {
+            "token": "**",
+            "logp": -18.311247
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.3764948e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.66585
+          },
+          {
+            "token": "tern",
+            "logp": -19.12763
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4266,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.999998443761186,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.3825636e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.88436
+          },
+          {
+            "token": "G",
+            "logp": -17.523989
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.7008355e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.670902
+          },
+          {
+            "token": "arn",
+            "logp": -19.943245
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4267,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000005627518083,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -6.686896e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.727822
+          },
+          {
+            "token": "G",
+            "logp": -15.6711645
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.7941929e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -16.92952
+          },
+          {
+            "token": " Tern",
+            "logp": -19.632591
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4268,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.00000052526607,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 9.983778e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.551616
+          },
+          {
+            "token": "**",
+            "logp": -17.163902
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 5.2154064e-08,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.886654
+          },
+          {
+            "token": " Tern",
+            "logp": -20.07686
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4269,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.999998881889625,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.643334e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.714256
+          },
+          {
+            "token": "**",
+            "logp": -17.472574
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.407112e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.680586
+          },
+          {
+            "token": " Tern",
+            "logp": -20.065733
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4270,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000004479662503,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.5555491e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.945218
+          },
+          {
+            "token": "G",
+            "logp": -15.56452
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -1.6596168e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.308641
+          },
+          {
+            "token": " Tern",
+            "logp": -19.074549
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4271,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.000002189076096,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.8144568e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.604801
+          },
+          {
+            "token": "Sk",
+            "logp": -14.827161
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.5636906e-06,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -18.935314
+          },
+          {
+            "token": "erns",
+            "logp": -19.480112
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4272,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000013699764234,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 3.4179538e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.624739
+          },
+          {
+            "token": "G",
+            "logp": -15.624739
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -6.7800283e-07,
+        "alternatives": [
+          {
+            "token": " Tern",
+            "logp": -19.155153
+          },
+          {
+            "token": "erns",
+            "logp": -19.272205
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4273,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000027157403377,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 3.5725534e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.419851
+          },
+          {
+            "token": "TERN",
+            "logp": -15.932034
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.8589199e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.096249
+          },
+          {
+            "token": "tern",
+            "logp": -20.069666
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4274,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999986160555977,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -2.8908253e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.286386
+          },
+          {
+            "token": "Sw",
+            "logp": -17.050493
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.2293458e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.508152
+          },
+          {
+            "token": " Tern",
+            "logp": -19.540447
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4275,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000009802174754,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.1960586e-06,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -14.403002
+          },
+          {
+            "token": "TERN",
+            "logp": -14.627358
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -2.3562461e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.157085
+          },
+          {
+            "token": " Tern",
+            "logp": -20.133997
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4276,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000001986045597,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 3.3294782e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.040117
+          },
+          {
+            "token": "G",
+            "logp": -17.210077
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 6.426126e-08,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.287054
+          },
+          {
+            "token": " Tern",
+            "logp": -17.349493
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4277,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999957135969616,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -7.774681e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -12.159346
+          },
+          {
+            "token": "G",
+            "logp": -16.300877
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -7.9814345e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.855474
+          },
+          {
+            "token": " Tern",
+            "logp": -19.277353
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4278,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999999284045525,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.8237624e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.490955
+          },
+          {
+            "token": "G",
+            "logp": -15.110703
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -1.9669533e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.925177
+          },
+          {
+            "token": " Tern",
+            "logp": -18.071585
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4279,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000006044285326,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -8.624047e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.315902
+          },
+          {
+            "token": "**",
+            "logp": -17.53262
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.0712614e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.025927
+          },
+          {
+            "token": "arn",
+            "logp": -19.75959
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4280,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000009350482872,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.3550743e-06,
+        "alternatives": [
+          {
+            "token": "Sk",
+            "logp": -15.421252
+          },
+          {
+            "token": "TERN",
+            "logp": -15.588973
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 5.150214e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.655237
+          },
+          {
+            "token": " Tern",
+            "logp": -19.847952
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4281,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000004780014393,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -7.4878335e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.995676
+          },
+          {
+            "token": "**",
+            "logp": -16.92252
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.704786e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.560818
+          },
+          {
+            "token": " Tern",
+            "logp": -18.465044
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4282,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000011255039485,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -9.4342977e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.223708
+          },
+          {
+            "token": "G",
+            "logp": -15.595529
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.1944364e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.867525
+          },
+          {
+            "token": "arn",
+            "logp": -19.862806
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4283,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000004908071054,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.3168901e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -13.979438
+          },
+          {
+            "token": "**",
+            "logp": -17.317148
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -3.3527613e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.98574
+          },
+          {
+            "token": " Tern",
+            "logp": -19.597864
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4284,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000026375090283,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 3.0715019e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.194071
+          },
+          {
+            "token": "G",
+            "logp": -16.94445
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.2035092e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.126337
+          },
+          {
+            "token": " Tern",
+            "logp": -19.433023
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4285,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999995944090823,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -2.19699e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -12.843465
+          },
+          {
+            "token": "G",
+            "logp": -15.476488
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.385808e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.969017
+          },
+          {
+            "token": " Tern",
+            "logp": -19.519102
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4286,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000014118859968,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.3792887e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.054002
+          },
+          {
+            "token": "G",
+            "logp": -17.375643
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.4444813e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.256155
+          },
+          {
+            "token": "orn",
+            "logp": -20.762434
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4287,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999988903297656,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.3713877e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.34641
+          },
+          {
+            "token": "**",
+            "logp": -17.938383
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.152046e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.45092
+          },
+          {
+            "token": " Tern",
+            "logp": -19.671417
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4288,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999996726401535,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 1.0887161e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.371365
+          },
+          {
+            "token": "G",
+            "logp": -17.592716
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -1.7434359e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.90757
+          },
+          {
+            "token": " Tern",
+            "logp": -18.7719
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4289,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000002849847556,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 7.338822e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.504411
+          },
+          {
+            "token": "**",
+            "logp": -16.991385
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -1.6391277e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.100622
+          },
+          {
+            "token": " Tern",
+            "logp": -18.95874
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4290,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000018222507103,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.6507769e-06,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -15.979103
+          },
+          {
+            "token": "TERN",
+            "logp": -16.66928
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 9.937212e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.612926
+          },
+          {
+            "token": " Tern",
+            "logp": -19.808084
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4291,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999997057021118,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.3527613e-08,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.073162
+          },
+          {
+            "token": "G",
+            "logp": -17.375679
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -5.5506825e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.354578
+          },
+          {
+            "token": " Tern",
+            "logp": -19.604525
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4292,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000017489088793,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.5320332e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.862198
+          },
+          {
+            "token": "G",
+            "logp": -17.420185
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 9.657815e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.885994
+          },
+          {
+            "token": " Tern",
+            "logp": -19.501877
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4293,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000031436842913,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 3.3350661e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.771449
+          },
+          {
+            "token": "**",
+            "logp": -16.964336
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.9522926e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.406982
+          },
+          {
+            "token": "arn",
+            "logp": -19.980764
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4294,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.9999984987091269,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -1.3392419e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.772301
+          },
+          {
+            "token": "G",
+            "logp": -16.568995
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -1.6633421e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.327772
+          },
+          {
+            "token": " Tern",
+            "logp": -19.98889
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4295,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.999998538523098,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.1460077e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.94814
+          },
+          {
+            "token": "tern",
+            "logp": -18.509468
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 2.2305176e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.061172
+          },
+          {
+            "token": " Tern",
+            "logp": -19.68342
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4296,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.000000527128704,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 3.3527613e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -14.247206
+          },
+          {
+            "token": "G",
+            "logp": -16.458265
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 7.18981e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -17.768463
+          },
+          {
+            "token": " Tern",
+            "logp": -20.075354
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4297,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 0.999999999068675,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": -3.6507845e-07,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -16.225365
+          },
+          {
+            "token": "G",
+            "logp": -17.167564
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 3.632158e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -19.544466
+          },
+          {
+            "token": " Tern",
+            "logp": -19.709505
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4298,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000008509963472,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.4377368e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.287818
+          },
+          {
+            "token": "tern",
+            "logp": -17.321354
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": -7.3574483e-07,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.490433
+          },
+          {
+            "token": " Tern",
+            "logp": -19.696178
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 4299,
+    "seed": 1,
+    "final_label": "Tern",
+    "confidence_score": 1.0000019599702707,
+    "logprobs": [
+      {
+        "token": "T",
+        "logp": 2.0377338e-06,
+        "alternatives": [
+          {
+            "token": "TERN",
+            "logp": -15.578105
+          },
+          {
+            "token": "G",
+            "logp": -17.776667
+          }
+        ]
+      },
+      {
+        "token": "ern",
+        "logp": 1.8822029e-06,
+        "alternatives": [
+          {
+            "token": "erns",
+            "logp": -18.664108
+          },
+          {
+            "token": " Tern",
+            "logp": -20.345076
+          }
+        ]
+      }
+    ]
+  }
+]

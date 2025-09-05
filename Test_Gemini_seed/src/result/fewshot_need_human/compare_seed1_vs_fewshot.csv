@@ -1,0 +1,126 @@
+image_id,seed1_label,need_human,final_label,changed,changed_to
+109,Grackle,True,Ani,True,Grackle → Ani
+110,Ani,True,Ani,False,
+137,Auklet,True,Auklet,False,
+172,Fulmar,True,Auklet,True,Fulmar → Auklet
+216,Auklet,True,Auklet,False,
+218,Puffin,True,Auklet,True,Puffin → Auklet
+235,Thrasher,True,Blackbird,True,Thrasher → Blackbird
+249,Blackbird,True,Blackbird,False,
+301,Cowbird,True,Blackbird,True,Cowbird → Blackbird
+305,Grackle,True,Blackbird,True,Grackle → Blackbird
+323,Sparrow,True,Blackbird,True,Sparrow → Blackbird
+330,Yellowthroat,True,Blackbird,True,Yellowthroat → Blackbird
+340,Meadowlark,True,Blackbird,True,Meadowlark → Blackbird
+346,Oriole,True,Blackbird,True,Oriole → Blackbird
+348,Oriole,True,Blackbird,True,Oriole → Blackbird
+349,Yellowthroat,True,Blackbird,True,Yellowthroat → Blackbird
+353,Meadowlark,True,Blackbird,True,Meadowlark → Blackbird
+356,Oriole,True,Blackbird,True,Oriole → Blackbird
+425,Redstart,True,Bunting,True,Redstart → Bunting
+427,Grosbeak,True,Bunting,True,Grosbeak → Bunting
+433,Tanager,True,Jay,True,Tanager → Jay
+444,Bunting,True,Bunting,False,
+450,Tanager,True,Tanager,False,
+468,Bunting,True,Bunting,False,
+520,Vireo,True,Ani,True,Vireo → Ani
+524,Finch,True,Finch,False,
+526,Vireo,True,Ani,True,Vireo → Ani
+528,Barbet,True,Finch,True,Barbet → Finch
+531,Thrasher,True,Thrasher,False,
+537,Woodpecker,True,Ani,True,Woodpecker → Ani
+577,Warbler,True,Chat,True,Warbler → Chat
+597,Warbler,True,Flycatcher,True,Warbler → Flycatcher
+703,Cormorant,True,Auklet,True,Cormorant → Auklet
+755,Grackle,True,Blackbird,True,Grackle → Blackbird
+766,Blackbird,True,Ani,True,Blackbird → Ani
+767,Cowbird,True,Blackbird,True,Cowbird → Blackbird
+772,Grackle,True,Blackbird,True,Grackle → Blackbird
+782,Blackbird,True,Blackbird,False,
+789,Grackle,True,Blackbird,True,Grackle → Blackbird
+797,Blackbird,True,Blackbird,False,
+808,Blackbird,True,Blackbird,False,
+975,Warbler,True,Chat,True,Warbler → Chat
+988,Wagtail,True,Mockingbird,True,Wagtail → Mockingbird
+1009,Finch,True,Finch,False,
+1019,Finch,True,Sparrow,True,Finch → Sparrow
+1072,Flicker,True,Flicker,False,
+1095,Flycatcher,True,Pewee,True,Flycatcher → Pewee
+1203,Kingbird,True,Kingbird,False,
+1223,Sayornis,True,Kingbird,True,Sayornis → Kingbird
+1229,Kingbird,True,Kingbird,False,
+1243,Redstart,True,Flycatcher,True,Redstart → Flycatcher
+1245,Flycatcher,True,Redstart,True,Flycatcher → Redstart
+1252,Flycatcher,True,Flycatcher,False,
+1273,Vireo,True,Vireo,False,
+1278,Vireo,True,Vireo,False,
+1594,Bunting,True,Bunting,False,
+1607,Bunting,True,Bunting,False,
+1609,Cowbird,True,Cowbird,False,
+1655,Grosbeak,True,Finch,True,Grosbeak → Finch
+1658,Grosbeak,True,Finch,True,Grosbeak → Finch
+1716,Guillemot,True,Auklet,True,Guillemot → Auklet
+1976,Gull,True,Gull,False,
+2116,Swallow,True,Frigatebird,True,Swallow → Frigatebird
+2240,Kingfisher,True,Ani,True,Kingfisher → Ani
+2281,Kingbird,True,Kingbird,False,
+2286,Flycatcher,True,Kingbird,True,Flycatcher → Kingbird
+2291,Flycatcher,True,Kingbird,True,Flycatcher → Kingbird
+2295,Flycatcher,True,Kingbird,True,Flycatcher → Kingbird
+2302,Flycatcher,True,Kingbird,True,Flycatcher → Kingbird
+2945,Thrush,True,Waterthrush,True,Thrush → Waterthrush
+2957,Warbler,True,Warbler,False,
+3071,Flycatcher,True,Sayornis,True,Flycatcher → Sayornis
+3073,Flycatcher,True,Kingbird,True,Flycatcher → Kingbird
+3140,Nighthawk,True,Will,True,Nighthawk → Will
+3186,Raven,True,Raven,False,
+3372,Sparrow,True,Sparrow,False,
+3379,Lark,True,Sparrow,True,Lark → Sparrow
+3455,Junco,True,Sparrow,True,Junco → Sparrow
+3497,Sparrow,True,Sparrow,False,
+3545,Finch,True,Sparrow,True,Finch → Sparrow
+3580,Sparrow,True,Towhee,True,Sparrow → Towhee
+3636,Bunting,True,Sparrow,True,Bunting → Sparrow
+3691,Sparrow,True,Sparrow,False,
+3755,Bunting,True,Sparrow,True,Bunting → Sparrow
+3797,Sparrow,True,Sparrow,False,
+3822,Blackbird,True,Blackbird,False,
+3834,Yellowthroat,True,Blackbird,True,Yellowthroat → Blackbird
+3964,Sparrow,True,Sparrow,False,
+3969,Sparrow,True,Sparrow,False,
+4350,Tern,True,Sparrow,True,Tern → Sparrow
+4408,Finch,True,Sparrow,True,Finch → Sparrow
+4418,Finch,True,Finch,False,
+4428,Towhee,True,Sparrow,True,Towhee → Sparrow
+4429,Sparrow,True,Sparrow,False,
+4634,Warbler,True,Warbler,False,
+4680,Vireo,True,Vireo,False,
+4697,Warbler,True,Warbler,False,
+4698,Vireo,True,Vireo,False,
+4699,Vireo,True,Vireo,False,
+4700,Warbler,True,Warbler,False,
+4821,Vireo,True,Vireo,False,
+4943,Vireo,True,Warbler,True,Vireo → Warbler
+4982,Yellowthroat,True,Yellowthroat,False,
+4984,Yellowthroat,True,Warbler,True,Yellowthroat → Warbler
+4989,Warbler,True,Yellowthroat,True,Warbler → Yellowthroat
+4990,Warbler,True,Warbler,False,
+4991,Warbler,True,Yellowthroat,True,Warbler → Yellowthroat
+4999,Warbler,True,Warbler,False,
+5030,Yellowthroat,True,Yellowthroat,False,
+5195,Flycatcher,True,Warbler,True,Flycatcher → Warbler
+5224,Warbler,True,Vireo,True,Warbler → Vireo
+5241,Vireo,True,Warbler,True,Vireo → Warbler
+5328,Ovenbird,True,Wren,True,Ovenbird → Wren
+5338,Vireo,True,Vireo,False,
+5356,Warbler,True,Warbler,False,
+5415,Ovenbird,True,Warbler,True,Ovenbird → Warbler
+5457,Ovenbird,True,Waterthrush,True,Ovenbird → Waterthrush
+5465,Waterthrush,True,Waterthrush,False,
+5468,Waterthrush,True,Waterthrush,False,
+5469,Waterthrush,True,Waterthrush,False,
+5482,Waterthrush,True,Waterthrush,False,
+5512,Waterthrush,True,Waterthrush,False,
+5792,Wren,True,Wren,False,
+5802,Woodpecker,True,Woodpecker,False,
+5805,Thrasher,True,Wren,True,Thrasher → Wren

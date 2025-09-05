@@ -1,0 +1,6 @@
+Run started at: 2025-08-15 18:32:12
+💾 Đã lưu mảng nhãn seed1 cập nhật: result/fewshot_need_human/weak_labels_seed1_updated.npy
+Accuracy (with Unknown): 0.8555 (5128/5994)
+Accuracy (without Unknown): 0.8580 (5128/5977)
+Saved 866 error images to result/error_each_seed/Seed1_error_images.csv
+Saved: result/fewshot_need_human/Visualize/Seed1_confusion_matrix.png

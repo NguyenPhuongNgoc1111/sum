@@ -1,0 +1,23 @@
+Run started at: 2025-09-02 18:27:47
+Run started at: 2025-09-02 18:28:08
+Run started at: 2025-09-02 18:29:40
+Run started at: 2025-09-02 18:35:12
+Shape predicted: 5994
+Shape true: 5994
+
+=========================== SEED 1 70 imgs labeled ===================================
+
+Accuracy (with Unknown): 0.0000 (0/5994)
+Accuracy (without Unknown): 0.0000 (0/0)
+Number of completely misclassified labels (Unknown): 5994 (100.00%)
+Saved: result/Visualize/S42_confusion_matrix.png
+Run started at: 2025-09-02 18:39:43
+Shape predicted: 5994
+Shape true: 5994
+
+=========================== SEED 1 70 imgs labeled ===================================
+
+Accuracy (with Unknown): 0.8527 (5111/5994)
+Accuracy (without Unknown): 0.8554 (5111/5975)
+Number of completely misclassified labels (Unknown): 19 (0.32%)
+Saved: result/Visualize/S42_confusion_matrix.png

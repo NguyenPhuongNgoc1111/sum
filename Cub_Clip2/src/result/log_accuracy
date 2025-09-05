@@ -1,0 +1,64 @@
+Run started at: 2025-09-03 18:07:48
+
+Number of Unknown predictions: 0 (0.00%)
+
+=========================== Full Label ===================================
+Accuracy (including Unknown): 0.5088 (3050/5994)
+Accuracy (excluding Unknown): 0.5088 (3050/5994)
+Saved: result/Visualize/confusion_matrix_full.png
+Run started at: 2025-09-03 18:09:05
+
+=========================== Weak Label ===================================
+
+Accuracy (with Unknown): 0.8367 (5015/5994)
+Accuracy (without Unknown): 0.8367 (5015/5994)
+Number of completely misclassified labels (Unknown): 0 (0.00%)
+Saved: result/Visualize/confusion_matrix_weak.png
+Run started at: 2025-09-03 18:31:35
+
+Number of Unknown predictions: 0 (0.00%)
+
+=========================== Full Label ===================================
+Accuracy (including Unknown): 0.5088 (3050/5994)
+Accuracy (excluding Unknown): 0.5088 (3050/5994)
+Saved: result/Visualize/confusion_matrix_full.png
+Run started at: 2025-09-03 18:33:00
+
+=========================== Weak Label ===================================
+
+Accuracy (with Unknown): 0.8367 (5015/5994)
+Accuracy (without Unknown): 0.8367 (5015/5994)
+Number of completely misclassified labels (Unknown): 0 (0.00%)
+Saved: result/Visualize/confusion_matrix_weak.png
+Run started at: 2025-09-03 18:53:20
+Run started at: 2025-09-03 18:53:30
+
+=========================== Weak Label ===================================
+
+Accuracy (with Unknown): 0.8367 (5015/5994)
+Accuracy (without Unknown): 0.8367 (5015/5994)
+Number of completely misclassified labels (Unknown): 0 (0.00%)
+Saved: result/Visualize/confusion_matrix_weak.png
+
+Number of Unknown predictions: 0 (0.00%)
+
+=========================== Full Label ===================================
+Accuracy (including Unknown): 0.5088 (3050/5994)
+Accuracy (excluding Unknown): 0.5088 (3050/5994)
+Saved: result/Visualize/confusion_matrix_full.png
+Run started at: 2025-09-03 19:11:14
+Run started at: 2025-09-03 19:11:40
+
+Number of Unknown predictions: 0 (0.00%)
+
+=========================== Full Label ===================================
+Accuracy (including Unknown): 0.5592 (3352/5994)
+Accuracy (excluding Unknown): 0.5592 (3352/5994)
+Saved: result/Visualize/confusion_matrix_full.png
+
+=========================== Weak Label ===================================
+
+Accuracy (with Unknown): 0.8565 (5134/5994)
+Accuracy (without Unknown): 0.8565 (5134/5994)
+Number of completely misclassified labels (Unknown): 0 (0.00%)
+Saved: result/Visualize/confusion_matrix_weak.png

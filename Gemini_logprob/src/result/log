@@ -1,0 +1,77 @@
+Run started at: 2025-09-02 14:23:40
+Run started at: 2025-09-02 14:24:34
+
+=== Processing all batches for seed 1 ===
+Seed 1 batch 1/60 (images from 0 to 99)
+Seed 1 batch 2/60 (images from 100 to 199)
+Seed 1 batch 3/60 (images from 200 to 299)
+Seed 1 batch 4/60 (images from 300 to 399)
+Seed 1 batch 5/60 (images from 400 to 499)
+Seed 1 batch 6/60 (images from 500 to 599)
+Seed 1 batch 7/60 (images from 600 to 699)
+Seed 1 batch 8/60 (images from 700 to 799)
+Seed 1 batch 9/60 (images from 800 to 899)
+Seed 1 batch 10/60 (images from 900 to 999)
+Seed 1 batch 11/60 (images from 1000 to 1099)
+Seed 1 batch 12/60 (images from 1100 to 1199)
+Seed 1 batch 13/60 (images from 1200 to 1299)
+Seed 1 batch 14/60 (images from 1300 to 1399)
+Seed 1 batch 15/60 (images from 1400 to 1499)
+Seed 1 batch 16/60 (images from 1500 to 1599)
+Seed 1 batch 17/60 (images from 1600 to 1699)
+Seed 1 batch 18/60 (images from 1700 to 1799)
+Seed 1 batch 19/60 (images from 1800 to 1899)
+Seed 1 batch 20/60 (images from 1900 to 1999)
+Seed 1 batch 21/60 (images from 2000 to 2099)
+Seed 1 batch 22/60 (images from 2100 to 2199)
+Seed 1 batch 23/60 (images from 2200 to 2299)
+Seed 1 batch 24/60 (images from 2300 to 2399)
+Seed 1 batch 25/60 (images from 2400 to 2499)
+Seed 1 batch 26/60 (images from 2500 to 2599)
+Seed 1 batch 27/60 (images from 2600 to 2699)
+Seed 1 batch 28/60 (images from 2700 to 2799)
+Seed 1 batch 29/60 (images from 2800 to 2899)
+Seed 1 batch 30/60 (images from 2900 to 2999)
+[Seed 1] Image 2935 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 31/60 (images from 3000 to 3099)
+Seed 1 batch 32/60 (images from 3100 to 3199)
+Seed 1 batch 33/60 (images from 3200 to 3299)
+Seed 1 batch 34/60 (images from 3300 to 3399)
+Seed 1 batch 35/60 (images from 3400 to 3499)
+Seed 1 batch 36/60 (images from 3500 to 3599)
+Seed 1 batch 37/60 (images from 3600 to 3699)
+Seed 1 batch 38/60 (images from 3700 to 3799)
+Seed 1 batch 39/60 (images from 3800 to 3899)
+Seed 1 batch 40/60 (images from 3900 to 3999)
+Seed 1 batch 41/60 (images from 4000 to 4099)
+Seed 1 batch 42/60 (images from 4100 to 4199)
+Seed 1 batch 43/60 (images from 4200 to 4299)
+Seed 1 batch 44/60 (images from 4300 to 4399)
+Seed 1 batch 45/60 (images from 4400 to 4499)
+Seed 1 batch 46/60 (images from 4500 to 4599)
+Seed 1 batch 47/60 (images from 4600 to 4699)
+Seed 1 batch 48/60 (images from 4700 to 4799)
+Seed 1 batch 49/60 (images from 4800 to 4899)
+Seed 1 batch 50/60 (images from 4900 to 4999)
+Seed 1 batch 51/60 (images from 5000 to 5099)
+Seed 1 batch 52/60 (images from 5100 to 5199)
+Seed 1 batch 53/60 (images from 5200 to 5299)
+Seed 1 batch 54/60 (images from 5300 to 5399)
+Seed 1 batch 55/60 (images from 5400 to 5499)
+Seed 1 batch 56/60 (images from 5500 to 5599)
+Seed 1 batch 57/60 (images from 5600 to 5699)
+Seed 1 batch 58/60 (images from 5700 to 5799)
+Seed 1 batch 59/60 (images from 5800 to 5899)
+Seed 1 batch 60/60 (images from 5900 to 5993)
+[Seed 1] Image 5987 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+Merging all batch files for final output...
+[Seed 1] Found 60 batch files
+[Seed 1] Saved merged .npy file → result/weak_labels_seed1.npy
+
+[Seed 1] Confidence nums ≥ 0.9: 5736
+[Seed 1] Confidence nums < 0.9: 258
+[Seed 1] Undefined logprob nums: 0
+[Seed 1] Predicted labels nums: 5994/5994
+
+Done

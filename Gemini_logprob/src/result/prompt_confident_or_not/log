@@ -1,0 +1,300 @@
+Run started at: 2025-09-03 20:49:48
+
+=== Processing all batches for seed 1 ===
+Seed 1 batch 1/60 (images 0 to 99)
+[Seed 1] Image 3 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 5 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 11 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 21 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 32 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 35 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 35 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 35 - Attempt 3 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 2/60 (images 100 to 199)
+Seed 1 batch 3/60 (images 200 to 299)
+[Seed 1] Image 232 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 235 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 297 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 4/60 (images 300 to 399)
+Seed 1 batch 5/60 (images 400 to 499)
+[Seed 1] Image 431 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 431 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 436 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 6/60 (images 500 to 599)
+[Seed 1] Image 518 - Attempt 1 error: 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL'}}
+[Seed 1] Image 534 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 7/60 (images 600 to 699)
+Seed 1 batch 8/60 (images 700 to 799)
+Seed 1 batch 9/60 (images 800 to 899)
+Seed 1 batch 10/60 (images 900 to 999)
+Seed 1 batch 11/60 (images 1000 to 1099)
+[Seed 1] Image 1051 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 1060 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 12/60 (images 1100 to 1199)
+[Seed 1] Image 1190 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 13/60 (images 1200 to 1299)
+Seed 1 batch 14/60 (images 1300 to 1399)
+[Seed 1] Image 1338 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 1350 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 15/60 (images 1400 to 1499)
+[Seed 1] Image 1494 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 16/60 (images 1500 to 1599)
+[Seed 1] Image 1503 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 17/60 (images 1600 to 1699)
+[Seed 1] Image 1695 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 18/60 (images 1700 to 1799)
+[Seed 1] Image 1722 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 1722 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 19/60 (images 1800 to 1899)
+Seed 1 batch 20/60 (images 1900 to 1999)
+[Seed 1] Image 1908 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 1909 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 21/60 (images 2000 to 2099)
+Seed 1 batch 22/60 (images 2100 to 2199)
+[Seed 1] Image 2110 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2114 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2117 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2119 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2119 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 23/60 (images 2200 to 2299)
+Seed 1 batch 24/60 (images 2300 to 2399)
+[Seed 1] Image 2315 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2322 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2328 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 25/60 (images 2400 to 2499)
+Seed 1 batch 26/60 (images 2500 to 2599)
+[Seed 1] Image 2529 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2535 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2535 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2575 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2575 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 27/60 (images 2600 to 2699)
+Seed 1 batch 28/60 (images 2700 to 2799)
+[Seed 1] Image 2712 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2728 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2733 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2739 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2739 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 29/60 (images 2800 to 2899)
+Seed 1 batch 30/60 (images 2900 to 2999)
+[Seed 1] Image 2933 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2938 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2940 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2941 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 2943 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 31/60 (images 3000 to 3099)
+Seed 1 batch 32/60 (images 3100 to 3199)
+[Seed 1] Image 3172 - Attempt 1 error: 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL'}}
+Seed 1 batch 33/60 (images 3200 to 3299)
+[Seed 1] Image 3249 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 3251 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 3251 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 1] Image 3251 - Attempt 3 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 34/60 (images 3300 to 3399)
+Seed 1 batch 35/60 (images 3400 to 3499)
+Seed 1 batch 36/60 (images 3500 to 3599)
+Seed 1 batch 37/60 (images 3600 to 3699)
+Seed 1 batch 38/60 (images 3700 to 3799)
+Seed 1 batch 39/60 (images 3800 to 3899)
+Seed 1 batch 40/60 (images 3900 to 3999)
+Seed 1 batch 41/60 (images 4000 to 4099)
+Seed 1 batch 42/60 (images 4100 to 4199)
+Seed 1 batch 43/60 (images 4200 to 4299)
+Seed 1 batch 44/60 (images 4300 to 4399)
+Seed 1 batch 45/60 (images 4400 to 4499)
+Seed 1 batch 46/60 (images 4500 to 4599)
+Seed 1 batch 47/60 (images 4600 to 4699)
+Seed 1 batch 48/60 (images 4700 to 4799)
+Seed 1 batch 49/60 (images 4800 to 4899)
+Seed 1 batch 50/60 (images 4900 to 4999)
+Seed 1 batch 51/60 (images 5000 to 5099)
+[Seed 1] Image 5010 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 52/60 (images 5100 to 5199)
+Seed 1 batch 53/60 (images 5200 to 5299)
+[Seed 1] Image 5207 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The service is currently unavailable.', 'status': 'UNAVAILABLE'}}
+Seed 1 batch 54/60 (images 5300 to 5399)
+Seed 1 batch 55/60 (images 5400 to 5499)
+Seed 1 batch 56/60 (images 5500 to 5599)
+Seed 1 batch 57/60 (images 5600 to 5699)
+Seed 1 batch 58/60 (images 5700 to 5799)
+Seed 1 batch 59/60 (images 5800 to 5899)
+Seed 1 batch 60/60 (images 5900 to 5993)
+
+[Seed 1] Confident count: 5414
+[Seed 1] Not Confident count: 580
+[Seed 1] Total processed: 5994/5994
+
+=== Processing all batches for seed 11 ===
+Seed 11 batch 1/60 (images 0 to 99)
+Seed 11 batch 2/60 (images 100 to 199)
+Seed 11 batch 3/60 (images 200 to 299)
+Seed 11 batch 4/60 (images 300 to 399)
+Seed 11 batch 5/60 (images 400 to 499)
+[Seed 11] Image 417 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 447 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 447 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 448 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 449 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 6/60 (images 500 to 599)
+[Seed 11] Image 591 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 7/60 (images 600 to 699)
+[Seed 11] Image 614 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 697 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 8/60 (images 700 to 799)
+[Seed 11] Image 717 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 717 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 9/60 (images 800 to 899)
+[Seed 11] Image 823 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 10/60 (images 900 to 999)
+Seed 11 batch 11/60 (images 1000 to 1099)
+Seed 11 batch 12/60 (images 1100 to 1199)
+Seed 11 batch 13/60 (images 1200 to 1299)
+[Seed 11] Image 1205 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 14/60 (images 1300 to 1399)
+[Seed 11] Image 1317 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 1326 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 1342 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 15/60 (images 1400 to 1499)
+[Seed 11] Image 1413 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 16/60 (images 1500 to 1599)
+[Seed 11] Image 1537 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 1555 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 1575 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 17/60 (images 1600 to 1699)
+Seed 11 batch 18/60 (images 1700 to 1799)
+Seed 11 batch 19/60 (images 1800 to 1899)
+[Seed 11] Image 1824 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 20/60 (images 1900 to 1999)
+[Seed 11] Image 1948 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 21/60 (images 2000 to 2099)
+Seed 11 batch 22/60 (images 2100 to 2199)
+[Seed 11] Image 2175 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 23/60 (images 2200 to 2299)
+[Seed 11] Image 2241 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 2283 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 24/60 (images 2300 to 2399)
+[Seed 11] Image 2306 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 25/60 (images 2400 to 2499)
+Seed 11 batch 26/60 (images 2500 to 2599)
+[Seed 11] Image 2557 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 2566 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 2573 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 27/60 (images 2600 to 2699)
+[Seed 11] Image 2641 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 11] Image 2641 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 28/60 (images 2700 to 2799)
+Seed 11 batch 29/60 (images 2800 to 2899)
+[Seed 11] Image 2800 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 11 batch 30/60 (images 2900 to 2999)
+Seed 11 batch 31/60 (images 3000 to 3099)
+Seed 11 batch 32/60 (images 3100 to 3199)
+Seed 11 batch 33/60 (images 3200 to 3299)
+Seed 11 batch 34/60 (images 3300 to 3399)
+Seed 11 batch 35/60 (images 3400 to 3499)
+Seed 11 batch 36/60 (images 3500 to 3599)
+Seed 11 batch 37/60 (images 3600 to 3699)
+Seed 11 batch 38/60 (images 3700 to 3799)
+Seed 11 batch 39/60 (images 3800 to 3899)
+Seed 11 batch 40/60 (images 3900 to 3999)
+Seed 11 batch 41/60 (images 4000 to 4099)
+Seed 11 batch 42/60 (images 4100 to 4199)
+Seed 11 batch 43/60 (images 4200 to 4299)
+Seed 11 batch 44/60 (images 4300 to 4399)
+Seed 11 batch 45/60 (images 4400 to 4499)
+Seed 11 batch 46/60 (images 4500 to 4599)
+Seed 11 batch 47/60 (images 4600 to 4699)
+Seed 11 batch 48/60 (images 4700 to 4799)
+Seed 11 batch 49/60 (images 4800 to 4899)
+Seed 11 batch 50/60 (images 4900 to 4999)
+Seed 11 batch 51/60 (images 5000 to 5099)
+Seed 11 batch 52/60 (images 5100 to 5199)
+Seed 11 batch 53/60 (images 5200 to 5299)
+Seed 11 batch 54/60 (images 5300 to 5399)
+Seed 11 batch 55/60 (images 5400 to 5499)
+Seed 11 batch 56/60 (images 5500 to 5599)
+Seed 11 batch 57/60 (images 5600 to 5699)
+Seed 11 batch 58/60 (images 5700 to 5799)
+Seed 11 batch 59/60 (images 5800 to 5899)
+Seed 11 batch 60/60 (images 5900 to 5993)
+
+[Seed 11] Confident count: 5453
+[Seed 11] Not Confident count: 541
+[Seed 11] Total processed: 5994/5994
+
+=== Processing all batches for seed 42 ===
+Seed 42 batch 1/60 (images 0 to 99)
+Seed 42 batch 2/60 (images 100 to 199)
+Seed 42 batch 3/60 (images 200 to 299)
+Seed 42 batch 4/60 (images 300 to 399)
+Seed 42 batch 5/60 (images 400 to 499)
+Seed 42 batch 6/60 (images 500 to 599)
+Seed 42 batch 7/60 (images 600 to 699)
+Seed 42 batch 8/60 (images 700 to 799)
+Seed 42 batch 9/60 (images 800 to 899)
+Seed 42 batch 10/60 (images 900 to 999)
+Seed 42 batch 11/60 (images 1000 to 1099)
+Seed 42 batch 12/60 (images 1100 to 1199)
+Seed 42 batch 13/60 (images 1200 to 1299)
+Seed 42 batch 14/60 (images 1300 to 1399)
+Seed 42 batch 15/60 (images 1400 to 1499)
+Seed 42 batch 16/60 (images 1500 to 1599)
+Seed 42 batch 17/60 (images 1600 to 1699)
+Seed 42 batch 18/60 (images 1700 to 1799)
+Seed 42 batch 19/60 (images 1800 to 1899)
+Seed 42 batch 20/60 (images 1900 to 1999)
+Seed 42 batch 21/60 (images 2000 to 2099)
+Seed 42 batch 22/60 (images 2100 to 2199)
+Seed 42 batch 23/60 (images 2200 to 2299)
+Seed 42 batch 24/60 (images 2300 to 2399)
+Seed 42 batch 25/60 (images 2400 to 2499)
+Seed 42 batch 26/60 (images 2500 to 2599)
+Seed 42 batch 27/60 (images 2600 to 2699)
+Seed 42 batch 28/60 (images 2700 to 2799)
+Seed 42 batch 29/60 (images 2800 to 2899)
+Seed 42 batch 30/60 (images 2900 to 2999)
+Seed 42 batch 31/60 (images 3000 to 3099)
+Seed 42 batch 32/60 (images 3100 to 3199)
+Seed 42 batch 33/60 (images 3200 to 3299)
+Seed 42 batch 34/60 (images 3300 to 3399)
+Seed 42 batch 35/60 (images 3400 to 3499)
+Seed 42 batch 36/60 (images 3500 to 3599)
+Seed 42 batch 37/60 (images 3600 to 3699)
+Seed 42 batch 38/60 (images 3700 to 3799)
+Seed 42 batch 39/60 (images 3800 to 3899)
+Seed 42 batch 40/60 (images 3900 to 3999)
+Seed 42 batch 41/60 (images 4000 to 4099)
+Seed 42 batch 42/60 (images 4100 to 4199)
+Seed 42 batch 43/60 (images 4200 to 4299)
+Seed 42 batch 44/60 (images 4300 to 4399)
+Seed 42 batch 45/60 (images 4400 to 4499)
+Seed 42 batch 46/60 (images 4500 to 4599)
+[Seed 42] Image 4577 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 42 batch 47/60 (images 4600 to 4699)
+[Seed 42] Image 4626 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 42 batch 48/60 (images 4700 to 4799)
+[Seed 42] Image 4789 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 42] Image 4789 - Attempt 2 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 42] Image 4791 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 42 batch 49/60 (images 4800 to 4899)
+Seed 42 batch 50/60 (images 4900 to 4999)
+Seed 42 batch 51/60 (images 5000 to 5099)
+[Seed 42] Image 5038 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 42 batch 52/60 (images 5100 to 5199)
+Seed 42 batch 53/60 (images 5200 to 5299)
+Seed 42 batch 54/60 (images 5300 to 5399)
+Seed 42 batch 55/60 (images 5400 to 5499)
+[Seed 42] Image 5490 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 42 batch 56/60 (images 5500 to 5599)
+Seed 42 batch 57/60 (images 5600 to 5699)
+Seed 42 batch 58/60 (images 5700 to 5799)
+[Seed 42] Image 5747 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+[Seed 42] Image 5794 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+Seed 42 batch 59/60 (images 5800 to 5899)
+Seed 42 batch 60/60 (images 5900 to 5993)
+[Seed 42] Image 5900 - Attempt 1 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+[Seed 42] Confident count: 5440
+[Seed 42] Not Confident count: 554
+[Seed 42] Total processed: 5994/5994
+
+Done.

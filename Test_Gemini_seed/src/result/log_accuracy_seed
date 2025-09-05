@@ -1,0 +1,103 @@
+Run started at: 2025-08-15 15:09:22
+
+--------------------------- SEED 1 ---------------------------
+
+Accuracy (with Unknown): 0.8520 (5107/5994)
+Accuracy (without Unknown): 0.8549 (5107/5974)
+Number of completely misclassified labels (Unknown): 20 (0.33%)
+
+--------------------------- SEED 2 ---------------------------
+
+Accuracy (with Unknown): 0.8517 (5105/5994)
+Accuracy (without Unknown): 0.8544 (5105/5975)
+Number of completely misclassified labels (Unknown): 19 (0.32%)
+
+--------------------------- SEED 3 ---------------------------
+
+Accuracy (with Unknown): 0.8502 (5096/5994)
+Accuracy (without Unknown): 0.8530 (5096/5974)
+Number of completely misclassified labels (Unknown): 20 (0.33%)
+
+
+======================================= Summary ==================================
+
+Run started at: 2025-08-16 16:07:11
+
+----------------------With Unknown -----------------------
+
+Seed1 Accuracy (with Unknown): 85.20%
+
+Seed2 Accuracy (with Unknown): 85.17%
+
+Seed3 Accuracy (with Unknown): 85.02%
+
+----------------------Without Unknown -----------------------
+
+Seed1 Accuracy (without Unknown): 85.49%
+
+Seed2 Accuracy (without Unknown): 85.44%
+
+Seed3 Accuracy (without Unknown): 85.30%
+
+----------------------The number of Unknown -----------------------
+
+Seed1: 20 predictions are 'Unknown'
+
+Seed2: 19 predictions are 'Unknown'
+
+Seed3: 20 predictions are 'Unknown'
+
+Total auto-labeled images : 5869, Need human: 125
+VLM confidence (all 3 seeds agree): 97.91%
+
+======================================= Summary ==================================
+
+Run started at: 2025-08-20 18:02:23
+
+======================================= Summary ==================================
+
+Run started at: 2025-08-20 18:03:40
+
+----------------------With Unknown -----------------------
+
+Seed1 Accuracy (with Unknown): 85.20%
+
+Seed2 Accuracy (with Unknown): 85.17%
+
+Seed3 Accuracy (with Unknown): 85.02%
+
+----------------------Without Unknown -----------------------
+
+Seed1 Accuracy (without Unknown): 85.49%
+
+Seed2 Accuracy (without Unknown): 85.44%
+
+Seed3 Accuracy (without Unknown): 85.30%
+
+----------------------The number of Unknown -----------------------
+
+Seed1: 20 predictions are 'Unknown'
+
+Seed2: 19 predictions are 'Unknown'
+
+Seed3: 20 predictions are 'Unknown'
+
+Total auto-labeled images : 5869, Need human: 125
+VLM confidence (all 3 seeds agree): 97.91%
+Run started at: 2025-08-22 12:53:17
+Run started at: 2025-08-22 12:54:17
+
+=========================== SEED 1 70 imgs labeled ===================================
+
+Accuracy (with Unknown): 0.8589 (5148/5994)
+Accuracy (without Unknown): 0.8591 (5148/5992)
+Number of completely misclassified labels (Unknown): 2 (0.03%)
+Saved: result/Visualize/S42_confusion_matrix.png
+Run started at: 2025-08-23 19:53:36
+
+=========================== SEED 1 70 imgs labeled ===================================
+
+Accuracy (with Unknown): 0.0577 (342/5924)
+Accuracy (without Unknown): 0.0705 (342/4848)
+Number of completely misclassified labels (Unknown): 1076 (18.16%)
+Saved: result/Visualize/S42_confusion_matrix.png

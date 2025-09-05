@@ -1,0 +1,5002 @@
+[
+  {
+    "image_id": 2000,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000017415747566,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.4007092e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -16.957838
+          },
+          {
+            "token": "hum",
+            "logp": -18.360594
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.1851232e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.155455
+          },
+          {
+            "token": "্ম",
+            "logp": -19.965237
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.5054982e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.018589
+          },
+          {
+            "token": " Bird",
+            "logp": -18.964983
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2001,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000008922074313,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -1.7173588e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -13.038576
+          },
+          {
+            "token": " Humming",
+            "logp": -17.265587
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.0454248e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.286015
+          },
+          {
+            "token": "্ম",
+            "logp": -19.495298
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.3485551e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.641047
+          },
+          {
+            "token": "ird",
+            "logp": -18.319818
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2002,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999999822660735,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.5576522e-07,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.956013
+          },
+          {
+            "token": "V",
+            "logp": -18.575464
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -1.3336539e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.153826
+          },
+          {
+            "token": "্ম",
+            "logp": -19.22143
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 9.246869e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.007318
+          },
+          {
+            "token": "ird",
+            "logp": -18.95167
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2003,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000011441304413,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.9169023e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.59921
+          },
+          {
+            "token": "hum",
+            "logp": -18.035925
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 5.800277e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.457085
+          },
+          {
+            "token": "্ম",
+            "logp": -19.973463
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 5.4901466e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.73922
+          },
+          {
+            "token": "ird",
+            "logp": -18.83429
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2004,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000000402952291,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.2016466e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.939503
+          },
+          {
+            "token": "hum",
+            "logp": -19.171547
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 4.8801303e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.159624
+          },
+          {
+            "token": "্ম",
+            "logp": -19.409687
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.9224902e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.73313
+          },
+          {
+            "token": "ird",
+            "logp": -18.824812
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2005,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000002708596867,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -1.8291175e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.594763
+          },
+          {
+            "token": " Humming",
+            "logp": -18.125555
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 4.9732625e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -19.185532
+          },
+          {
+            "token": "্ম",
+            "logp": -19.402401
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.1443702e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.240534
+          },
+          {
+            "token": "ird",
+            "logp": -19.172413
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2006,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000013069568874,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.2167882e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -19.229633
+          },
+          {
+            "token": "hum",
+            "logp": -20.102
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.5632402e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.603178
+          },
+          {
+            "token": "্ম",
+            "logp": -19.324654
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.8591603e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.320137
+          },
+          {
+            "token": "ird",
+            "logp": -19.411818
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2007,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000016399440115,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.3711473e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.401773
+          },
+          {
+            "token": "V",
+            "logp": -18.514286
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.475215e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.39935
+          },
+          {
+            "token": "্ম",
+            "logp": -19.527576
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.0734657e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.344927
+          },
+          {
+            "token": "ird",
+            "logp": -19.323105
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2008,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000001864043904,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.1404045e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -17.810526
+          },
+          {
+            "token": " Humming",
+            "logp": -18.787481
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 2.508983e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.206194
+          },
+          {
+            "token": "্ম",
+            "logp": -19.78373
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.942739e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.510777
+          },
+          {
+            "token": "ird",
+            "logp": -19.33119
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2009,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000013175118678,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.1327287e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.483278
+          },
+          {
+            "token": "hum",
+            "logp": -19.320553
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 5.0626695e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.174246
+          },
+          {
+            "token": "্ম",
+            "logp": -19.592133
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -3.2428652e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.250404
+          },
+          {
+            "token": " Bird",
+            "logp": -19.073679
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2010,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000002394122806,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.963709e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -17.756195
+          },
+          {
+            "token": "hum",
+            "logp": -19.130983
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -3.5390258e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.405014
+          },
+          {
+            "token": "ミング",
+            "logp": -19.753012
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.5725534e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.60018
+          },
+          {
+            "token": " Bird",
+            "logp": -18.829483
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2011,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999996107072124,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -3.0063093e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -15.969434
+          },
+          {
+            "token": "hum",
+            "logp": -17.509018
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -8.195639e-08,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.059273
+          },
+          {
+            "token": "্ম",
+            "logp": -19.590387
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.9203871e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.170404
+          },
+          {
+            "token": "ird",
+            "logp": -19.283085
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2012,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000013539499166,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.4564873e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.498743
+          },
+          {
+            "token": "hum",
+            "logp": -19.305008
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -3.170222e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.252579
+          },
+          {
+            "token": "্ম",
+            "logp": -19.517176
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.7755817e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.875881
+          },
+          {
+            "token": " Bird",
+            "logp": -19.029177
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2013,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000000999619716,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.3085082e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -16.930485
+          },
+          {
+            "token": "V",
+            "logp": -18.607054
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -2.766028e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.886803
+          },
+          {
+            "token": "্ম",
+            "logp": -19.41973
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.7574057e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.775179
+          },
+          {
+            "token": " Bird",
+            "logp": -18.491884
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2014,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999999576248239,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -4.2840838e-07,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.143568
+          },
+          {
+            "token": "hum",
+            "logp": -18.77877
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -1.8626451e-08,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.08181
+          },
+          {
+            "token": "্ম",
+            "logp": -19.660818
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.199093e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.321209
+          },
+          {
+            "token": " Bird",
+            "logp": -18.741657
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2015,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000013611288596,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 9.629875e-07,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -16.997332
+          },
+          {
+            "token": "hum",
+            "logp": -17.877514
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.1329539e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.982988
+          },
+          {
+            "token": "্ম",
+            "logp": -19.283106
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.9874424e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.851057
+          },
+          {
+            "token": " Bird",
+            "logp": -19.14088
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2016,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000009632984306,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.5227124e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.27605
+          },
+          {
+            "token": "V",
+            "logp": -19.188587
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -4.656613e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.60382
+          },
+          {
+            "token": "্ম",
+            "logp": -19.689682
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.8328428e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.777227
+          },
+          {
+            "token": "ird",
+            "logp": -19.400265
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2017,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000019334663315,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.6159763e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.435587
+          },
+          {
+            "token": "V",
+            "logp": -18.717178
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -3.3527613e-08,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.518204
+          },
+          {
+            "token": "্ম",
+            "logp": -19.333681
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.2179447e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.834473
+          },
+          {
+            "token": "bard",
+            "logp": -19.745274
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2018,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999999396095485,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.0507723e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.53103
+          },
+          {
+            "token": "V",
+            "logp": -19.579277
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.5441037e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.182096
+          },
+          {
+            "token": "ミング",
+            "logp": -19.635056
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.2549724e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.87982
+          },
+          {
+            "token": " Bird",
+            "logp": -18.86639
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2019,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999990025539974,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.235865e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -18.304354
+          },
+          {
+            "token": "hum",
+            "logp": -19.122946
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -1.1902303e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.507034
+          },
+          {
+            "token": "্ম",
+            "logp": -19.18607
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -3.0379742e-06,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -18.157469
+          },
+          {
+            "token": " bird",
+            "logp": -21.404207
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2020,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000025605194782,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.6526471e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -18.580181
+          },
+          {
+            "token": " Humming",
+            "logp": -19.445953
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.8849969e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.524033
+          },
+          {
+            "token": "ミング",
+            "logp": -19.808014
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.1439046e-06,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -20.301163
+          },
+          {
+            "token": " bird",
+            "logp": -21.634031
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2021,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.999999255718337,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -3.0957162e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.189703
+          },
+          {
+            "token": "V",
+            "logp": -19.016817
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.2293458e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.95453
+          },
+          {
+            "token": "্ম",
+            "logp": -19.621344
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 7.399358e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.1401
+          },
+          {
+            "token": "ird",
+            "logp": -18.89409
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2022,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999997106303419,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.065433e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.369917
+          },
+          {
+            "token": "V",
+            "logp": -18.704508
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.1081574e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.251173
+          },
+          {
+            "token": "্ম",
+            "logp": -19.286186
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -3.0416995e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.326717
+          },
+          {
+            "token": " Bird",
+            "logp": -19.358917
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2023,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000012846050785,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -1.9147992e-06,
+        "alternatives": [
+          {
+            "token": "hum",
+            "logp": -19.080061
+          },
+          {
+            "token": "V",
+            "logp": -19.266157
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 5.044043e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.831709
+          },
+          {
+            "token": "্ম",
+            "logp": -19.484087
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 7.2456896e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.835325
+          },
+          {
+            "token": "ird",
+            "logp": -19.116833
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2024,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000016974920574,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 5.243346e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.049467
+          },
+          {
+            "token": " Humming",
+            "logp": -18.046822
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.868714e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -19.144773
+          },
+          {
+            "token": "্ম",
+            "logp": -19.639917
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 6.9942325e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.985611
+          },
+          {
+            "token": "ird",
+            "logp": -19.087309
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2025,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000000617467054,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.2416934e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.620935
+          },
+          {
+            "token": "hum",
+            "logp": -18.354956
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.1292439e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.487822
+          },
+          {
+            "token": "্ম",
+            "logp": -19.590387
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -7.022172e-07,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -21.209427
+          },
+          {
+            "token": " bird",
+            "logp": -21.661306
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2026,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000001764236963,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.503395e-06,
+        "alternatives": [
+          {
+            "token": "hum",
+            "logp": -18.869072
+          },
+          {
+            "token": "V",
+            "logp": -18.931278
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 2.577901e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.710844
+          },
+          {
+            "token": "ミング",
+            "logp": -19.144293
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.1141022e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.263115
+          },
+          {
+            "token": "ird",
+            "logp": -18.491886
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2027,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000023667262674,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.5159755e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.498552
+          },
+          {
+            "token": "hum",
+            "logp": -18.823833
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.9231811e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.80901
+          },
+          {
+            "token": "ミング",
+            "logp": -19.722143
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.6610138e-06,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -20.918295
+          },
+          {
+            "token": "<ctrl100>",
+            "logp": -21.890215
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2028,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000034483830123,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.3397228e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.28326
+          },
+          {
+            "token": "hum",
+            "logp": -18.947147
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.46452e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.796423
+          },
+          {
+            "token": "্ম",
+            "logp": -19.082561
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.5408884e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.143866
+          },
+          {
+            "token": "ird",
+            "logp": -18.381163
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2029,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999986191599767,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.1066517e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.971073
+          },
+          {
+            "token": "hum",
+            "logp": -19.15256
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 8.5681677e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.839504
+          },
+          {
+            "token": "্ম",
+            "logp": -19.314167
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.892688e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.993378
+          },
+          {
+            "token": " Bird",
+            "logp": -19.251839
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2030,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000015782825789,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.5499612e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.9016
+          },
+          {
+            "token": "hum",
+            "logp": -19.454168
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -1.7993152e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.998528
+          },
+          {
+            "token": "্ম",
+            "logp": -19.636955
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.984198e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.36282
+          },
+          {
+            "token": " Bird",
+            "logp": -19.100666
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2031,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000011048596438,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.26032e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.623072
+          },
+          {
+            "token": "hum",
+            "logp": -19.411911
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.7141144e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -19.59918
+          },
+          {
+            "token": "ミング",
+            "logp": -20.063595
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.6598573e-06,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -19.86938
+          },
+          {
+            "token": " bird",
+            "logp": -21.624298
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2032,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999984105440631,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.1960586e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.554356
+          },
+          {
+            "token": "hum",
+            "logp": -19.262308
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -3.0845404e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.48934
+          },
+          {
+            "token": "্ম",
+            "logp": -19.74043
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 5.122274e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.706894
+          },
+          {
+            "token": "ird",
+            "logp": -19.481237
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2033,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000001878943177,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.4742836e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -19.18026
+          },
+          {
+            "token": "V",
+            "logp": -19.499634
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 7.34115e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.080627
+          },
+          {
+            "token": "্ম",
+            "logp": -19.301296
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -1.6447157e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.037043
+          },
+          {
+            "token": "ird",
+            "logp": -19.010254
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2034,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000001241453754,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 8.8475645e-07,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.512241
+          },
+          {
+            "token": "hum",
+            "logp": -18.23601
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.4565885e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.286001
+          },
+          {
+            "token": "্ম",
+            "logp": -19.082163
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.383014e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.353779
+          },
+          {
+            "token": "ird",
+            "logp": -18.402714
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2035,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000006847551677,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -7.264316e-07,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.926548
+          },
+          {
+            "token": "V",
+            "logp": -18.387741
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.4640391e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.073065
+          },
+          {
+            "token": "্ম",
+            "logp": -19.360525
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.3166573e-06,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -21.413315
+          },
+          {
+            "token": " bird",
+            "logp": -21.708448
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2036,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999999403953684,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.7960708e-06,
+        "alternatives": [
+          {
+            "token": "hum",
+            "logp": -17.508354
+          },
+          {
+            "token": " Humming",
+            "logp": -17.770626
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -2.7492642e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.6828
+          },
+          {
+            "token": "ミング",
+            "logp": -19.69978
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -1.2256205e-06,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -20.721872
+          },
+          {
+            "token": "<ctrl100>",
+            "logp": -21.06311
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2037,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000018027316748,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 4.0233135e-07,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.730904
+          },
+          {
+            "token": "V",
+            "logp": -18.995832
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.8668513e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.906729
+          },
+          {
+            "token": "্ম",
+            "logp": -19.629513
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.1390075e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.273697
+          },
+          {
+            "token": "ird",
+            "logp": -19.188732
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2038,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000001578360179,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.9432122e-06,
+        "alternatives": [
+          {
+            "token": "Wood",
+            "logp": -17.232227
+          },
+          {
+            "token": " Humming",
+            "logp": -18.014046
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -5.7742e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.492973
+          },
+          {
+            "token": "্ম",
+            "logp": -19.576708
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.3692846e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.49842
+          },
+          {
+            "token": " Bird",
+            "logp": -19.587029
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2039,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.999999117572256,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -3.0770898e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -18.85307
+          },
+          {
+            "token": " Humming",
+            "logp": -18.95432
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -5.364418e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.021837
+          },
+          {
+            "token": "্ম",
+            "logp": -19.256142
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 9.662472e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.769058
+          },
+          {
+            "token": " Bird",
+            "logp": -19.068766
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2040,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000002033855335,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.3783574e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.201824
+          },
+          {
+            "token": "hum",
+            "logp": -19.188046
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.2465905e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.313147
+          },
+          {
+            "token": "্ম",
+            "logp": -19.792702
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.4766119e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.262623
+          },
+          {
+            "token": "ird",
+            "logp": -19.029177
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2041,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000007998511866,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.868714e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.912273
+          },
+          {
+            "token": "V",
+            "logp": -19.177608
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.5371479e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.628849
+          },
+          {
+            "token": "্ম",
+            "logp": -19.232052
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -3.0063093e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.36868
+          },
+          {
+            "token": "ird",
+            "logp": -18.92744
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2042,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000025490331488,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.0647421e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.267633
+          },
+          {
+            "token": "hum",
+            "logp": -19.446129
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.874302e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.235674
+          },
+          {
+            "token": "্ম",
+            "logp": -19.224573
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.7080456e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.918072
+          },
+          {
+            "token": "ird",
+            "logp": -19.156403
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2043,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000009269768164,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -3.3155084e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.648628
+          },
+          {
+            "token": "hum",
+            "logp": -18.218111
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 5.4873526e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.435217
+          },
+          {
+            "token": "্ম",
+            "logp": -19.51875
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 6.0908496e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.214218
+          },
+          {
+            "token": " Bird",
+            "logp": -18.983341
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2044,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000001433306474,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.8405339e-06,
+        "alternatives": [
+          {
+            "token": "hum",
+            "logp": -17.910711
+          },
+          {
+            "token": " Humming",
+            "logp": -17.910711
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -9.3877316e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.72828
+          },
+          {
+            "token": "্ম",
+            "logp": -19.720604
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.3981556e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.217897
+          },
+          {
+            "token": "ird",
+            "logp": -18.87341
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2045,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000012200333308,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 8.214265e-07,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -19.330908
+          },
+          {
+            "token": "hum",
+            "logp": -19.603395
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 4.3958426e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.24922
+          },
+          {
+            "token": "্ম",
+            "logp": -19.576923
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.399087e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.40361
+          },
+          {
+            "token": "ird",
+            "logp": -18.903084
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2046,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000020061484955,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.1476222e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.79668
+          },
+          {
+            "token": "hum",
+            "logp": -18.1955
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.969297e-06,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -20.690638
+          },
+          {
+            "token": "mming",
+            "logp": -21.079475
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 9.0152025e-07,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -20.670376
+          },
+          {
+            "token": " bird",
+            "logp": -21.302454
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2047,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999996589031582,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -1.0021031e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -19.405865
+          },
+          {
+            "token": "V",
+            "logp": -20.620491
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -2.8163195e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.683514
+          },
+          {
+            "token": "ミング",
+            "logp": -19.827038
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.7951319e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.296074
+          },
+          {
+            "token": "ird",
+            "logp": -18.883291
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2048,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000019689633717,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 9.862706e-07,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -19.005398
+          },
+          {
+            "token": "hum",
+            "logp": -19.408115
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.0551885e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.81422
+          },
+          {
+            "token": "ミング",
+            "logp": -19.896439
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.8654252e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.862885
+          },
+          {
+            "token": "ird",
+            "logp": -18.812496
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2049,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000012612734954,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.3997778e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.820389
+          },
+          {
+            "token": "hum",
+            "logp": -17.974615
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.1593511e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.08162
+          },
+          {
+            "token": "্ম",
+            "logp": -19.092499
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.2246892e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.583399
+          },
+          {
+            "token": " Bird",
+            "logp": -20.082918
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2050,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000000172294667,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.9560179e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.9571
+          },
+          {
+            "token": "hum",
+            "logp": -18.219984
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.73226e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.128466
+          },
+          {
+            "token": "্ম",
+            "logp": -19.891409
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.8344803e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.07508
+          },
+          {
+            "token": "ird",
+            "logp": -18.77974
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2051,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000013823164722,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.4831464e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.774515
+          },
+          {
+            "token": "hum",
+            "logp": -19.193054
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 4.749745e-08,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.200384
+          },
+          {
+            "token": "্ম",
+            "logp": -19.098
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 6.163027e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.366179
+          },
+          {
+            "token": " Bird",
+            "logp": -19.488134
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2052,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000000295850177,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 7.832423e-07,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.895527
+          },
+          {
+            "token": "hum",
+            "logp": -18.646795
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.9855797e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.018564
+          },
+          {
+            "token": "ミング",
+            "logp": -19.393627
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -1.8812716e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.98644
+          },
+          {
+            "token": "ird",
+            "logp": -18.369406
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2053,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000001118703064,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.2249296e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -16.65552
+          },
+          {
+            "token": "hum",
+            "logp": -18.08266
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.0443473e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -19.614069
+          },
+          {
+            "token": "ミング",
+            "logp": -19.660395
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.933666e-06,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -21.301828
+          },
+          {
+            "token": " bird",
+            "logp": -22.265884
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2054,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999997451280992,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.7939677e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.716919
+          },
+          {
+            "token": "hum",
+            "logp": -19.027193
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.3411045e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.694773
+          },
+          {
+            "token": "্ম",
+            "logp": -19.915846
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 6.882474e-07,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -20.940037
+          },
+          {
+            "token": " bird",
+            "logp": -21.87639
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2055,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000016644300684,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.9171275e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.67977
+          },
+          {
+            "token": "hum",
+            "logp": -19.486034
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 2.719462e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -19.07879
+          },
+          {
+            "token": "ミング",
+            "logp": -20.254648
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.5669655e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.389048
+          },
+          {
+            "token": " Bird",
+            "logp": -19.570059
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2056,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000000297712841,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.0330772e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -17.572947
+          },
+          {
+            "token": " Humming",
+            "logp": -17.84948
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -1.0281801e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.361553
+          },
+          {
+            "token": "্ম",
+            "logp": -19.860659
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -1.1175871e-07,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -20.421013
+          },
+          {
+            "token": " bird",
+            "logp": -21.777548
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2057,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000021100590595,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.727153e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.525423
+          },
+          {
+            "token": "V",
+            "logp": -19.340155
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.0319054e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.902838
+          },
+          {
+            "token": "ミング",
+            "logp": -19.645409
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.5711121e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.55988
+          },
+          {
+            "token": "ird",
+            "logp": -18.3631
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2058,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000001929390185,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.9094517e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.733929
+          },
+          {
+            "token": "hum",
+            "logp": -18.780304
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.6349368e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.383717
+          },
+          {
+            "token": "্ম",
+            "logp": -19.547194
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.8533319e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -19.059664
+          },
+          {
+            "token": " Bird",
+            "logp": -19.82554
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2059,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000008007825205,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.1264347e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -16.896841
+          },
+          {
+            "token": "hum",
+            "logp": -18.909653
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -9.685755e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -19.055723
+          },
+          {
+            "token": "্ম",
+            "logp": -19.87799
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.2444874e-06,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -20.96222
+          },
+          {
+            "token": "<ctrl100>",
+            "logp": -21.691347
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2060,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000000035312634,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.9390136e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -17.995802
+          },
+          {
+            "token": "hum",
+            "logp": -18.366404
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -3.0975789e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.544973
+          },
+          {
+            "token": "্ম",
+            "logp": -19.397713
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.2645032e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.395952
+          },
+          {
+            "token": "ird",
+            "logp": -19.135992
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2061,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000031103457039,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.846464e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.390429
+          },
+          {
+            "token": "hum",
+            "logp": -18.78963
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.8654391e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.857811
+          },
+          {
+            "token": "্ম",
+            "logp": -19.649698
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.6191195e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.339403
+          },
+          {
+            "token": " Bird",
+            "logp": -19.486275
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2062,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999989892051109,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -3.1329691e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.13497
+          },
+          {
+            "token": "V",
+            "logp": -19.046398
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 2.7008355e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.37309
+          },
+          {
+            "token": "্ম",
+            "logp": -19.827034
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.6002526e-06,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -20.974823
+          },
+          {
+            "token": " bird",
+            "logp": -22.07019
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2063,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999999085363709,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.3125828e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -18.927515
+          },
+          {
+            "token": "hum",
+            "logp": -20.046125
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -2.540648e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.946917
+          },
+          {
+            "token": "্ম",
+            "logp": -19.796234
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 9.536743e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.051788
+          },
+          {
+            "token": "ird",
+            "logp": -18.705822
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2064,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999999521921011,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.7452985e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.270897
+          },
+          {
+            "token": "V",
+            "logp": -19.275766
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -2.9467046e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.570425
+          },
+          {
+            "token": "্ম",
+            "logp": -19.701714
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.0579824e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.315056
+          },
+          {
+            "token": " Bird",
+            "logp": -19.38163
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2065,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000000824841715,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -4.9360096e-08,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -18.810192
+          },
+          {
+            "token": "hum",
+            "logp": -19.074234
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.7625432e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.42282
+          },
+          {
+            "token": "্ম",
+            "logp": -18.959034
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.1476299e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.306587
+          },
+          {
+            "token": "ird",
+            "logp": -18.7226
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2066,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999994256845649,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.514571e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -19.043148
+          },
+          {
+            "token": " Humming",
+            "logp": -19.074234
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.8104911e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.197624
+          },
+          {
+            "token": "্ম",
+            "logp": -19.788794
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -3.2819808e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.007322
+          },
+          {
+            "token": " Bird",
+            "logp": -19.156408
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2067,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000016577555575,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.1534582e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -19.406126
+          },
+          {
+            "token": "V",
+            "logp": -19.46846
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -5.5506825e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.583584
+          },
+          {
+            "token": "্ম",
+            "logp": -18.966051
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.3748726e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.953783
+          },
+          {
+            "token": "ird",
+            "logp": -18.780754
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2068,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000001086854024,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.162531e-06,
+        "alternatives": [
+          {
+            "token": " Humming",
+            "logp": -17.625725
+          },
+          {
+            "token": "hum",
+            "logp": -18.53312
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 7.674098e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.175556
+          },
+          {
+            "token": "্ম",
+            "logp": -20.140873
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.306195e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.357391
+          },
+          {
+            "token": "ird",
+            "logp": -19.005127
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2069,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000020271032546,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.6575366e-06,
+        "alternatives": [
+          {
+            "token": "hum",
+            "logp": -19.088594
+          },
+          {
+            "token": "V",
+            "logp": -19.656252
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.3494864e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.473827
+          },
+          {
+            "token": "্ম",
+            "logp": -19.525124
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.0742806e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.781466
+          },
+          {
+            "token": " Bird",
+            "logp": -19.192434
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2070,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000016727343337,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.6279519e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.545094
+          },
+          {
+            "token": " Humming",
+            "logp": -17.59121
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.468478e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.02139
+          },
+          {
+            "token": "্ম",
+            "logp": -19.418043
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -7.8231096e-08,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.473196
+          },
+          {
+            "token": "ird",
+            "logp": -18.546803
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2071,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000004554168405,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.0628795e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -14.381438
+          },
+          {
+            "token": " Humming",
+            "logp": -17.708532
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 2.6635826e-07,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -21.42409
+          },
+          {
+            "token": "min",
+            "logp": -21.533136
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 8.93604e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.600918
+          },
+          {
+            "token": "ird",
+            "logp": -18.428236
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2072,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.999999152341626,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -1.954846e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -13.098297
+          },
+          {
+            "token": " Humming",
+            "logp": -17.57577
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -2.4531037e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.25282
+          },
+          {
+            "token": "্ম",
+            "logp": -20.152409
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.8649735e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.269802
+          },
+          {
+            "token": "ird",
+            "logp": -19.084978
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2073,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9969057056878231,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -0.00930232,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -4.681881
+          },
+          {
+            "token": " Humming",
+            "logp": -15.549651
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.6898418e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.085638
+          },
+          {
+            "token": "ミング",
+            "logp": -20.00159
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.35554e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.044847
+          },
+          {
+            "token": "ird",
+            "logp": -18.965399
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2074,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000018245401812,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 7.6927245e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.223185
+          },
+          {
+            "token": " Humming",
+            "logp": -17.182644
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.3653341e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.18656
+          },
+          {
+            "token": "্ম",
+            "logp": -19.81163
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.339009e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.995121
+          },
+          {
+            "token": "ird",
+            "logp": -19.058495
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2075,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.999999863716476,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -3.4309924e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -15.081997
+          },
+          {
+            "token": " Humming",
+            "logp": -17.20199
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.7080456e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.63033
+          },
+          {
+            "token": "্ম",
+            "logp": -19.552935
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.3140962e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.982336
+          },
+          {
+            "token": " Bird",
+            "logp": -19.106293
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2076,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999992617719158,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.9988587e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -17.34517
+          },
+          {
+            "token": " Humming",
+            "logp": -17.803856
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.4305115e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.314959
+          },
+          {
+            "token": "্ম",
+            "logp": -19.367826
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -3.3453107e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.870552
+          },
+          {
+            "token": "ird",
+            "logp": -19.047636
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2077,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999989811336191,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.7474016e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -14.090142
+          },
+          {
+            "token": " Humming",
+            "logp": -17.314674
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 2.2482127e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.048912
+          },
+          {
+            "token": "্ম",
+            "logp": -19.917786
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.5574118e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.892773
+          },
+          {
+            "token": "ird",
+            "logp": -18.959347
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2078,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999995958836696,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.0069925e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.227312
+          },
+          {
+            "token": " Humming",
+            "logp": -17.472681
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -2.2426248e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.187145
+          },
+          {
+            "token": "্ম",
+            "logp": -19.907255
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.3283064e-08,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.326714
+          },
+          {
+            "token": "ird",
+            "logp": -19.271069
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2079,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000008298087444,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.1445954e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -14.376643
+          },
+          {
+            "token": " Humming",
+            "logp": -17.389467
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.7550926e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.732687
+          },
+          {
+            "token": "ミング",
+            "logp": -19.9761
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -2.4102628e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.403463
+          },
+          {
+            "token": "ird",
+            "logp": -18.63794
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2080,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000002421984933,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.3436733e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -14.883377
+          },
+          {
+            "token": " Humming",
+            "logp": -18.075659
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.611669e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.53377
+          },
+          {
+            "token": "্ম",
+            "logp": -19.488556
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.3106037e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.150326
+          },
+          {
+            "token": "ird",
+            "logp": -19.103363
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2081,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000010321581827,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 9.108335e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -15.9587755
+          },
+          {
+            "token": " Humming",
+            "logp": -18.328693
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.3753306e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.048912
+          },
+          {
+            "token": "্ম",
+            "logp": -19.85608
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 8.1030885e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.66038
+          },
+          {
+            "token": "ird",
+            "logp": -18.486998
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2082,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000015298537122,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 9.313226e-09,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -14.972005
+          },
+          {
+            "token": " Humming",
+            "logp": -17.939287
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.6302954e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.657698
+          },
+          {
+            "token": "ミング",
+            "logp": -19.154839
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 9.49949e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.466145
+          },
+          {
+            "token": "ird",
+            "logp": -17.975744
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2083,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000024765450333,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.6035123e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -15.8363085
+          },
+          {
+            "token": " Humming",
+            "logp": -18.298962
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 2.4549663e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.039175
+          },
+          {
+            "token": "্ম",
+            "logp": -19.397707
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.3711473e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.822515
+          },
+          {
+            "token": "ird",
+            "logp": -18.593721
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2084,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000021383189095,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.6172569e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.590157
+          },
+          {
+            "token": " Humming",
+            "logp": -18.029507
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 5.5972487e-07,
+        "alternatives": [
+          {
+            "token": "<ctrl100>",
+            "logp": -21.233328
+          },
+          {
+            "token": "mming",
+            "logp": -21.279984
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.2379681e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.729458
+          },
+          {
+            "token": "ird",
+            "logp": -18.058613
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2085,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000015993149522,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.162531e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -15.29852
+          },
+          {
+            "token": " Humming",
+            "logp": -18.497595
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -2.0116568e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.32648
+          },
+          {
+            "token": "্ম",
+            "logp": -19.719204
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.8365757e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.703367
+          },
+          {
+            "token": "ird",
+            "logp": -18.384516
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2086,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000002754506727,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.6385609e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -15.684231
+          },
+          {
+            "token": " Humming",
+            "logp": -18.175386
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 9.611249e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.951908
+          },
+          {
+            "token": "্ম",
+            "logp": -19.313936
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.663823e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.114138
+          },
+          {
+            "token": "ird",
+            "logp": -18.671322
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2087,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000005249555377,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -4.341826e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -13.548074
+          },
+          {
+            "token": " Humming",
+            "logp": -16.732193
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 2.2584572e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.887325
+          },
+          {
+            "token": "্ম",
+            "logp": -19.691628
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.658235e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.93227
+          },
+          {
+            "token": "ird",
+            "logp": -18.550137
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2088,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000006224341205,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.142042e-08,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -13.942527
+          },
+          {
+            "token": " Humming",
+            "logp": -17.87585
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 2.0042062e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.08564
+          },
+          {
+            "token": "্ম",
+            "logp": -19.80194
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -1.15484e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.912321
+          },
+          {
+            "token": "ird",
+            "logp": -18.61698
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2089,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000005463760826,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.3113022e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -14.195207
+          },
+          {
+            "token": " Humming",
+            "logp": -17.420492
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.3974648e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.840124
+          },
+          {
+            "token": "্ম",
+            "logp": -19.358063
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -3.0696392e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.470629
+          },
+          {
+            "token": "ird",
+            "logp": -18.094511
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2090,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000020658308337,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 2.2728927e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -14.814631
+          },
+          {
+            "token": " Humming",
+            "logp": -17.569965
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 5.438924e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.169346
+          },
+          {
+            "token": "্ম",
+            "logp": -19.468006
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.380701e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.070078
+          },
+          {
+            "token": "ird",
+            "logp": -18.423477
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2091,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9979779079938981,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -0.00607488,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -5.1064014
+          },
+          {
+            "token": " Humming",
+            "logp": -15.633703
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 3.008172e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.253538
+          },
+          {
+            "token": "ミング",
+            "logp": -19.382008
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -5.4575503e-07,
+        "alternatives": [
+          {
+            "token": "ird",
+            "logp": -19.652122
+          },
+          {
+            "token": " bird",
+            "logp": -21.265793
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2092,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000004135073022,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -3.0733645e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -14.588184
+          },
+          {
+            "token": " Humming",
+            "logp": -18.073355
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.0123476e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.581396
+          },
+          {
+            "token": "ミング",
+            "logp": -20.111713
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 5.355105e-07,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.935534
+          },
+          {
+            "token": "ird",
+            "logp": -18.647093
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2093,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.999999565693361,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -1.6372651e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -12.559921
+          },
+          {
+            "token": " Humming",
+            "logp": -17.434994
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -1.7471611e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.76833
+          },
+          {
+            "token": "ミング",
+            "logp": -19.88694
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.081506e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.2308
+          },
+          {
+            "token": "ird",
+            "logp": -18.735397
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2094,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000002502153635,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 3.0845404e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -15.001142
+          },
+          {
+            "token": " Humming",
+            "logp": -18.011646
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -2.3543835e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.591747
+          },
+          {
+            "token": "্ম",
+            "logp": -19.485876
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.0489097e-08,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.354753
+          },
+          {
+            "token": "ird",
+            "logp": -18.760098
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2095,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000008205731368,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.3283064e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -15.400502
+          },
+          {
+            "token": "hum",
+            "logp": -17.969698
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.3615936e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.690348
+          },
+          {
+            "token": "্ম",
+            "logp": -19.825216
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 3.4284312e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.500462
+          },
+          {
+            "token": "ird",
+            "logp": -18.595062
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2096,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999997938673079,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -2.3022294e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -14.822005
+          },
+          {
+            "token": " Humming",
+            "logp": -16.352364
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.590699e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.40416
+          },
+          {
+            "token": "্ম",
+            "logp": -19.965233
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 9.313226e-08,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -17.927273
+          },
+          {
+            "token": "ird",
+            "logp": -18.075083
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2097,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 0.9999984564892612,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": -1.5646219e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -16.681067
+          },
+          {
+            "token": " Humming",
+            "logp": -17.81809
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": -2.792105e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.544971
+          },
+          {
+            "token": "্ম",
+            "logp": -19.39771
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": -1.6819686e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.066755
+          },
+          {
+            "token": "ird",
+            "logp": -18.569752
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2098,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.000001218170642,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.3839453e-06,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -13.37905
+          },
+          {
+            "token": " Humming",
+            "logp": -17.167809
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 1.2060627e-06,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -17.850592
+          },
+          {
+            "token": "্ম",
+            "logp": -19.853966
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 1.0645017e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.273972
+          },
+          {
+            "token": "ird",
+            "logp": -18.856955
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2099,
+    "seed": 1,
+    "final_label": "Hummingbird",
+    "confidence_score": 1.0000012185587424,
+    "logprobs": [
+      {
+        "token": "Hum",
+        "logp": 1.527369e-07,
+        "alternatives": [
+          {
+            "token": "V",
+            "logp": -14.404722
+          },
+          {
+            "token": " Humming",
+            "logp": -16.431894
+          }
+        ]
+      },
+      {
+        "token": "ming",
+        "logp": 7.171184e-07,
+        "alternatives": [
+          {
+            "token": "min",
+            "logp": -18.47744
+          },
+          {
+            "token": "্ম",
+            "logp": -20.299751
+          }
+        ]
+      },
+      {
+        "token": "bird",
+        "logp": 2.7858187e-06,
+        "alternatives": [
+          {
+            "token": " bird",
+            "logp": -18.443405
+          },
+          {
+            "token": "ird",
+            "logp": -19.232649
+          }
+        ]
+      }
+    ]
+  }
+]

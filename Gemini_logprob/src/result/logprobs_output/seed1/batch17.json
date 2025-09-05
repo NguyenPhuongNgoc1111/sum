@@ -1,0 +1,5618 @@
+[
+  {
+    "image_id": 1600,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9998746369371055,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.00024743006,
+        "alternatives": [
+          {
+            "token": "Tan",
+            "logp": -8.755694
+          },
+          {
+            "token": "Indigo",
+            "logp": -9.489268
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": -3.311783e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.239359
+          },
+          {
+            "token": "UNT",
+            "logp": -18.738272
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1601,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9984585159123539,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.003088802,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -6.4606724
+          },
+          {
+            "token": "Tan",
+            "logp": -6.5096226
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 3.4552068e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -15.116695
+          },
+          {
+            "token": "UNT",
+            "logp": -18.32916
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1602,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9867671120285486,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.026644189,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -3.723145
+          },
+          {
+            "token": "Tan",
+            "logp": -6.284592
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 1.7434359e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -15.7928915
+          },
+          {
+            "token": " bunting",
+            "logp": -18.596376
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1603,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9999908328013191,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -2.2210646e-05,
+        "alternatives": [
+          {
+            "token": "Indigo",
+            "logp": -10.746517
+          },
+          {
+            "token": "**",
+            "logp": -13.281996
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 3.8761646e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -15.854188
+          },
+          {
+            "token": "UNT",
+            "logp": -19.460669
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1604,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9957324241571623,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.008550268,
+        "alternatives": [
+          {
+            "token": "Tan",
+            "logp": -4.775335
+          },
+          {
+            "token": "G",
+            "logp": -10.067568
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": -3.1478703e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.347866
+          },
+          {
+            "token": "UNT",
+            "logp": -18.24008
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1605,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999960440987246,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -2.1748245e-05,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -11.248169
+          },
+          {
+            "token": " Gros",
+            "logp": -12.051987
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 3.2987446e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -16.345457
+          },
+          {
+            "token": "ras",
+            "logp": -17.64835
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 5.881302e-07,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.580421
+          },
+          {
+            "token": "peak",
+            "logp": -20.907045
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.0377338e-06,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -19.643353
+          },
+          {
+            "token": "ek",
+            "logp": -20.25417
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1606,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999716002446057,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.00011275057,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -9.118481
+          },
+          {
+            "token": "Gross",
+            "logp": -13.554471
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -2.9411167e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -18.627363
+          },
+          {
+            "token": "rosc",
+            "logp": -20.347181
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -7.394701e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.65484
+          },
+          {
+            "token": "break",
+            "logp": -21.746906
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.8305221e-06,
+        "alternatives": [
+          {
+            "token": "ack",
+            "logp": -21.12485
+          },
+          {
+            "token": "ek",
+            "logp": -21.12485
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1607,
+    "seed": 1,
+    "final_label": "Tanager",
+    "confidence_score": 0.8009309860229037,
+    "logprobs": [
+      {
+        "token": "Tan",
+        "logp": -0.4439621,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -1.2575493
+          },
+          {
+            "token": "B",
+            "logp": -2.6419764
+          }
+        ]
+      },
+      {
+        "token": "ager",
+        "logp": 1.1092052e-06,
+        "alternatives": [
+          {
+            "token": "agar",
+            "logp": -21.487486
+          },
+          {
+            "token": "AGER",
+            "logp": -21.791399
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1608,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9999989937064813,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -1.9157305e-06,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -12.9351425
+          },
+          {
+            "token": "Tan",
+            "logp": -14.488819
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": -9.685755e-08,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.483498
+          },
+          {
+            "token": " bunting",
+            "logp": -20.139751
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1609,
+    "seed": 1,
+    "final_label": "Sparrow",
+    "confidence_score": 0.747432895382271,
+    "logprobs": [
+      {
+        "token": "Spar",
+        "logp": -0.5822253,
+        "alternatives": [
+          {
+            "token": "Cow",
+            "logp": -0.8920264
+          },
+          {
+            "token": "F",
+            "logp": -3.6456866
+          }
+        ]
+      },
+      {
+        "token": "row",
+        "logp": 3.8003782e-06,
+        "alternatives": [
+          {
+            "token": "arrow",
+            "logp": -21.864851
+          },
+          {
+            "token": "ow",
+            "logp": -22.012869
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1610,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9233380604896381,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.3190449,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -1.3007133
+          },
+          {
+            "token": "F",
+            "logp": -7.1220274
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 8.093193e-07,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.290693
+          },
+          {
+            "token": "rom",
+            "logp": -19.50339
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.799476e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.005148
+          },
+          {
+            "token": "peak",
+            "logp": -20.270077
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 8.959323e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.366901
+          },
+          {
+            "token": "ack",
+            "logp": -20.783297
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1611,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9969681610438553,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.0060749333,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -5.1185646
+          },
+          {
+            "token": "Spar",
+            "logp": -10.250117
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 2.0447187e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.54462
+          },
+          {
+            "token": "UNT",
+            "logp": -18.665607
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1612,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.918803038021076,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.16937052,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -1.8662375
+          },
+          {
+            "token": "F",
+            "logp": -7.275429
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 3.516674e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.321774
+          },
+          {
+            "token": " bunting",
+            "logp": -18.960403
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1613,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9999874953262341,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -2.1995744e-05,
+        "alternatives": [
+          {
+            "token": "Indigo",
+            "logp": -11.073395
+          },
+          {
+            "token": "F",
+            "logp": -13.082612
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": -3.0137599e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.049702
+          },
+          {
+            "token": "UNT",
+            "logp": -19.101706
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1614,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9999890295461259,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -2.2931024e-05,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -11.451656
+          },
+          {
+            "token": "Tan",
+            "logp": -11.667782
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 9.899959e-07,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.140202
+          },
+          {
+            "token": "UNT",
+            "logp": -19.95879
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1615,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9999996433035137,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -1.9017607e-06,
+        "alternatives": [
+          {
+            "token": "Indigo",
+            "logp": -13.623899
+          },
+          {
+            "token": "F",
+            "logp": -16.190027
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 1.1883676e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -17.069183
+          },
+          {
+            "token": "UNT",
+            "logp": -20.03048
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1616,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9963560380601654,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.0073019993,
+        "alternatives": [
+          {
+            "token": "Tan",
+            "logp": -4.94002
+          },
+          {
+            "token": "Tow",
+            "logp": -9.293905
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 7.6461583e-07,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -14.810914
+          },
+          {
+            "token": "UNT",
+            "logp": -18.050865
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1617,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9997922402857892,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.00041692978,
+        "alternatives": [
+          {
+            "token": "Indigo",
+            "logp": -8.069668
+          },
+          {
+            "token": "Tan",
+            "logp": -9.320618
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 1.3671815e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -16.89682
+          },
+          {
+            "token": "UNT",
+            "logp": -19.151724
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1618,
+    "seed": 1,
+    "final_label": "Bunting",
+    "confidence_score": 0.9995522637854378,
+    "logprobs": [
+      {
+        "token": "B",
+        "logp": -0.000898154,
+        "alternatives": [
+          {
+            "token": "Indigo",
+            "logp": -7.095026
+          },
+          {
+            "token": "G",
+            "logp": -9.636228
+          }
+        ]
+      },
+      {
+        "token": "unting",
+        "logp": 2.4810433e-06,
+        "alternatives": [
+          {
+            "token": "unt",
+            "logp": -15.847371
+          },
+          {
+            "token": "UNT",
+            "logp": -18.600952
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1619,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999908747100857,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -3.120862e-05,
+        "alternatives": [
+          {
+            "token": "B",
+            "logp": -10.602442
+          },
+          {
+            "token": "Blue",
+            "logp": -13.848913
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -3.1795353e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -16.704006
+          },
+          {
+            "token": "rosc",
+            "logp": -19.543499
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -2.9597431e-06,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -20.948597
+          },
+          {
+            "token": "break",
+            "logp": -21.056894
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 8.465722e-07,
+        "alternatives": [
+          {
+            "token": "ack",
+            "logp": -20.24115
+          },
+          {
+            "token": "ek",
+            "logp": -21.241756
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1620,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000010150256826,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 6.8359077e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -13.713493
+          },
+          {
+            "token": "F",
+            "logp": -17.284624
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.899898e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -20.5703
+          },
+          {
+            "token": "osh",
+            "logp": -20.70592
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.328772e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -22.033674
+          },
+          {
+            "token": "break",
+            "logp": -22.388744
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 8.577481e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.351732
+          },
+          {
+            "token": "ack",
+            "logp": -22.093843
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1621,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9999293598149854,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.00014044717,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -8.89825
+          },
+          {
+            "token": " Finch",
+            "logp": -13.573358
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -8.381903e-07,
+        "alternatives": [
+          {
+            "token": "lin",
+            "logp": -16.596107
+          },
+          {
+            "token": "itch",
+            "logp": -16.938637
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1622,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999973769333902,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -4.976988e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -13.453379
+          },
+          {
+            "token": "F",
+            "logp": -16.432077
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -2.214685e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -19.711557
+          },
+          {
+            "token": "osh",
+            "logp": -20.553038
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.0821968e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -23.158781
+          },
+          {
+            "token": "break",
+            "logp": -23.32792
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": -2.2184104e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.600216
+          },
+          {
+            "token": "aks",
+            "logp": -21.81127
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1623,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999987129130533,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -6.7166984e-06,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -12.666867
+          },
+          {
+            "token": " Gros",
+            "logp": -14.914807
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -1.842156e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.762827
+          },
+          {
+            "token": "osh",
+            "logp": -19.306137
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.8756837e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.594275
+          },
+          {
+            "token": "peak",
+            "logp": -20.811367
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.5348196e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.132328
+          },
+          {
+            "token": "ack",
+            "logp": -21.831314
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1624,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999997438863178,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -8.3167106e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.103897
+          },
+          {
+            "token": "Gross",
+            "logp": -15.254176
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.4016405e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.253334
+          },
+          {
+            "token": "osh",
+            "logp": -18.681147
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -3.2614917e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -21.140732
+          },
+          {
+            "token": "peak",
+            "logp": -21.32674
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.6670674e-06,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -19.788097
+          },
+          {
+            "token": "ack",
+            "logp": -20.894716
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1625,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000017414583264,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -8.2328916e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -15.2245865
+          },
+          {
+            "token": "Evening",
+            "logp": -15.792584
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.1494925e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.870398
+          },
+          {
+            "token": " Gros",
+            "logp": -19.588352
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.4191104e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.828083
+          },
+          {
+            "token": "beck",
+            "logp": -21.889618
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 3.2205135e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.747229
+          },
+          {
+            "token": "aks",
+            "logp": -21.40833
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1626,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000024302892032,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 1.2684613e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -13.987174
+          },
+          {
+            "token": "F",
+            "logp": -15.494153
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 3.7681311e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -19.579397
+          },
+          {
+            "token": "osh",
+            "logp": -20.10964
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.7569553e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.897724
+          },
+          {
+            "token": "beck",
+            "logp": -21.95938
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 9.275973e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -18.004084
+          },
+          {
+            "token": "ack",
+            "logp": -20.645304
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1627,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999991758963396,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -7.111579e-06,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -12.519586
+          },
+          {
+            "token": " Gros",
+            "logp": -14.247212
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.5986152e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -19.78335
+          },
+          {
+            "token": "rose",
+            "logp": -20.035303
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.0840595e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.333246
+          },
+          {
+            "token": "beck",
+            "logp": -20.566528
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.1324883e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.526178
+          },
+          {
+            "token": "ack",
+            "logp": -21.727802
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1628,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999967853124496,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -1.5180558e-05,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -11.0119
+          },
+          {
+            "token": "Gross",
+            "logp": -14.802192
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 3.5520643e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.962002
+          },
+          {
+            "token": " Gros",
+            "logp": -19.508205
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 4.5914203e-07,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.415483
+          },
+          {
+            "token": "peak",
+            "logp": -20.890186
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": -1.6894192e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.752924
+          },
+          {
+            "token": "ack",
+            "logp": -21.231157
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1629,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000002230517773,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -2.5816262e-06,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -13.162306
+          },
+          {
+            "token": " Gros",
+            "logp": -14.24727
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -1.9744039e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -19.59822
+          },
+          {
+            "token": "rose",
+            "logp": -19.840408
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.73226e-07,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.543558
+          },
+          {
+            "token": "beck",
+            "logp": -20.932764
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 3.4980476e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.042786
+          },
+          {
+            "token": "ack",
+            "logp": -21.300705
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1630,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999999237479529,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 4.931353e-07,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -14.385942
+          },
+          {
+            "token": " Gros",
+            "logp": -14.943241
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 8.074567e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -20.101795
+          },
+          {
+            "token": " Gros",
+            "logp": -20.80818
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -2.687797e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.584383
+          },
+          {
+            "token": "break",
+            "logp": -22.061434
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.0821968e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.071798
+          },
+          {
+            "token": "ack",
+            "logp": -21.587593
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1631,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999992012748015,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -1.7532147e-06,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -13.322929
+          },
+          {
+            "token": " Gros",
+            "logp": -14.357565
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -2.9690564e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -19.417002
+          },
+          {
+            "token": " Gros",
+            "logp": -20.041666
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 8.4284693e-07,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -22.099209
+          },
+          {
+            "token": "peak",
+            "logp": -22.191744
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 6.845221e-07,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -21.231531
+          },
+          {
+            "token": "ek",
+            "logp": -21.29171
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1632,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000017923318938,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 4.4330955e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.551302
+          },
+          {
+            "token": "F",
+            "logp": -16.608404
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 6.686896e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -19.65205
+          },
+          {
+            "token": "rose",
+            "logp": -19.823668
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.727153e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.667086
+          },
+          {
+            "token": "break",
+            "logp": -21.744297
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.330169e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.321054
+          },
+          {
+            "token": "aks",
+            "logp": -21.927382
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1633,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999992443484105,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -1.6726553e-06,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -12.4655
+          },
+          {
+            "token": " Gros",
+            "logp": -13.766249
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -9.275973e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.77877
+          },
+          {
+            "token": "osh",
+            "logp": -19.564302
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.475921e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.449999
+          },
+          {
+            "token": "break",
+            "logp": -21.71308
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": -2.8982759e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.578785
+          },
+          {
+            "token": "ack",
+            "logp": -21.788483
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1634,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999999145511437,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -2.8088689e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.086696
+          },
+          {
+            "token": "Gross",
+            "logp": -15.342835
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -5.5879354e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.69719
+          },
+          {
+            "token": "ull",
+            "logp": -18.701094
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 6.891787e-07,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -21.003086
+          },
+          {
+            "token": "peak",
+            "logp": -21.843615
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.3366883e-06,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -19.410969
+          },
+          {
+            "token": "ek",
+            "logp": -21.069944
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1635,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999993760140696,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -5.9232116e-06,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -12.471398
+          },
+          {
+            "token": " Gros",
+            "logp": -14.8391
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.0691583e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -19.46285
+          },
+          {
+            "token": " Gros",
+            "logp": -19.630692
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.3187528e-06,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -21.33676
+          },
+          {
+            "token": "break",
+            "logp": -21.801695
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.039356e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -18.698702
+          },
+          {
+            "token": "ack",
+            "logp": -20.299608
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1636,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999997180421397,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 1.2782402e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.921892
+          },
+          {
+            "token": "Evening",
+            "logp": -14.977103
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -1.7713755e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -20.212475
+          },
+          {
+            "token": "osh",
+            "logp": -20.575317
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -3.0733645e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -21.258259
+          },
+          {
+            "token": "peak",
+            "logp": -22.050955
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.4386682e-06,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -21.282055
+          },
+          {
+            "token": "ek",
+            "logp": -21.640087
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1637,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.000000819797031,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 2.1792948e-07,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -13.30476
+          },
+          {
+            "token": " Gros",
+            "logp": -14.211964
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -2.9094517e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -17.29603
+          },
+          {
+            "token": "ull",
+            "logp": -17.663988
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.5818666e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -21.156925
+          },
+          {
+            "token": "peak",
+            "logp": -21.343508
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.3888424e-06,
+        "alternatives": [
+          {
+            "token": "ack",
+            "logp": -21.02241
+          },
+          {
+            "token": "ek",
+            "logp": -21.02241
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1638,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999993345702114,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -4.021451e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.986989
+          },
+          {
+            "token": "Evening",
+            "logp": -15.151983
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.9762665e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.64667
+          },
+          {
+            "token": "ull",
+            "logp": -19.355696
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -9.126961e-08,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.314743
+          },
+          {
+            "token": "peak",
+            "logp": -20.904322
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": -5.2526593e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.219624
+          },
+          {
+            "token": "ack",
+            "logp": -21.24189
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1639,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.000000352185537,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -3.2447278e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.202086
+          },
+          {
+            "token": "Evening",
+            "logp": -14.707214
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -2.7492642e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -19.339626
+          },
+          {
+            "token": " Gros",
+            "logp": -20.120066
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.8873404e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -22.427061
+          },
+          {
+            "token": "beck",
+            "logp": -22.690117
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 3.5153935e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.545034
+          },
+          {
+            "token": "ack",
+            "logp": -21.382685
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1640,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.000001455425409,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -3.548339e-07,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -14.717091
+          },
+          {
+            "token": " Gros",
+            "logp": -15.531273
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.2696331e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -19.873283
+          },
+          {
+            "token": "rose",
+            "logp": -21.335733
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.1553209e-06,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -21.342224
+          },
+          {
+            "token": "peak",
+            "logp": -21.373203
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 7.515773e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.145348
+          },
+          {
+            "token": "aks",
+            "logp": -21.247046
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1641,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999996675178978,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -2.4698675e-06,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -13.990142
+          },
+          {
+            "token": " Gros",
+            "logp": -14.579108
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -6.146729e-08,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -16.625217
+          },
+          {
+            "token": "osh",
+            "logp": -18.2963
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -7.5250864e-07,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -21.63171
+          },
+          {
+            "token": "break",
+            "logp": -21.647255
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.9539148e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.500648
+          },
+          {
+            "token": "aks",
+            "logp": -21.57811
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1642,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000017388971694,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -2.0489097e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.203063
+          },
+          {
+            "token": "F",
+            "logp": -15.73103
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 3.4812838e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -19.641872
+          },
+          {
+            "token": "rose",
+            "logp": -19.79791
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.4924444e-06,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -20.874943
+          },
+          {
+            "token": "break",
+            "logp": -21.029848
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.1867454e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.00808
+          },
+          {
+            "token": "ack",
+            "logp": -21.643087
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1643,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000005541225285,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 1.2870878e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.768851
+          },
+          {
+            "token": "F",
+            "logp": -16.155132
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.1147349e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -19.108248
+          },
+          {
+            "token": "rose",
+            "logp": -19.174593
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -8.530915e-07,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -21.778057
+          },
+          {
+            "token": "peak",
+            "logp": -21.932978
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 6.677583e-07,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -21.413263
+          },
+          {
+            "token": "ek",
+            "logp": -21.862709
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1644,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999984449253342,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -3.64054e-06,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -12.615065
+          },
+          {
+            "token": " Gros",
+            "logp": -15.092348
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -9.685755e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -19.46649
+          },
+          {
+            "token": "rose",
+            "logp": -19.646101
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -2.5015324e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -22.350307
+          },
+          {
+            "token": "beck",
+            "logp": -22.520426
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 8.903444e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.947845
+          },
+          {
+            "token": "ack",
+            "logp": -21.825407
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1645,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999998719431582,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -8.745119e-07,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -13.457885
+          },
+          {
+            "token": " Gros",
+            "logp": -15.501088
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 6.556511e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.843267
+          },
+          {
+            "token": "osh",
+            "logp": -19.85177
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 8.670613e-07,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -21.940565
+          },
+          {
+            "token": "peak",
+            "logp": -22.07903
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": -1.1604279e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.608799
+          },
+          {
+            "token": "ack",
+            "logp": -21.393402
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1646,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000008932478877,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -2.0023435e-08,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.960571
+          },
+          {
+            "token": "Evening",
+            "logp": -15.133662
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -8.4750354e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -19.019178
+          },
+          {
+            "token": " Gros",
+            "logp": -19.69572
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.799767e-06,
+        "alternatives": [
+          {
+            "token": "Be",
+            "logp": -23.482178
+          },
+          {
+            "token": " beak",
+            "logp": -24.802242
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 6.4074993e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.655296
+          },
+          {
+            "token": "ack",
+            "logp": -20.955929
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1647,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999994257670324,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 8.518691e-07,
+        "alternatives": [
+          {
+            "token": "Evening",
+            "logp": -14.841959
+          },
+          {
+            "token": " Gros",
+            "logp": -14.953021
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -2.9411167e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -19.363604
+          },
+          {
+            "token": "osh",
+            "logp": -19.737852
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -3.6507845e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -22.217022
+          },
+          {
+            "token": "break",
+            "logp": -22.541033
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.5739352e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.439928
+          },
+          {
+            "token": "aks",
+            "logp": -21.499542
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1648,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000012388926274,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -8.6054206e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.228812
+          },
+          {
+            "token": "Evening",
+            "logp": -15.091115
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.2947788e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -19.363592
+          },
+          {
+            "token": " Gros",
+            "logp": -20.153467
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.6316772e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -22.790993
+          },
+          {
+            "token": "break",
+            "logp": -22.85236
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.8896535e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.036228
+          },
+          {
+            "token": "ack",
+            "logp": -21.947498
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1649,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9970271459067941,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.0059509985,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -5.2713623
+          },
+          {
+            "token": "Gold",
+            "logp": -7.139969
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -3.5651028e-06,
+        "alternatives": [
+          {
+            "token": "lin",
+            "logp": -15.306962
+          },
+          {
+            "token": "itch",
+            "logp": -16.76746
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1650,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9996787550902493,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.0006401567,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -7.3557906
+          },
+          {
+            "token": "Pine",
+            "logp": -16.522182
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -2.4363399e-06,
+        "alternatives": [
+          {
+            "token": " Finch",
+            "logp": -16.774992
+          },
+          {
+            "token": "itch",
+            "logp": -17.244719
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1651,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9237795450457085,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.31712872,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -1.3047404
+          },
+          {
+            "token": "Pine",
+            "logp": -7.7898316
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -3.144145e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.616556
+          },
+          {
+            "token": "rose",
+            "logp": -17.92683
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.1534582e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.04426
+          },
+          {
+            "token": "peak",
+            "logp": -20.616476
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.4170073e-06,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -19.443277
+          },
+          {
+            "token": "ek",
+            "logp": -21.332745
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1652,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999720810268918,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.000112050446,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -9.242606
+          },
+          {
+            "token": " Gros",
+            "logp": -11.49397
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -2.7269125e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.369064
+          },
+          {
+            "token": "rose",
+            "logp": -17.980547
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.1285377e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.09747
+          },
+          {
+            "token": "break",
+            "logp": -21.406122
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 9.713694e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -19.60161
+          },
+          {
+            "token": "aks",
+            "logp": -20.71771
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1653,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.99978485637331,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.00043146685,
+        "alternatives": [
+          {
+            "token": "Cross",
+            "logp": -8.123127
+          },
+          {
+            "token": "G",
+            "logp": -8.910795
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 1.1333032e-06,
+        "alternatives": [
+          {
+            "token": " Finch",
+            "logp": -16.49114
+          },
+          {
+            "token": "itch",
+            "logp": -17.77356
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1654,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9408886951136191,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.24372724,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -1.5326982
+          },
+          {
+            "token": "Pine",
+            "logp": -8.145844
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 3.1050295e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -15.935998
+          },
+          {
+            "token": "rose",
+            "logp": -17.56515
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.3662502e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.551245
+          },
+          {
+            "token": "break",
+            "logp": -20.799858
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.0486692e-06,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -19.788303
+          },
+          {
+            "token": "ek",
+            "logp": -19.961163
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1655,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.8459874215671979,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.66900635,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -0.71811104
+          },
+          {
+            "token": "Pine",
+            "logp": -9.675525
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.2903474e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -15.923411
+          },
+          {
+            "token": "rose",
+            "logp": -17.305801
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 8.009374e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -19.794579
+          },
+          {
+            "token": "break",
+            "logp": -19.903635
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.1082739e-06,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -19.169495
+          },
+          {
+            "token": "ek",
+            "logp": -19.51331
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1656,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9808439852628105,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.07736984,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -2.6061213
+          },
+          {
+            "token": "Pine",
+            "logp": -7.434265
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 9.560026e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -17.03087
+          },
+          {
+            "token": "ull",
+            "logp": -17.634806
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 5.6251884e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.85263
+          },
+          {
+            "token": "break",
+            "logp": -21.868073
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 8.4750354e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.174477
+          },
+          {
+            "token": "ack",
+            "logp": -21.65954
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1657,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.7754002653451343,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.50875217,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -0.9286817
+          },
+          {
+            "token": "Pine",
+            "logp": -5.632089
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 3.4691766e-07,
+        "alternatives": [
+          {
+            "token": " Finch",
+            "logp": -15.745341
+          },
+          {
+            "token": "ich",
+            "logp": -16.599052
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1658,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.8573280347231561,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.30787036,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -1.3334441
+          },
+          {
+            "token": "Pine",
+            "logp": -6.544578
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 1.0346994e-06,
+        "alternatives": [
+          {
+            "token": "lin",
+            "logp": -14.964414
+          },
+          {
+            "token": " Finch",
+            "logp": -16.604618
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1659,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.8654201234515847,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.5781605,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -0.8236897
+          },
+          {
+            "token": "Pine",
+            "logp": -8.327865
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.2032688e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -16.086853
+          },
+          {
+            "token": "rose",
+            "logp": -16.667667
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -2.603978e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.766975
+          },
+          {
+            "token": "beck",
+            "logp": -21.106306
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.1082739e-06,
+        "alternatives": [
+          {
+            "token": "ack",
+            "logp": -20.795256
+          },
+          {
+            "token": "aks",
+            "logp": -20.883738
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1660,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.8586549641016554,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.60955787,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -0.7852895
+          },
+          {
+            "token": "Pine",
+            "logp": -7.84097
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.907589e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.673882
+          },
+          {
+            "token": "rose",
+            "logp": -18.99175
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 7.804483e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.59154
+          },
+          {
+            "token": "break",
+            "logp": -20.684204
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.7448328e-06,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -20.331205
+          },
+          {
+            "token": "ek",
+            "logp": -20.595646
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1661,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9999548067307465,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -8.845143e-05,
+        "alternatives": [
+          {
+            "token": "Pine",
+            "logp": -9.470814
+          },
+          {
+            "token": "G",
+            "logp": -11.297668
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -1.937151e-06,
+        "alternatives": [
+          {
+            "token": " Finch",
+            "logp": -15.663314
+          },
+          {
+            "token": "ich",
+            "logp": -17.19313
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1662,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9437250230683866,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.23168927,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -1.5757959
+          },
+          {
+            "token": "Pine",
+            "logp": -11.40931
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 5.662441e-07,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.51953
+          },
+          {
+            "token": "rose",
+            "logp": -17.983032
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.7783175e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.186365
+          },
+          {
+            "token": "beck",
+            "logp": -21.386017
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 3.1478703e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -17.722784
+          },
+          {
+            "token": "aks",
+            "logp": -20.549208
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1663,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.8792966743060735,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.5145395,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -0.911062
+          },
+          {
+            "token": "Pine",
+            "logp": -9.811582
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.6198104e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -16.806572
+          },
+          {
+            "token": "rose",
+            "logp": -17.469145
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.747642e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.915804
+          },
+          {
+            "token": "break",
+            "logp": -21.685537
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.4333054e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -17.649067
+          },
+          {
+            "token": "ack",
+            "logp": -20.402267
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1664,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9966720095959217,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.013332676,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -4.333531
+          },
+          {
+            "token": " Gros",
+            "logp": -9.75902
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -3.669411e-07,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -16.49231
+          },
+          {
+            "token": "rose",
+            "logp": -18.322308
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.9874424e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -21.213789
+          },
+          {
+            "token": "peak",
+            "logp": -21.476377
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 8.684583e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -19.62614
+          },
+          {
+            "token": "ack",
+            "logp": -19.96953
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1665,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9886923443323401,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.045489203,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -3.1136065
+          },
+          {
+            "token": " Gros",
+            "logp": -10.533771
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -1.3317913e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.602095
+          },
+          {
+            "token": "rose",
+            "logp": -18.15809
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 7.0407987e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.326996
+          },
+          {
+            "token": "break",
+            "logp": -21.756977
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.5376136e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.578266
+          },
+          {
+            "token": "aks",
+            "logp": -20.75616
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1666,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9567296887087859,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.17694427,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -1.8201537
+          },
+          {
+            "token": "Pine",
+            "logp": -8.976499
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.075918e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -15.988989
+          },
+          {
+            "token": "ras",
+            "logp": -18.45235
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.9206276e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.819101
+          },
+          {
+            "token": "break",
+            "logp": -21.49428
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.7359853e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.543303
+          },
+          {
+            "token": "ack",
+            "logp": -21.562943
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1667,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9968908805213266,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.012456961,
+        "alternatives": [
+          {
+            "token": "Pine",
+            "logp": -4.4030743
+          },
+          {
+            "token": "F",
+            "logp": -9.157942
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -1.3969839e-09,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -15.114098
+          },
+          {
+            "token": "rose",
+            "logp": -18.895376
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 7.9348683e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.900368
+          },
+          {
+            "token": "break",
+            "logp": -20.931248
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 3.17581e-07,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -20.804611
+          },
+          {
+            "token": "ek",
+            "logp": -20.922403
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1668,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9999722167057858,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -5.548261e-05,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -10.084995
+          },
+          {
+            "token": "Pine",
+            "logp": -11.520633
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -8.4750354e-08,
+        "alternatives": [
+          {
+            "token": "itch",
+            "logp": -17.804935
+          },
+          {
+            "token": " Finch",
+            "logp": -17.822514
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1669,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9780812076474641,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.08865579,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -2.468672
+          },
+          {
+            "token": "Pine",
+            "logp": -9.093088
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.359731e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.271412
+          },
+          {
+            "token": "rose",
+            "logp": -17.736652
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.5853515e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.46094
+          },
+          {
+            "token": "break",
+            "logp": -21.738548
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.532957e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -18.573156
+          },
+          {
+            "token": "aks",
+            "logp": -20.381998
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1670,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9999964563238788,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -3.5651028e-06,
+        "alternatives": [
+          {
+            "token": "Pine",
+            "logp": -12.989666
+          },
+          {
+            "token": "**",
+            "logp": -13.483089
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -3.522262e-06,
+        "alternatives": [
+          {
+            "token": " Finch",
+            "logp": -14.940954
+          },
+          {
+            "token": "ich",
+            "logp": -15.939928
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1671,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9427082569349859,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.23599428,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -1.559618
+          },
+          {
+            "token": "Pine",
+            "logp": -10.138935
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -9.201467e-07,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.581322
+          },
+          {
+            "token": "rose",
+            "logp": -17.968857
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.3229437e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.91109
+          },
+          {
+            "token": "break",
+            "logp": -21.756975
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.899898e-07,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -20.459524
+          },
+          {
+            "token": "ek",
+            "logp": -20.81268
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1672,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.9585975944258491,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.084569186,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -2.520097
+          },
+          {
+            "token": "Pine",
+            "logp": -7.360112
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": 1.3825484e-06,
+        "alternatives": [
+          {
+            "token": " Finch",
+            "logp": -14.777165
+          },
+          {
+            "token": "ich",
+            "logp": -16.810078
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1673,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9990256535842017,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.0038936809,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -5.595954
+          },
+          {
+            "token": "Pine",
+            "logp": -8.808524
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -2.8796494e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.473806
+          },
+          {
+            "token": "rose",
+            "logp": -17.96204
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -3.1627715e-06,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -21.486425
+          },
+          {
+            "token": "peak",
+            "logp": -21.578253
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 4.377216e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.175564
+          },
+          {
+            "token": "aks",
+            "logp": -20.732746
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1674,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9006316337671197,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.41863477,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -1.0731243
+          },
+          {
+            "token": "Pine",
+            "logp": -9.42639
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 5.895272e-07,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -16.896843
+          },
+          {
+            "token": "rose",
+            "logp": -17.354488
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.7471611e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.363052
+          },
+          {
+            "token": "break",
+            "logp": -20.594706
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.4156103e-07,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -19.192757
+          },
+          {
+            "token": "ek",
+            "logp": -20.032143
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1675,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000008345817832,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 2.7380884e-07,
+        "alternatives": [
+          {
+            "token": "Pine",
+            "logp": -13.70084
+          },
+          {
+            "token": "F",
+            "logp": -13.917976
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.2577511e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.417175
+          },
+          {
+            "token": "rose",
+            "logp": -17.910744
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.6042184e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.48903
+          },
+          {
+            "token": "beck",
+            "logp": -21.156588
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": -1.7974526e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.157486
+          },
+          {
+            "token": "ack",
+            "logp": -21.398102
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1676,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.893823887113273,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.22441426,
+        "alternatives": [
+          {
+            "token": "Wood",
+            "logp": -2.0071788
+          },
+          {
+            "token": "Tan",
+            "logp": -3.534614
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -7.877499e-05,
+        "alternatives": [
+          {
+            "token": "lick",
+            "logp": -9.486667
+          },
+          {
+            "token": "lin",
+            "logp": -14.145753
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1677,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.995449754393706,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.018244436,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -4.046536
+          },
+          {
+            "token": "Pine",
+            "logp": -7.5077643
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 9.760261e-07,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -16.710796
+          },
+          {
+            "token": "rose",
+            "logp": -17.823933
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.7788261e-07,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -20.446638
+          },
+          {
+            "token": "peak",
+            "logp": -20.501156
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 7.641502e-07,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -20.75002
+          },
+          {
+            "token": "ack",
+            "logp": -21.077993
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1678,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9972719672663125,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -0.010929475,
+        "alternatives": [
+          {
+            "token": "F",
+            "logp": -4.5335374
+          },
+          {
+            "token": "Pine",
+            "logp": -9.211166
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.3767352e-06,
+        "alternatives": [
+          {
+            "token": "ull",
+            "logp": -17.3785
+          },
+          {
+            "token": "rose",
+            "logp": -18.578716
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -3.1534582e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.054052
+          },
+          {
+            "token": "beck",
+            "logp": -20.789259
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 3.2093376e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.947842
+          },
+          {
+            "token": "ack",
+            "logp": -21.734198
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1679,
+    "seed": 1,
+    "final_label": "Finch",
+    "confidence_score": 0.8641303776099298,
+    "logprobs": [
+      {
+        "token": "F",
+        "logp": -0.29206258,
+        "alternatives": [
+          {
+            "token": "G",
+            "logp": -1.3783224
+          },
+          {
+            "token": "Cross",
+            "logp": -6.9946756
+          }
+        ]
+      },
+      {
+        "token": "inch",
+        "logp": -6.631017e-07,
+        "alternatives": [
+          {
+            "token": "itch",
+            "logp": -16.3294
+          },
+          {
+            "token": "lin",
+            "logp": -16.46019
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1680,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.000000598374909,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 5.8300793e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.663676
+          },
+          {
+            "token": "Rose",
+            "logp": -16.36772
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.9744039e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -16.925247
+          },
+          {
+            "token": "ras",
+            "logp": -19.025545
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.1473894e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -21.40898
+          },
+          {
+            "token": "peak",
+            "logp": -21.905096
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.76044e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -18.952763
+          },
+          {
+            "token": "ack",
+            "logp": -21.33899
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1681,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000010241061168,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -2.9290095e-07,
+        "alternatives": [
+          {
+            "token": "Rose",
+            "logp": -13.731703
+          },
+          {
+            "token": " Gros",
+            "logp": -14.158266
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -6.519258e-08,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -16.48297
+          },
+          {
+            "token": "rosc",
+            "logp": -18.79805
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.6172569e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.413767
+          },
+          {
+            "token": "beck",
+            "logp": -21.613518
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 8.37259e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.062782
+          },
+          {
+            "token": "ack",
+            "logp": -21.450739
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1682,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000002693850938,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -1.354143e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.627906
+          },
+          {
+            "token": "Rose",
+            "logp": -16.070606
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.7993152e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -16.923462
+          },
+          {
+            "token": " Gros",
+            "logp": -18.698292
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.6391277e-07,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -20.693655
+          },
+          {
+            "token": "break",
+            "logp": -20.739943
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 4.6845526e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.657585
+          },
+          {
+            "token": "ack",
+            "logp": -21.801504
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1683,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999995725230164,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -3.4738332e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -15.036164
+          },
+          {
+            "token": "Rose",
+            "logp": -15.726339
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 1.5571713e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -17.272547
+          },
+          {
+            "token": " Gros",
+            "logp": -19.178171
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -2.1327287e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -21.512644
+          },
+          {
+            "token": "beck",
+            "logp": -21.605925
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.3394823e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -20.934532
+          },
+          {
+            "token": "aks",
+            "logp": -21.053715
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1684,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999995066902166,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -3.028661e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.313308
+          },
+          {
+            "token": "Rose",
+            "logp": -16.099024
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -1.3634562e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -16.17969
+          },
+          {
+            "token": "rosc",
+            "logp": -18.342838
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -3.9674342e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -20.58679
+          },
+          {
+            "token": "beck",
+            "logp": -21.246212
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.815621e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -18.32524
+          },
+          {
+            "token": "ack",
+            "logp": -20.545727
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1685,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000019236486353,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 2.3283064e-07,
+        "alternatives": [
+          {
+            "token": "Rose",
+            "logp": -14.773549
+          },
+          {
+            "token": " Gros",
+            "logp": -14.773549
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 3.0007213e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.870096
+          },
+          {
+            "token": " Gros",
+            "logp": -19.61395
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.3769757e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.637625
+          },
+          {
+            "token": "peak",
+            "logp": -20.977558
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.0840595e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.117798
+          },
+          {
+            "token": "aks",
+            "logp": -22.002577
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1686,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000008661303654,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 3.790483e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.801712
+          },
+          {
+            "token": "Rose",
+            "logp": -15.081631
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.5629997e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -17.700285
+          },
+          {
+            "token": "ras",
+            "logp": -19.088852
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.4901161e-08,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -22.468842
+          },
+          {
+            "token": "break",
+            "logp": -22.699171
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 5.075708e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.09446
+          },
+          {
+            "token": "aks",
+            "logp": -21.33518
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1687,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.999999701743972,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -2.2593886e-06,
+        "alternatives": [
+          {
+            "token": "Rose",
+            "logp": -14.829391
+          },
+          {
+            "token": " Gros",
+            "logp": -15.271257
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -8.5122883e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -16.502068
+          },
+          {
+            "token": "rosc",
+            "logp": -18.407066
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.1650845e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.249525
+          },
+          {
+            "token": "beck",
+            "logp": -21.295975
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 7.5250864e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.31814
+          },
+          {
+            "token": "aks",
+            "logp": -22.108423
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1688,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000017345897545,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 3.138557e-06,
+        "alternatives": [
+          {
+            "token": "Rose",
+            "logp": -14.943975
+          },
+          {
+            "token": " Gros",
+            "logp": -15.283091
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.2184104e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -16.824043
+          },
+          {
+            "token": " Gros",
+            "logp": -18.348246
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -2.0451844e-06,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -22.338112
+          },
+          {
+            "token": "peak",
+            "logp": -22.39916
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 3.62657e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.666735
+          },
+          {
+            "token": "aks",
+            "logp": -21.940872
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1689,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999993103558779,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 3.594905e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.958843
+          },
+          {
+            "token": "Rose",
+            "logp": -15.796419
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -1.9446015e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -17.188707
+          },
+          {
+            "token": " Gros",
+            "logp": -18.955034
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -1.8812716e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -22.418812
+          },
+          {
+            "token": "break",
+            "logp": -22.541386
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 7.0780516e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.27492
+          },
+          {
+            "token": "aks",
+            "logp": -22.21366
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1690,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999985394544441,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -3.4458935e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.938799
+          },
+          {
+            "token": "Rose",
+            "logp": -15.728013
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -1.5646219e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -19.238121
+          },
+          {
+            "token": " Gros",
+            "logp": -20.29223
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -3.265217e-06,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -21.357256
+          },
+          {
+            "token": "break",
+            "logp": -21.635435
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.0253862e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.744616
+          },
+          {
+            "token": "aks",
+            "logp": -21.805134
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1691,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000015031557448,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -5.5879354e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -13.713145
+          },
+          {
+            "token": "**",
+            "logp": -16.18362
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.1588057e-06,
+        "alternatives": [
+          {
+            "token": "rosc",
+            "logp": -18.64815
+          },
+          {
+            "token": "ras",
+            "logp": -18.663692
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.797693e-06,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -20.219477
+          },
+          {
+            "token": "peak",
+            "logp": -21.147264
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.6149133e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.239246
+          },
+          {
+            "token": "aks",
+            "logp": -21.844118
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1692,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000008363280246,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 7.469207e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -15.231828
+          },
+          {
+            "token": "Rose",
+            "logp": -16.422428
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 7.599592e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.508644
+          },
+          {
+            "token": " Gros",
+            "logp": -19.709713
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 1.0346994e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -22.497196
+          },
+          {
+            "token": "break",
+            "logp": -22.742186
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 8.037314e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.24189
+          },
+          {
+            "token": "ack",
+            "logp": -22.001907
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1693,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000023144556784,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 1.1008233e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -13.781843
+          },
+          {
+            "token": "Tan",
+            "logp": -14.537517
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.7739443e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -17.526344
+          },
+          {
+            "token": "ras",
+            "logp": -20.53112
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 2.734363e-06,
+        "alternatives": [
+          {
+            "token": "break",
+            "logp": -20.275843
+          },
+          {
+            "token": "beck",
+            "logp": -21.334345
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 2.6486814e-06,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -20.336931
+          },
+          {
+            "token": "ek",
+            "logp": -21.039442
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1694,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000002882443766,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -3.637746e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.463752
+          },
+          {
+            "token": "Rose",
+            "logp": -15.637886
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 3.5148114e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -17.254791
+          },
+          {
+            "token": "rosc",
+            "logp": -18.91182
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 5.727634e-07,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -22.199608
+          },
+          {
+            "token": "peak",
+            "logp": -22.32226
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 7.0314854e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.442005
+          },
+          {
+            "token": "aks",
+            "logp": -22.049126
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1695,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000009820801072,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 1.1362135e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -15.874837
+          },
+          {
+            "token": "Cardinal",
+            "logp": -17.17893
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -1.5087426e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -16.629759
+          },
+          {
+            "token": "ras",
+            "logp": -18.810673
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.3844262e-06,
+        "alternatives": [
+          {
+            "token": "beck",
+            "logp": -23.812895
+          },
+          {
+            "token": "break",
+            "logp": -24.47784
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 9.164214e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.30459
+          },
+          {
+            "token": "ack",
+            "logp": -22.288671
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1696,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000011294620879,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 1.8337741e-06,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -15.018957
+          },
+          {
+            "token": "Gross",
+            "logp": -17.222944
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.540648e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -16.436403
+          },
+          {
+            "token": "rosc",
+            "logp": -18.630535
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.0845404e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -22.053173
+          },
+          {
+            "token": "break",
+            "logp": -22.499203
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": -2.9411167e-06,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.755234
+          },
+          {
+            "token": "aks",
+            "logp": -22.059484
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1697,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000001683365642,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": 4.8521906e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -14.808173
+          },
+          {
+            "token": "Rose",
+            "logp": -15.533125
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": -7.469207e-07,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -18.481226
+          },
+          {
+            "token": "ras",
+            "logp": -19.988577
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": -4.1909516e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.852215
+          },
+          {
+            "token": "break",
+            "logp": -22.204813
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 1.354143e-06,
+        "alternatives": [
+          {
+            "token": "aks",
+            "logp": -22.215252
+          },
+          {
+            "token": "াক",
+            "logp": -22.415031
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1698,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 0.9999998967396119,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -5.4575503e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -15.447
+          },
+          {
+            "token": "Rose",
+            "logp": -15.7347555
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 7.0780516e-08,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -17.523779
+          },
+          {
+            "token": " Gros",
+            "logp": -19.257786
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 7.7812e-07,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.951092
+          },
+          {
+            "token": "beck",
+            "logp": -22.165283
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": -7.1618706e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -21.783804
+          },
+          {
+            "token": "aks",
+            "logp": -22.365936
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 1699,
+    "seed": 1,
+    "final_label": "Grosbeak",
+    "confidence_score": 1.0000016614808627,
+    "logprobs": [
+      {
+        "token": "G",
+        "logp": -3.7625432e-07,
+        "alternatives": [
+          {
+            "token": " Gros",
+            "logp": -15.65207
+          },
+          {
+            "token": "Rose",
+            "logp": -16.05342
+          }
+        ]
+      },
+      {
+        "token": "ros",
+        "logp": 2.3394823e-06,
+        "alternatives": [
+          {
+            "token": "rose",
+            "logp": -16.958189
+          },
+          {
+            "token": "rosc",
+            "logp": -19.271688
+          }
+        ]
+      },
+      {
+        "token": "be",
+        "logp": 3.8556755e-06,
+        "alternatives": [
+          {
+            "token": "peak",
+            "logp": -21.386332
+          },
+          {
+            "token": "beck",
+            "logp": -21.96545
+          }
+        ]
+      },
+      {
+        "token": "ak",
+        "logp": 8.2701445e-07,
+        "alternatives": [
+          {
+            "token": "ek",
+            "logp": -18.104616
+          },
+          {
+            "token": "ack",
+            "logp": -21.033367
+          }
+        ]
+      }
+    ]
+  }
+]

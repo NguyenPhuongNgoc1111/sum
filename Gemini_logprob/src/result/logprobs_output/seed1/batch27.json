@@ -1,0 +1,4862 @@
+[
+  {
+    "image_id": 2600,
+    "seed": 1,
+    "final_label": "Mallard",
+    "confidence_score": 1.0000015930285189,
+    "logprobs": [
+      {
+        "token": "Mall",
+        "logp": 2.2044405e-06,
+        "alternatives": [
+          {
+            "token": " Mall",
+            "logp": -16.228004
+          },
+          {
+            "token": "Duck",
+            "logp": -18.144361
+          }
+        ]
+      },
+      {
+        "token": "ard",
+        "logp": 9.81614e-07,
+        "alternatives": [
+          {
+            "token": "lard",
+            "logp": -22.466248
+          },
+          {
+            "token": "ards",
+            "logp": -23.410202
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2601,
+    "seed": 1,
+    "final_label": "Mallard",
+    "confidence_score": 1.000000961299962,
+    "logprobs": [
+      {
+        "token": "Mall",
+        "logp": 7.180497e-07,
+        "alternatives": [
+          {
+            "token": " Mall",
+            "logp": -16.598633
+          },
+          {
+            "token": "Duck",
+            "logp": -17.852142
+          }
+        ]
+      },
+      {
+        "token": "ard",
+        "logp": 1.2045493e-06,
+        "alternatives": [
+          {
+            "token": "lard",
+            "logp": -22.301245
+          },
+          {
+            "token": "ards",
+            "logp": -22.422153
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2602,
+    "seed": 1,
+    "final_label": "Mallard",
+    "confidence_score": 1.0000022410556613,
+    "logprobs": [
+      {
+        "token": "Mall",
+        "logp": 8.493662e-07,
+        "alternatives": [
+          {
+            "token": " Mall",
+            "logp": -16.812475
+          },
+          {
+            "token": "Gad",
+            "logp": -17.386084
+          }
+        ]
+      },
+      {
+        "token": "ard",
+        "logp": 3.6327401e-06,
+        "alternatives": [
+          {
+            "token": "lard",
+            "logp": -22.933176
+          },
+          {
+            "token": "ards",
+            "logp": -23.11591
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2603,
+    "seed": 1,
+    "final_label": "Mallard",
+    "confidence_score": 1.0000013187536305,
+    "logprobs": [
+      {
+        "token": "Mall",
+        "logp": 2.6077032e-06,
+        "alternatives": [
+          {
+            "token": " Mall",
+            "logp": -16.379244
+          },
+          {
+            "token": "Duck",
+            "logp": -18.479582
+          }
+        ]
+      },
+      {
+        "token": "ard",
+        "logp": 2.9802322e-08,
+        "alternatives": [
+          {
+            "token": "lard",
+            "logp": -22.378183
+          },
+          {
+            "token": "ards",
+            "logp": -22.804142
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2604,
+    "seed": 1,
+    "final_label": "Mallard",
+    "confidence_score": 1.0000013522812643,
+    "logprobs": [
+      {
+        "token": "Mall",
+        "logp": 1.2060627e-06,
+        "alternatives": [
+          {
+            "token": "Duck",
+            "logp": -14.763726
+          },
+          {
+            "token": "Gad",
+            "logp": -15.448566
+          }
+        ]
+      },
+      {
+        "token": "ard",
+        "logp": 1.498498e-06,
+        "alternatives": [
+          {
+            "token": "lard",
+            "logp": -21.376505
+          },
+          {
+            "token": "ards",
+            "logp": -21.496063
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2605,
+    "seed": 1,
+    "final_label": "Mallard",
+    "confidence_score": 1.000001919923293,
+    "logprobs": [
+      {
+        "token": "Mall",
+        "logp": 1.5962869e-06,
+        "alternatives": [
+          {
+            "token": " Mall",
+            "logp": -16.526514
+          },
+          {
+            "token": "Gad",
+            "logp": -16.709902
+          }
+        ]
+      },
+      {
+        "token": "ard",
+        "logp": 2.243556e-06,
+        "alternatives": [
+          {
+            "token": "lard",
+            "logp": -22.255573
+          },
+          {
+            "token": "ards",
+            "logp": -22.648052
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2606,
+    "seed": 1,
+    "final_label": "Mallard",
+    "confidence_score": 1.0000016950085164,
+    "logprobs": [
+      {
+        "token": "Mall",
+        "logp": 2.5811605e-06,
+        "alternatives": [
+          {
+            "token": " Mall",
+            "logp": -16.571558
+          },
+          {
+            "token": "Duck",
+            "logp": -18.282156
+          }
+        ]
+      },
+      {
+        "token": "ard",
+        "logp": 8.0885366e-07,
+        "alternatives": [
+          {
+            "token": "lard",
+            "logp": -21.652843
+          },
+          {
+            "token": "ards",
+            "logp": -21.863804
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2607,
+    "seed": 1,
+    "final_label": "Mallard",
+    "confidence_score": 1.0000021356995556,
+    "logprobs": [
+      {
+        "token": "Mall",
+        "logp": 6.3329935e-07,
+        "alternatives": [
+          {
+            "token": " Mall",
+            "logp": -17.30108
+          },
+          {
+            "token": "Duck",
+            "logp": -17.455292
+          }
+        ]
+      },
+      {
+        "token": "ard",
+        "logp": 3.6380952e-06,
+        "alternatives": [
+          {
+            "token": "lard",
+            "logp": -22.052002
+          },
+          {
+            "token": "ards",
+            "logp": -22.263395
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2608,
+    "seed": 1,
+    "final_label": "Mallard",
+    "confidence_score": 1.0000022472838752,
+    "logprobs": [
+      {
+        "token": "Mall",
+        "logp": 3.6563724e-06,
+        "alternatives": [
+          {
+            "token": " Mall",
+            "logp": -16.595207
+          },
+          {
+            "token": "Duck",
+            "logp": -17.619026
+          }
+        ]
+      },
+      {
+        "token": "ard",
+        "logp": 8.381903e-07,
+        "alternatives": [
+          {
+            "token": "lard",
+            "logp": -22.483055
+          },
+          {
+            "token": "ards",
+            "logp": -22.969545
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2609,
+    "seed": 1,
+    "final_label": "Mallard",
+    "confidence_score": 1.00000237487537,
+    "logprobs": [
+      {
+        "token": "Mall",
+        "logp": 3.1106174e-06,
+        "alternatives": [
+          {
+            "token": " Mall",
+            "logp": -15.976573
+          },
+          {
+            "token": "Duck",
+            "logp": -17.792498
+          }
+        ]
+      },
+      {
+        "token": "ard",
+        "logp": 1.6391277e-06,
+        "alternatives": [
+          {
+            "token": "lard",
+            "logp": -21.491531
+          },
+          {
+            "token": "ards",
+            "logp": -22.276434
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2610,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999999743110236,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -2.7450733e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.961532
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.513915
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -6.183982e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -13.68233
+          },
+          {
+            "token": " owl",
+            "logp": -17.783604
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 8.158386e-07,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -21.233162
+          },
+          {
+            "token": " lark",
+            "logp": -22.585878
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2611,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999972833357568,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -7.6154247e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -11.768913
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.99178
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -4.3902546e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -13.677261
+          },
+          {
+            "token": "ol",
+            "logp": -17.679352
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 3.8556755e-06,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -21.992104
+          },
+          {
+            "token": " lark",
+            "logp": -22.912973
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2612,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999972898549925,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -1.0197982e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.511654
+          },
+          {
+            "token": "Me",
+            "logp": -14.837436
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -7.356517e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -11.675922
+          },
+          {
+            "token": "ol",
+            "logp": -15.808136
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 2.4586916e-07,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.299963
+          },
+          {
+            "token": "ard",
+            "logp": -18.533287
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2613,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999987213337175,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": 1.3753306e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.852986
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.53748
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -6.6012144e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -11.689868
+          },
+          {
+            "token": " owl",
+            "logp": -16.989498
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 1.3898825e-06,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.389399
+          },
+          {
+            "token": "ard",
+            "logp": -18.8381
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2614,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999995828452036,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -2.3320317e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.980586
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.733374
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -1.4016405e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -13.283002
+          },
+          {
+            "token": " owl",
+            "logp": -17.361273
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 1.2207311e-06,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -19.103107
+          },
+          {
+            "token": "ard",
+            "logp": -19.954336
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2615,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.999999662240457,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -1.4272518e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.411054
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.513916
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -2.185814e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.940927
+          },
+          {
+            "token": " owl",
+            "logp": -16.885847
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 2.599787e-06,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.35947
+          },
+          {
+            "token": "ard",
+            "logp": -19.511934
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2616,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999992412828211,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -4.5597553e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.715385
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.848081
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": 2.644956e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.939848
+          },
+          {
+            "token": "ol",
+            "logp": -16.253704
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 2.0191073e-06,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -22.62664
+          },
+          {
+            "token": "l",
+            "logp": -23.063982
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2617,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999939641165694,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -1.8253922e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -14.078577
+          },
+          {
+            "token": " Meadow",
+            "logp": -15.200361
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -1.5538186e-05,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -10.888953
+          },
+          {
+            "token": " owl",
+            "logp": -16.655537
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": -7.4412674e-07,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.561058
+          },
+          {
+            "token": "ard",
+            "logp": -19.94892
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2618,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999971203547129,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -9.881333e-07,
+        "alternatives": [
+          {
+            "token": " Meadow",
+            "logp": -14.660678
+          },
+          {
+            "token": "L",
+            "logp": -15.06589
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -6.155111e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -11.960412
+          },
+          {
+            "token": " owl",
+            "logp": -15.898991
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": -1.495704e-06,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.294773
+          },
+          {
+            "token": "ard",
+            "logp": -19.118036
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2619,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999985274636737,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": 1.2805685e-09,
+        "alternatives": [
+          {
+            "token": " Meadow",
+            "logp": -14.030365
+          },
+          {
+            "token": "L",
+            "logp": -15.728185
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -5.4528937e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -11.838647
+          },
+          {
+            "token": " owl",
+            "logp": -16.564682
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 1.0340009e-06,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -21.532244
+          },
+          {
+            "token": " lark",
+            "logp": -22.984713
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2620,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999986594008553,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": 4.4575427e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.274004
+          },
+          {
+            "token": "M",
+            "logp": -14.239688
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -5.3048134e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.715706
+          },
+          {
+            "token": " owl",
+            "logp": -16.973736
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 8.37259e-07,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -19.21361
+          },
+          {
+            "token": "ard",
+            "logp": -19.306509
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2621,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999965410739654,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -3.343448e-06,
+        "alternatives": [
+          {
+            "token": "me",
+            "logp": -15.433614
+          },
+          {
+            "token": " Meadow",
+            "logp": -15.620951
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -7.3201954e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -11.675922
+          },
+          {
+            "token": " owl",
+            "logp": -15.627514
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 2.8684735e-07,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.482399
+          },
+          {
+            "token": "ard",
+            "logp": -19.500917
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2622,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.999998515899768,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": 2.0148e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.581511
+          },
+          {
+            "token": " Meadow",
+            "logp": -15.313343
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -3.6545098e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.341673
+          },
+          {
+            "token": " owl",
+            "logp": -17.38978
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": -2.8125942e-06,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -19.225855
+          },
+          {
+            "token": "ard",
+            "logp": -19.644785
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2623,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999977635865475,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -1.4374964e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.478017
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.162529
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -6.1830506e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -11.805156
+          },
+          {
+            "token": " owl",
+            "logp": -17.01867
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 9.1129914e-07,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.503105
+          },
+          {
+            "token": "ard",
+            "logp": -19.865004
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2624,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 1.0000016567466057,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": 1.3876706e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -14.913343
+          },
+          {
+            "token": " Meadow",
+            "logp": -15.081312
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": 2.216897e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -13.51764
+          },
+          {
+            "token": "ol",
+            "logp": -17.266624
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 1.3656681e-06,
+        "alternatives": [
+          {
+            "token": " lark",
+            "logp": -22.33965
+          },
+          {
+            "token": "arks",
+            "logp": -22.544624
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2625,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 1.000000711346343,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -2.11093e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -12.338278
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.220458
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": 3.7439167e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.755879
+          },
+          {
+            "token": " owl",
+            "logp": -17.602558
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 3.8705766e-06,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -21.988802
+          },
+          {
+            "token": " lark",
+            "logp": -23.198399
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2626,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999985499317513,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -5.289912e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.602769
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.218941
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -4.572794e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -13.28096
+          },
+          {
+            "token": " owl",
+            "logp": -17.347958
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 7.515773e-07,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -19.443075
+          },
+          {
+            "token": "ard",
+            "logp": -19.628805
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2627,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999987855561041,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -3.3974648e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -14.561922
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.688875
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -2.1830201e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.377171
+          },
+          {
+            "token": " owl",
+            "logp": -16.764582
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 1.937151e-06,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -20.222727
+          },
+          {
+            "token": "l",
+            "logp": -21.524435
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2628,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999997482324917,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": 8.4377825e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.648256
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.241731
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -1.2908131e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -13.269294
+          },
+          {
+            "token": " owl",
+            "logp": -16.930164
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": -3.0826777e-07,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -17.935156
+          },
+          {
+            "token": "ard",
+            "logp": -19.465168
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2629,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999992952218817,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -2.0149164e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -12.934391
+          },
+          {
+            "token": "M",
+            "logp": -14.124606
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -3.3527613e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.885767
+          },
+          {
+            "token": " owl",
+            "logp": -17.030924
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 3.2533426e-06,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -21.083902
+          },
+          {
+            "token": "ard",
+            "logp": -21.875477
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2630,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999975413114892,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -1.8253922e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -12.889349
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.242556
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -8.990988e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.016549
+          },
+          {
+            "token": " owl",
+            "logp": -17.143948
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 3.4403056e-06,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.314535
+          },
+          {
+            "token": "ard",
+            "logp": -18.934391
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2631,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999997870376061,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -3.7178397e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.939685
+          },
+          {
+            "token": " Meadow",
+            "logp": -15.232981
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -4.8056245e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.981538
+          },
+          {
+            "token": " owl",
+            "logp": -16.899666
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 3.5595149e-06,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.23222
+          },
+          {
+            "token": "ard",
+            "logp": -18.708403
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2632,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999987860217702,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -3.1576492e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -12.73748
+          },
+          {
+            "token": " Meadow",
+            "logp": -15.180813
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -4.0344894e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.721668
+          },
+          {
+            "token": " owl",
+            "logp": -16.742218
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 3.5502017e-06,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.22742
+          },
+          {
+            "token": "ard",
+            "logp": -19.760489
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2633,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999977281963636,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -4.131347e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -12.9097
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.342926
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -2.6654452e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.368261
+          },
+          {
+            "token": " owl",
+            "logp": -16.77372
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": -1.8626451e-08,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -21.278198
+          },
+          {
+            "token": " lark",
+            "logp": -22.157104
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2634,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 1.0000005795932414,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": 6.3329935e-07,
+        "alternatives": [
+          {
+            "token": " Meadow",
+            "logp": -14.082339
+          },
+          {
+            "token": "me",
+            "logp": -14.423971
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -1.7881393e-07,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -13.593473
+          },
+          {
+            "token": "ol",
+            "logp": -17.20209
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 1.2842938e-06,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.569368
+          },
+          {
+            "token": "ard",
+            "logp": -18.615728
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2635,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999994803221417,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -3.8277358e-07,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -13.699997
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.144333
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -1.8645078e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.824861
+          },
+          {
+            "token": " owl",
+            "logp": -16.557673
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 6.882474e-07,
+        "alternatives": [
+          {
+            "token": "arl",
+            "logp": -18.596483
+          },
+          {
+            "token": "ard",
+            "logp": -19.19839
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2636,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 1.0000002978680445,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": 1.3015233e-06,
+        "alternatives": [
+          {
+            "token": " Meadow",
+            "logp": -14.731965
+          },
+          {
+            "token": "L",
+            "logp": -14.84134
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -2.5164336e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.879854
+          },
+          {
+            "token": " owl",
+            "logp": -17.197832
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 2.1085143e-06,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -22.357586
+          },
+          {
+            "token": "l",
+            "logp": -22.583664
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2637,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 1.0000005795932279,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": -4.0512532e-07,
+        "alternatives": [
+          {
+            "token": " Meadow",
+            "logp": -13.29391
+          },
+          {
+            "token": "L",
+            "logp": -13.91777
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -1.5981495e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -13.679134
+          },
+          {
+            "token": " owl",
+            "logp": -17.662561
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 3.742054e-06,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -20.529264
+          },
+          {
+            "token": "ard",
+            "logp": -21.739843
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2638,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.9999984549371603,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": 2.0749867e-06,
+        "alternatives": [
+          {
+            "token": " Meadow",
+            "logp": -14.053002
+          },
+          {
+            "token": "L",
+            "logp": -14.402612
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -8.910894e-06,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -12.020733
+          },
+          {
+            "token": " owl",
+            "logp": -17.112589
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 2.2007152e-06,
+        "alternatives": [
+          {
+            "token": "arks",
+            "logp": -21.986343
+          },
+          {
+            "token": " lark",
+            "logp": -22.92662
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2639,
+    "seed": 1,
+    "final_label": "Meadowlark",
+    "confidence_score": 0.999998077131182,
+    "logprobs": [
+      {
+        "token": "Mead",
+        "logp": 1.007691e-06,
+        "alternatives": [
+          {
+            "token": "L",
+            "logp": -14.827553
+          },
+          {
+            "token": " Meadow",
+            "logp": -14.951576
+          }
+        ]
+      },
+      {
+        "token": "owl",
+        "logp": -1.0287389e-05,
+        "alternatives": [
+          {
+            "token": "ow",
+            "logp": -11.867719
+          },
+          {
+            "token": " owl",
+            "logp": -16.52935
+          }
+        ]
+      },
+      {
+        "token": "ark",
+        "logp": 3.511086e-06,
+        "alternatives": [
+          {
+            "token": "l",
+            "logp": -20.518494
+          },
+          {
+            "token": "arks",
+            "logp": -21.711437
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2640,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999377386763834,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -0.00019011647,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -8.596343
+          },
+          {
+            "token": "Duck",
+            "logp": -14.104086
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.2628734e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -18.96592
+          },
+          {
+            "token": "argar",
+            "logp": -21.916601
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 2.0638108e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.079191
+          },
+          {
+            "token": "enser",
+            "logp": -19.563314
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2641,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999995622784859,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -7.3574483e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.468873
+          },
+          {
+            "token": "Gre",
+            "logp": -14.75164
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 7.543713e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.87385
+          },
+          {
+            "token": "érg",
+            "logp": -22.23528
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -1.3317913e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.865221
+          },
+          {
+            "token": "enser",
+            "logp": -18.908363
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2642,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9986509360670967,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -0.0040539615,
+        "alternatives": [
+          {
+            "token": "Hood",
+            "logp": -5.6606627
+          },
+          {
+            "token": "Gad",
+            "logp": -8.041196
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.213063e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -18.585419
+          },
+          {
+            "token": "argar",
+            "logp": -19.285679
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.715977e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.300165
+          },
+          {
+            "token": "enser",
+            "logp": -18.135498
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2643,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999996287128222,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.9129366e-06,
+        "alternatives": [
+          {
+            "token": "Hood",
+            "logp": -14.094954
+          },
+          {
+            "token": "**",
+            "logp": -14.943231
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -2.4475157e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.670221
+          },
+          {
+            "token": "argar",
+            "logp": -23.455418
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -5.7928264e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.10634
+          },
+          {
+            "token": "enser",
+            "logp": -20.097557
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2644,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.000002403261388,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 2.1733576e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.16501
+          },
+          {
+            "token": "mer",
+            "logp": -15.907029
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.4862162e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.928436
+          },
+          {
+            "token": "argar",
+            "logp": -22.016642
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.5502017e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.585215
+          },
+          {
+            "token": "enser",
+            "logp": -18.751339
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2645,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999993297583912,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -4.593283e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -12.3154
+          },
+          {
+            "token": "Hood",
+            "logp": -15.624148
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -9.359792e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -18.955444
+          },
+          {
+            "token": "argar",
+            "logp": -22.071552
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.5185367e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.955687
+          },
+          {
+            "token": "enser",
+            "logp": -19.474989
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2646,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999992171460731,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -3.3155084e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.744719
+          },
+          {
+            "token": "Gre",
+            "logp": -15.773914
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.3096724e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.476439
+          },
+          {
+            "token": "argar",
+            "logp": -22.45858
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -3.427267e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.64533
+          },
+          {
+            "token": "enser",
+            "logp": -20.075773
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2647,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000005994614696,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -3.8091093e-07,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -13.88892
+          },
+          {
+            "token": "<ctrl100>",
+            "logp": -15.655262
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.091991e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -18.559204
+          },
+          {
+            "token": "ouser",
+            "logp": -22.210989
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.8700957e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.402292
+          },
+          {
+            "token": "enser",
+            "logp": -19.009954
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2648,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000013758748465,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 8.586794e-07,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -14.538168
+          },
+          {
+            "token": "**",
+            "logp": -15.047148
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.3003668e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -18.88927
+          },
+          {
+            "token": "argar",
+            "logp": -21.38277
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 9.685755e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.787825
+          },
+          {
+            "token": "enser",
+            "logp": -19.60703
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2649,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.000000366320267,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -7.543713e-07,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -12.979143
+          },
+          {
+            "token": "Gad",
+            "logp": -14.627906
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 8.298084e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.543335
+          },
+          {
+            "token": "argar",
+            "logp": -22.102549
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.0235235e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.883528
+          },
+          {
+            "token": "enser",
+            "logp": -18.682688
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2650,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999991380613381,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -1.6768463e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -14.4128475
+          },
+          {
+            "token": "**",
+            "logp": -14.579069
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -2.6151538e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -18.945696
+          },
+          {
+            "token": "argar",
+            "logp": -21.540428
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.706183e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.946882
+          },
+          {
+            "token": "enser",
+            "logp": -18.565683
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2651,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999999546756344,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -5.569309e-07,
+        "alternatives": [
+          {
+            "token": "Hood",
+            "logp": -13.47368
+          },
+          {
+            "token": "**",
+            "logp": -14.77355
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -2.220273e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.398588
+          },
+          {
+            "token": " Mer",
+            "logp": -23.366297
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 2.6412308e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.924894
+          },
+          {
+            "token": "enser",
+            "logp": -19.99778
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2652,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000003278255871,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -1.5720725e-06,
+        "alternatives": [
+          {
+            "token": "Hood",
+            "logp": -14.132579
+          },
+          {
+            "token": "<ctrl100>",
+            "logp": -16.346409
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.8291175e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.750116
+          },
+          {
+            "token": "anser",
+            "logp": -22.962273
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 7.264316e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.370014
+          },
+          {
+            "token": "enser",
+            "logp": -20.434713
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2653,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999986477205143,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -8.719042e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -12.814118
+          },
+          {
+            "token": "Hood",
+            "logp": -12.920236
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.7213246e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -18.624794
+          },
+          {
+            "token": "argar",
+            "logp": -21.255833
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.9408762e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.401949
+          },
+          {
+            "token": "enser",
+            "logp": -18.914955
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2654,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.000002125280375,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -5.3830445e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.663346
+          },
+          {
+            "token": "Gre",
+            "logp": -15.5676155
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.6545098e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.563839
+          },
+          {
+            "token": "argar",
+            "logp": -22.257437
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.259629e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.022362
+          },
+          {
+            "token": "enser",
+            "logp": -19.324976
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2655,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000005342688594,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -1.8496066e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -13.08005
+          },
+          {
+            "token": "Hood",
+            "logp": -15.281042
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 8.9313835e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -18.398203
+          },
+          {
+            "token": "argar",
+            "logp": -21.38638
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 2.5592744e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.441004
+          },
+          {
+            "token": "enser",
+            "logp": -19.442434
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2656,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000003430371922,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -3.9311126e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -12.540536
+          },
+          {
+            "token": "Duck",
+            "logp": -16.026594
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.1920929e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.965448
+          },
+          {
+            "token": "argar",
+            "logp": -22.343401
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.7681311e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.21778
+          },
+          {
+            "token": "enser",
+            "logp": -20.008675
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2657,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000004355485281,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -4.286878e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -13.264828
+          },
+          {
+            "token": "Gre",
+            "logp": -13.8070545
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.0957162e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.301384
+          },
+          {
+            "token": "argar",
+            "logp": -22.838682
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 2.4978071e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.26094
+          },
+          {
+            "token": "enser",
+            "logp": -19.24931
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2658,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999986685199531,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -9.489246e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -11.742844
+          },
+          {
+            "token": "Hood",
+            "logp": -13.557641
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.8123537e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.518711
+          },
+          {
+            "token": "egg",
+            "logp": -22.461836
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.6824495e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.88008
+          },
+          {
+            "token": "enser",
+            "logp": -18.65786
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2659,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9998834831231352,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -0.0003521014,
+        "alternatives": [
+          {
+            "token": "Gad",
+            "logp": -8.131104
+          },
+          {
+            "token": "Gre",
+            "logp": -10.79596
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.606772e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.281494
+          },
+          {
+            "token": "argar",
+            "logp": -20.205593
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -7.636845e-08,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.324623
+          },
+          {
+            "token": "enser",
+            "logp": -19.133467
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2660,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999948612857933,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -1.7222948e-05,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -11.048268
+          },
+          {
+            "token": "Duck",
+            "logp": -13.879701
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.7939677e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -18.26399
+          },
+          {
+            "token": "argar",
+            "logp": -21.213337
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.527369e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.354712
+          },
+          {
+            "token": "enser",
+            "logp": -19.831362
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2661,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999994096968609,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -3.9543957e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -13.031121
+          },
+          {
+            "token": "Gad",
+            "logp": -13.724849
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 7.8836456e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.209702
+          },
+          {
+            "token": "argar",
+            "logp": -21.770092
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.3951212e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.687143
+          },
+          {
+            "token": "enser",
+            "logp": -19.49533
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2662,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999993033709493,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -2.6971102e-06,
+        "alternatives": [
+          {
+            "token": "Hood",
+            "logp": -14.218105
+          },
+          {
+            "token": "**",
+            "logp": -14.6074705
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -4.6938658e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.473536
+          },
+          {
+            "token": "argar",
+            "logp": -22.173386
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.0766089e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.297073
+          },
+          {
+            "token": "enser",
+            "logp": -19.652931
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2663,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000007307780503,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -6.6217035e-07,
+        "alternatives": [
+          {
+            "token": "Hood",
+            "logp": -14.2910795
+          },
+          {
+            "token": "Gad",
+            "logp": -15.512463
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 9.564683e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.451902
+          },
+          {
+            "token": "argar",
+            "logp": -22.16452
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.8980354e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.573933
+          },
+          {
+            "token": "enser",
+            "logp": -19.368303
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2664,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000003993046132,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -1.8682331e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -12.297059
+          },
+          {
+            "token": "A",
+            "logp": -14.746012
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.0600779e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.752268
+          },
+          {
+            "token": "argar",
+            "logp": -22.47456
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 2.0060688e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.136946
+          },
+          {
+            "token": "enser",
+            "logp": -19.1105
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2665,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999728651201342,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -8.309819e-05,
+        "alternatives": [
+          {
+            "token": "Hood",
+            "logp": -9.621261
+          },
+          {
+            "token": "Gad",
+            "logp": -11.485344
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.224922e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.041117
+          },
+          {
+            "token": "argar",
+            "logp": -20.685287
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 4.6752393e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -18.020027
+          },
+          {
+            "token": "enser",
+            "logp": -19.132599
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2666,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999980245892844,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -8.596107e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -11.936163
+          },
+          {
+            "token": "Gad",
+            "logp": -13.083722
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 7.140916e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.060955
+          },
+          {
+            "token": "egg",
+            "logp": -22.74811
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.9557774e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.872644
+          },
+          {
+            "token": "enser",
+            "logp": -19.0381
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2667,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000000502914679,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -4.686415e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -12.669669
+          },
+          {
+            "token": "Hood",
+            "logp": -14.425873
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.2239983e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.46988
+          },
+          {
+            "token": "argar",
+            "logp": -21.880276
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 2.6132911e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.058508
+          },
+          {
+            "token": "enser",
+            "logp": -19.93988
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2668,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999991748484738,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -3.937632e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -12.73844
+          },
+          {
+            "token": "Gad",
+            "logp": -13.103879
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.5536865e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.773594
+          },
+          {
+            "token": "argar",
+            "logp": -21.809166
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -1.0915101e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.696468
+          },
+          {
+            "token": "enser",
+            "logp": -18.761654
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2669,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000001695007144,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -3.091991e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -14.736456
+          },
+          {
+            "token": "Gre",
+            "logp": -14.791241
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -5.494803e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.436632
+          },
+          {
+            "token": "argar",
+            "logp": -23.403378
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.3671815e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.26387
+          },
+          {
+            "token": "enser",
+            "logp": -19.358074
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2670,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000011026865412,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 3.3825636e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -15.561892
+          },
+          {
+            "token": "Gre",
+            "logp": -16.403336
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -2.9429793e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.448345
+          },
+          {
+            "token": " Mer",
+            "logp": -23.403378
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 2.1979213e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.387438
+          },
+          {
+            "token": "enser",
+            "logp": -18.999418
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2671,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000017011397468,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 2.7127098e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -16.81559
+          },
+          {
+            "token": "MER",
+            "logp": -17.023926
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.0309741e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.559715
+          },
+          {
+            "token": "anser",
+            "logp": -23.846573
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.359731e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.698462
+          },
+          {
+            "token": "enser",
+            "logp": -20.637627
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2672,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999905281838246,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -2.8859824e-05,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -11.025847
+          },
+          {
+            "token": "Gad",
+            "logp": -11.74115
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.254732e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -17.3068
+          },
+          {
+            "token": "argar",
+            "logp": -20.662462
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -1.8104911e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -18.514406
+          },
+          {
+            "token": "enser",
+            "logp": -20.170725
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2673,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000017344346042,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.2181699e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -14.463973
+          },
+          {
+            "token": "Gre",
+            "logp": -16.363705
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 5.727634e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.50916
+          },
+          {
+            "token": "argar",
+            "logp": -23.137901
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.412366e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.54501
+          },
+          {
+            "token": "enser",
+            "logp": -20.075241
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2674,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999993033709527,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -4.1909516e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -13.502342
+          },
+          {
+            "token": "Red",
+            "logp": -15.93405
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.7252903e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.619455
+          },
+          {
+            "token": "argar",
+            "logp": -23.686043
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.7285347e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.924013
+          },
+          {
+            "token": "enser",
+            "logp": -20.251318
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2675,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000007778098692,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -2.5704503e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -14.300084
+          },
+          {
+            "token": "Gre",
+            "logp": -15.093291
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.4468096e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.28037
+          },
+          {
+            "token": "anser",
+            "logp": -23.455162
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.4570694e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.086622
+          },
+          {
+            "token": "enser",
+            "logp": -20.741798
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2676,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000012194124435,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.3615936e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -15.86982
+          },
+          {
+            "token": "Red",
+            "logp": -16.016058
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.837049e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.58132
+          },
+          {
+            "token": "argar",
+            "logp": -23.750628
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -1.5404075e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.437756
+          },
+          {
+            "token": "enser",
+            "logp": -20.411474
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2677,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.000002234788597,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.7043203e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -16.027489
+          },
+          {
+            "token": "**",
+            "logp": -16.143381
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.719229e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.126383
+          },
+          {
+            "token": "argar",
+            "logp": -22.779057
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 2.280809e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.108244
+          },
+          {
+            "token": "enser",
+            "logp": -20.347563
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2678,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999993244809339,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 8.754432e-08,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -14.943978
+          },
+          {
+            "token": "mer",
+            "logp": -16.665129
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -2.1345913e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.855827
+          },
+          {
+            "token": "anser",
+            "logp": -22.145485
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 2.0489097e-08,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.042402
+          },
+          {
+            "token": "enser",
+            "logp": -20.571192
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2679,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000011712940526,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.6866252e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -15.552832
+          },
+          {
+            "token": "**",
+            "logp": -15.900477
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.7681311e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -21.698202
+          },
+          {
+            "token": "org",
+            "logp": -22.683302
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -1.9408762e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.76671
+          },
+          {
+            "token": "enser",
+            "logp": -19.171928
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2680,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000019708842323,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.3234094e-06,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -15.530839
+          },
+          {
+            "token": "**",
+            "logp": -15.764318
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.8562866e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.196112
+          },
+          {
+            "token": "argar",
+            "logp": -22.277496
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 7.3295087e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.663286
+          },
+          {
+            "token": "enser",
+            "logp": -20.040108
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2681,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999995396163193,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.6577542e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -14.104628
+          },
+          {
+            "token": "Gre",
+            "logp": -16.172525
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -1.3876706e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -18.816696
+          },
+          {
+            "token": "anser",
+            "logp": -22.016123
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -2.9001385e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.29646
+          },
+          {
+            "token": "enser",
+            "logp": -19.619574
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2682,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000005106753405,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -1.937151e-07,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -13.15268
+          },
+          {
+            "token": "Red",
+            "logp": -15.17796
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 8.7171793e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.938107
+          },
+          {
+            "token": "org",
+            "logp": -23.609228
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 8.540228e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.473833
+          },
+          {
+            "token": "enser",
+            "logp": -20.055576
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2683,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000014578313292,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -7.171184e-07,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -14.053924
+          },
+          {
+            "token": "MER",
+            "logp": -16.879719
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.6414713e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.254084
+          },
+          {
+            "token": "argar",
+            "logp": -23.220407
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.4491379e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.445194
+          },
+          {
+            "token": "enser",
+            "logp": -20.753965
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2684,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000005920108752,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.2340024e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -15.424291
+          },
+          {
+            "token": "mer",
+            "logp": -17.072086
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -3.201887e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.912394
+          },
+          {
+            "token": "argar",
+            "logp": -23.065609
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.7439167e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.529886
+          },
+          {
+            "token": "enser",
+            "logp": -20.84934
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2685,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000010054408355,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.8524006e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -17.687052
+          },
+          {
+            "token": "mer",
+            "logp": -17.86859
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 4.6007335e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.96514
+          },
+          {
+            "token": "argar",
+            "logp": -23.374083
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 7.0384704e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.967995
+          },
+          {
+            "token": "enser",
+            "logp": -20.033298
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2686,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000007062531828,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.0291114e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -16.085634
+          },
+          {
+            "token": "mer",
+            "logp": -17.180237
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -2.6896596e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.848043
+          },
+          {
+            "token": "ärg",
+            "logp": -22.73147
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.779307e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.403852
+          },
+          {
+            "token": "enser",
+            "logp": -19.474989
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2687,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.000000056810715,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.8719584e-07,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -15.013833
+          },
+          {
+            "token": "**",
+            "logp": -17.07864
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.8330833e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -21.615877
+          },
+          {
+            "token": "anser",
+            "logp": -23.797955
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -2.849847e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.875597
+          },
+          {
+            "token": "enser",
+            "logp": -19.26501
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2688,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000009671790244,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 5.2480027e-07,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -15.275208
+          },
+          {
+            "token": "**",
+            "logp": -16.579302
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 4.027039e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.22219
+          },
+          {
+            "token": "anser",
+            "logp": -22.32677
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -1.6503036e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -16.718035
+          },
+          {
+            "token": "enser",
+            "logp": -19.404537
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2689,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000003714426122,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 3.0035153e-07,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -14.701814
+          },
+          {
+            "token": "Gre",
+            "logp": -16.26632
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.827736e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.84742
+          },
+          {
+            "token": "argar",
+            "logp": -23.400955
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -3.0137599e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.416758
+          },
+          {
+            "token": "enser",
+            "logp": -20.052765
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2690,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000008186716351,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 3.172201e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -16.224619
+          },
+          {
+            "token": "**",
+            "logp": -16.581686
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -3.008172e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.953434
+          },
+          {
+            "token": "argar",
+            "logp": -23.980452
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 2.2919849e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.965607
+          },
+          {
+            "token": "enser",
+            "logp": -19.947538
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2691,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999982289364683,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -2.5331974e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -12.820689
+          },
+          {
+            "token": "Gre",
+            "logp": -15.660348
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -5.448237e-07,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.429047
+          },
+          {
+            "token": "org",
+            "logp": -23.242605
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -2.2351742e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.053349
+          },
+          {
+            "token": "enser",
+            "logp": -19.428495
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2692,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000022181800268,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 3.5129488e-06,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -16.031536
+          },
+          {
+            "token": "Gre",
+            "logp": -16.41792
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.450783e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.445858
+          },
+          {
+            "token": "argar",
+            "logp": -22.45538
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -3.091991e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -18.167852
+          },
+          {
+            "token": "enser",
+            "logp": -20.273645
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2693,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999987534254936,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -5.3648837e-06,
+        "alternatives": [
+          {
+            "token": "Gad",
+            "logp": -13.403567
+          },
+          {
+            "token": "Duck",
+            "logp": -14.024142
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.2212043e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.149654
+          },
+          {
+            "token": "argar",
+            "logp": -20.652973
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -5.9604645e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -18.057964
+          },
+          {
+            "token": "enser",
+            "logp": -19.293251
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2694,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.000000521851203,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -1.0095537e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -14.4323635
+          },
+          {
+            "token": "**",
+            "logp": -16.333845
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.0672957e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.129131
+          },
+          {
+            "token": "argar",
+            "logp": -22.89658
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.5078112e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.324781
+          },
+          {
+            "token": "enser",
+            "logp": -20.54043
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2695,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000021276862836,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 9.1828406e-07,
+        "alternatives": [
+          {
+            "token": "**",
+            "logp": -15.865745
+          },
+          {
+            "token": "Red",
+            "logp": -15.865745
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 2.1755695e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.22486
+          },
+          {
+            "token": "anser",
+            "logp": -22.26906
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.2891985e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.715042
+          },
+          {
+            "token": "enser",
+            "logp": -20.749369
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2696,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999997757065034,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 7.7765435e-08,
+        "alternatives": [
+          {
+            "token": "Gre",
+            "logp": -14.730798
+          },
+          {
+            "token": "Red",
+            "logp": -15.979241
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -1.7788261e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.175936
+          },
+          {
+            "token": "argar",
+            "logp": -22.850557
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 1.0281801e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.74952
+          },
+          {
+            "token": "enser",
+            "logp": -20.239367
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2697,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999994064372095,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": -1.763925e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -15.567616
+          },
+          {
+            "token": "**",
+            "logp": -16.577555
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 3.054738e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -19.655172
+          },
+          {
+            "token": "argar",
+            "logp": -22.77585
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -3.0715019e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.166536
+          },
+          {
+            "token": "enser",
+            "logp": -20.128132
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2698,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 0.9999993576980729,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 1.7797574e-06,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -17.45262
+          },
+          {
+            "token": "mer",
+            "logp": -17.941332
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": -2.8684735e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.048548
+          },
+          {
+            "token": "anser",
+            "logp": -23.732046
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": -8.381903e-07,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -18.490812
+          },
+          {
+            "token": "enser",
+            "logp": -20.378565
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 2699,
+    "seed": 1,
+    "final_label": "Merganser",
+    "confidence_score": 1.0000021794524083,
+    "logprobs": [
+      {
+        "token": "M",
+        "logp": 9.578653e-07,
+        "alternatives": [
+          {
+            "token": "Red",
+            "logp": -14.634633
+          },
+          {
+            "token": "Gre",
+            "logp": -14.690269
+          }
+        ]
+      },
+      {
+        "token": "erg",
+        "logp": 1.8663704e-06,
+        "alternatives": [
+          {
+            "token": "ers",
+            "logp": -20.967726
+          },
+          {
+            "token": "anser",
+            "logp": -23.980446
+          }
+        ]
+      },
+      {
+        "token": "anser",
+        "logp": 3.7141144e-06,
+        "alternatives": [
+          {
+            "token": "ans",
+            "logp": -17.110752
+          },
+          {
+            "token": "enser",
+            "logp": -19.52165
+          }
+        ]
+      }
+    ]
+  }
+]

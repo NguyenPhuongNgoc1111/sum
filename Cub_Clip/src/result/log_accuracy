@@ -1,0 +1,18 @@
+Run started at: 2025-08-27 21:24:03
+
+=========================== Weak Label ===================================
+
+Accuracy (with Unknown): 0.6508 (3901/5994)
+Accuracy (without Unknown): 0.6508 (3901/5994)
+Number of completely misclassified labels (Unknown): 0 (0.00%)
+Saved: result/Visualize/confusion_matrix_weak.png
+Run started at: 2025-08-27 21:25:16
+
+Run started at: 2025-08-27 21:36:32
+
+Number of Unknown predictions: 0 (0.00%)
+
+=========================== Full Label ===================================
+Accuracy (including Unknown): 0.5676 (3402/5994)
+Accuracy (excluding Unknown): 0.5676 (3402/5994)
+Saved: result/Visualize/confusion_matrix_full.png
